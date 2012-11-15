@@ -1,18 +1,12 @@
-# FCA File Formats
-
 The aim of this page is to present and discuss commonly used file formats in FCA software. It may also serve as a platform to design new formats not yet implemented in any program.
 
-## Formal (Binary) Context Formats
-
-How to store formal contexts.
-
-### Burmeister Format
+## Burmeister Format
 
 This file format is the file format of Burmeisters ConImp, and is supported by a number of programs. It is easily recognizable, human readable and small.
 
 Burmeister's format is supported by ConImp, ConExp, conexp-clj.
 
-#### Structure
+### Structure
 
 The file format is structured as follows:
 
@@ -24,7 +18,7 @@ The file format is structured as follows:
 
 There are no restrictions on the context.
 
-#### Example
+### Example
 
     B
     name
@@ -44,16 +38,16 @@ corresponds to the context
      a | .  X 
      b | X  X
 
-### Colibri
+## Colibri
 
-#### Example
+### Example
 
     a: 1
     b: 1,2
 
-### ConExp
+## ConExp
 
-#### Example
+### Example
 
     <?xml version="1.0" encoding="UTF-8"?>
     <ConceptualSystem>
@@ -94,20 +88,20 @@ corresponds to the context
      a | . x
      b | x x
 
-### CSV
+## CSV
 
-#### Example
+### Example
 
     a,2
     b,1
     b,2
 
-### FIMI
+## FIMI
 
 Galicia
 Galicia2
 
-#### Example
+### Example
 
     <Galicia_Document>
       <BinaryContext numberObj="2" numberAtt="2">
@@ -122,23 +116,19 @@ Galicia2
       </BinaryContext>
     </Galicia_Document>
 
-## Anonymous Formal Context Formats
-
-There are a number of context formats which are not able to store the correct names of objects and attributes of a given context. They are normally used to do heavyweight computations, where the translation of the computed result to the actual result can be done afterwards.
-
-### Anonymous Burmeister
+## Anonymous Burmeister
 
 This file format does not really exist, it's only some idea to have an unrestricted anonymous format for formal contexts.
 
-#### Example
+### Example
 
     A
     .X
     XX
 
-### FCALGS
+## FCALGS
 
-#### Example
+### Example
 
     2
     1 2
