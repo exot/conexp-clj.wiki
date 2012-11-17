@@ -4,7 +4,7 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 
 1. Getting Started
 2. Basic Usage
-  1. Creating and Working with Formal Contexts
+  1. [Creating and Working with Formal Contexts](Formal Contexts)
   2. Concept Lattices
   3. Implications
   4. IO
