@@ -3,7 +3,7 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 ## conexp-clj
 
 1. [Getting Started](wiki/Getting-Started)
-2. Basic Notation and Syntax
+2. [Basic Notation and Syntax](wiki/Basic-Notation-and-Syntax)
 3. Basic Usage
   1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
