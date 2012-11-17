@@ -105,34 +105,42 @@ Here, the first parameter is the set of objects and attributes and the second pa
 
 Having created a formal context, there a plenty of possibilities to work with it.  To illustrate this, let us define the Chevron again
 
-    (def ctx-1 (make-context-from-matrix ['a 'b 'c 'd 'e 'f]
-                                         ['a 'b 'c 'd 'e 'f]
-                                         [1 1 1 0 1 1
-                                          0 1 0 0 1 0 
-                                          0 0 1 0 0 1
-                                          0 0 0 1 1 1
-                                          0 0 0 0 1 0
-                                          0 0 0 0 0 1]))
+    user=> (def ctx-1 (make-context-from-matrix ['a 'b 'c 'd 'e 'f]
+                                                ['a 'b 'c 'd 'e 'f]
+                                                [1 1 1 0 1 1
+                                                 0 1 0 0 1 0 
+                                                 0 0 1 0 0 1
+                                                 0 0 0 1 1 1
+                                                 0 0 0 0 1 0
+                                                 0 0 0 0 0 1]))
+    #'user/ctx-1
+
 Note that `'a` denotes the symbol named a.
 
 ### Basic Accessors
 
 The most basic operation on formal contexts is to retrieve its components.  This can be done as follows
 
-    (objects ctx-1)
-    (attributes ctx-1)
-    (incidence ctx-1)
+    user=> (objects ctx-1)
+    #{a c b f d e}
+    user=> (attributes ctx-1)
+    #{a c b f d e}
+    user=> (incidence ctx-1)
+    #{[a a] [c c] [b b] [f f] [d d] [e e] [d e] [a c] [c f] [a b] [a f] [b e] [a e] [d f]}
 
 ### Clarifying and Reducing Contexts
 
 To see if `ctx-1` is clarified, you can also use
 
-    (object-clarified? ctx-1)
-    (attribute-clarified? ctx-1)
+    user=> (object-clarified? ctx-1)
+    true
+    user=> (attribute-clarified? ctx-1)
+    true
 
 or both steps at once using
 
-    (clarified? ctx-1)
+    user=> (clarified? ctx-1)
+    true
 
 If `ctx-1` would not be clarified, one could obtain a clarified version of `ctx-1` by using
 
@@ -140,18 +148,27 @@ If `ctx-1` would not be clarified, one could obtain a clarified version of `ctx-
     (clarify-objects ctx-1)
     (clarify-context ctx-1)
 
-For `ctx-1`, we could for instance compute the arrow relations (e.g. to see which objects or attributes are irreducible)
+As another example, for `ctx-1`, we could for instance compute the arrow relations (e.g. to see which objects or attributes are irreducible)
 
-    (up-arrows ctx-1)
-    (down-arrows ctx-1)
+    user=> (up-arrows ctx-1)
+    #{[b f] [f e] [c e] [a d] [e b] [d c] [d b] [e f] [f c]}
+    user=> (down-arrows ctx-1)
+    #{[b c] [c b] [b f] [c e] [a d] [d a] [d c] [d b] [b a] [c a]}
 
 To directly see whether `ctx-1` is reduced, one could also use
 
-    (reduced? ctx-1)
+    user=> (reduced? ctx-1)
+    false
 
 and to obtain a reduced version of `ctx-1`
 
-    (reduce-context ctx-1)
+    user=> (reduce-context ctx-1)
+      |b c d e f 
+    --+----------
+    a |x x . x x 
+    b |x . . x . 
+    c |. x . . x 
+    d |. . x x x 
 
 ### Derivation Operations
 
