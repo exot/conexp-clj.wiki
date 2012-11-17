@@ -116,7 +116,7 @@ Having created a formal context, there a plenty of possibilities to work with it
                                           0 0 0 1 1 1
                                           0 0 0 0 1 0
                                           0 0 0 0 0 1]))
-Note that "'a" denotes the symbol named a.
+Note that `'a` denotes the symbol named a.
 
 ### Basic Accessors
 
