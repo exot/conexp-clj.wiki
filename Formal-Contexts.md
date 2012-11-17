@@ -37,7 +37,7 @@ This is the ordered set called *Chevron* (in ASCII Art, don't type this into the
      \   /
        1
 
-To obtain a formal context for this, we can use one of the following alternatives
+To obtain a formal context for this, we can use the following command
 
     user=> (def ctx-2 (make-context #{1 2 3 4 5 6}
                                     #{1 2 3 4 5 6}
@@ -56,21 +56,18 @@ To obtain a formal context for this, we can use one of the following alternative
     5 |. . . . x . 
     6 |. . . . . x 
   
-or
+One can enter the cross-table explicitly, using the function `make-context-from-matrix`, like this
 
-    user=> (def ctx-3 (make-context-from-matrix 3 3
-                                                [0 0 1
-                                                 1 0 1
-                                                 1 1 0]))
+    user=> (def ctx-3 (make-context-from-matrix 6 6
+                                                [1 1 1 0 1 1
+                                                 0 1 0 0 1 0
+                                                 0 0 1 0 0 1
+                                                 0 0 0 1 1 1
+                                                 0 0 0 0 1 0
+                                                 0 0 0 0 0 1]))
     #'user/ctx-3
-    user=> ctx-3
-      |0 1 2 
-    --+------
-    0 |. . x 
-    1 |x . x 
-    2 |x x . 
 
-In the last example, the sets of objects or attributes could also have been specified explicitly, by using `[1 2 3]` instead of just `3` (as the first argument to `make-context-from-matrix`, say.)
+Here, instead of writing out the sets of objects and attributes explicitly, we have just entered their cardinality `6`.  With this, the set of objects and attributes automatically gets set to `#{1 2 3 4 5 6}`.  From time to time, this make safe some typing time.
 
 ### Using a custom function
 
