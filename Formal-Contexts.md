@@ -174,93 +174,214 @@ and to obtain a reduced version of `ctx-1`
 
 Now I want to get all objects, which attribute a and b have in common
 
-    (attribute-derivation ctx-1 #{'a 'b})
+    user=> (attribute-derivation ctx-1 #{'a 'b})
+    #{a}
+
+The same can be done for sets of objects
+
+    user=> (object-derivation ctx-1 #{'c 'd 'f})
+    #{f}
+
+Instead of using this long names, there are also the abbreviations `aprime` and `oprime` available.
 
 If you want to compute the closure of a given set of objects or attributes in our context use
 
-    (context-attribute-closure ctx-1 #{'a 'b})
-    (context-object-closure ctx-1 #{'a 'b})
+    user=> (context-attribute-closure ctx-1 #{'a 'b})
+    #{a c b f e}
+    user=> (context-object-closure ctx-1 #{'a 'b})
+    #{a b}
+
+### Formal Concepts and Concept Lattices
 
 We can compute all intents and extents via
 
-    (extents ctx-1)
-    (intents ctx-1)
+    user=> (extents ctx-1)
+    (#{} #{d} #{a} #{a d} #{a b} #{a b d e} #{a c} #{a c f d} #{a c b f d e})
+    user=> (intents ctx-1)
+    (#{} #{e} #{f} #{f e} #{f d e} #{b e} #{c f} #{a c b f e} #{a c b f d e})
   
 To get all formal concepts use
 
-    (concepts ctx-1)
+    user=> (concepts ctx-1)
+    ([#{a c b f d e} #{}] [#{a} #{a c b f e}] [#{} #{a c b f d e}]
+     [#{a c} #{c f}] [#{a b} #{b e}] [#{a c f d} #{f}] [#{d} #{f d e}]
+     [#{a d} #{f e}] [#{a b d e} #{e}])
 
 If you are only interested in the number of formal concepts, you can instead write
 
-    (count (concepts ctx-1))
+    user=> (count (concepts ctx-1))
+    9
 
-You can compute the concept lattice via
+Finally, you can compute the concept lattice via
 
-    (concept-lattice ctx-1)
+    user=> (concept-lattice ctx-1)
+    Lattice on 9 elements
 
 Note that this will not give you a picture of the lattice, but a representation of the algebraic structure.  To get an picture of the lattice, do the following
 
-    (use 'conexp.contrib.draw)
-    (draw-lattice (concept-lattice ctx-1))
+    user=> (use 'conexp.contrib.draw)
+    nil
+    user=> (draw-lattice (concept-lattice ctx-1))
+    {:frame …}
 
 ### Canonical Base
 
 You get the canonical base with (who would have guessed that!)
 
-    (canonical-base ctx-1)
+    user=> (canonical-base ctx-1)
+    #{(#{b}  ==>  #{e}) (#{c}  ==>  #{f}) (#{c f e}  ==>  #{a b})
+      (#{a}  ==>  #{c b f e}) (#{d}  ==>  #{f e}) (#{b f e}  ==>  #{a c})}
 
 ### Further Operations
 
-There a several further operations you can do with contexts, e.g. the
-apposition. We define two contexts:
+There a several further operations you can do with contexts, e.g. the context apposition. We define two contexts:
 
-    (def ctx-1 (make-context #{1 2 3} #{1 2 3} < ))
-    (def ctx-2 (make-context-from-matrix [1 2 3]
-                                         ['a 'b 'c 'd]
-                                         [1 1 0 1
-                                          1 0 1 0
-                                          0 0 1 1]))
+    user=> (def ctx-1 (make-context #{1 2 3} #{1 2 3} <))
+    #'user/ctx-1
+    user=> (def ctx-2 (make-context-from-matrix [1 2 3]
+                                                ['a 'b 'c 'd]
+                                                [1 1 0 1
+                                                 1 0 1 0
+                                                 0 0 1 1]))
+    #'user/ctx-2
+    user=> ctx-1
+      |1 2 3 
+    --+------
+    1 |. x x 
+    2 |. . x 
+    3 |. . . 
+
+    user=> ctx-2
+      |a b c d 
+    --+--------
+    1 |x x . x 
+    2 |x . x . 
+    3 |. . x x 
 
 The apposition of these two contexts is
 
-    (context-apposition ctx-1 ctx-2)
+    user=> (context-apposition ctx-1 ctx-2)
+      |[1 0] [2 0] [3 0] [a 1] [b 1] [c 1] [d 1] 
+    --+------------------------------------------
+    1 |.     x     x     x     x     .     x     
+    2 |.     .     x     x     .     x     .     
+    3 |.     .     .     .     .     x     x     
 
-To compute the dual context (and save it as ctx-3) we use
+Note how the two sets of attributes are automatically made disjoint by considering pairs with different second entry.
 
-    (def ctx-3 (dual-context ctx-2))
+To compute the dual context, we use
 
-Now we can build the subposition of context 1 and context 3:
+    user=> (dual-context ctx-2)
+      |1 2 3 
+    --+------
+    a |x x . 
+    b |x . . 
+    c |. x x 
+    d |x . x 
 
-    (context-subposition ctx-1 ctx-3)
- 
+Now we can build the subposition of ctx-1 and the dual of ctx-2
+
+    user=> (context-subposition ctx-1 (dual-context ctx-2))
+          |1 2 3 
+    ------+------
+    [1 0] |. x x 
+    [2 0] |. . x 
+    [3 0] |. . . 
+    [a 1] |x x . 
+    [b 1] |x . . 
+    [c 1] |. x x 
+    [d 1] |x . x 
+
 If you want to invert a given context use
 
-    (invert-context ctx-1)
+    user=> (invert-context ctx-1)
+      |1 2 3 
+    --+------
+    1 |x . . 
+    2 |x x . 
+    3 |x x x 
 
-You can create a composition of two contexts with
+You can create a composition of two (suitable) contexts with
 
-    (context-composition ctx-1 ctx-2)
+    user=> (context-composition ctx-1 ctx-2)
+      |a b c d 
+    --+--------
+    1 |x . x x 
+    2 |. . x x 
+    3 |. . . . 
 
 The union of two contexts is created by
 
-    (context-union ctx-1 ctx-2)
+    user=> (context-union ctx-1 ctx-2)
+      |a b c d 1 2 3 
+    --+--------------
+    1 |x x . x . x x 
+    2 |x . x . . . x 
+    3 |. . x x . . . 
 
 Sum to contexts with
 
-    (context-sum ctx-1 ctx-2)
+    user=> (context-sum ctx-1 ctx-2)
+          |[1 0] [2 0] [3 0] [a 1] [b 1] [c 1] [d 1] 
+    ------+------------------------------------------
+    [1 0] |.     x     x     x     x     x     x     
+    [2 0] |.     .     x     x     x     x     x     
+    [3 0] |.     .     .     x     x     x     x     
+    [1 1] |x     x     x     x     x     .     x     
+    [2 1] |x     x     x     x     .     x     .     
+    [3 1] |x     x     x     .     .     x     x     
+
 
 To compute the intersection of two contexts use
 
-    (context-intersection ctx-1 ctx-2)
+    user=> (context-intersection ctx-1 ctx-2)
+      |
+    --+
+    1 |
+    2 |
+    3 |
 
 The context product goes like this
 
-    (context-product ctx-1 ctx-2)
+    user=> (context-product ctx-1 ctx-2)
+          |[1 a] [2 a] [3 a] [1 b] [2 b] [3 b] [1 c] [2 c] [3 c] [1 d] [2 d] [3 d] 
+    ------+------------------------------------------------------------------------
+    [1 1] |x     x     x     x     x     x     .     x     x     x     x     x     
+    [2 1] |x     x     x     x     x     x     .     .     x     x     x     x     
+    [3 1] |x     x     x     x     x     x     .     .     .     x     x     x     
+    [1 2] |x     x     x     .     x     x     x     x     x     .     x     x     
+    [2 2] |x     x     x     .     .     x     x     x     x     .     .     x     
+    [3 2] |x     x     x     .     .     .     x     x     x     .     .     .     
+    [1 3] |.     x     x     .     x     x     x     x     x     x     x     x     
+    [2 3] |.     .     x     .     .     x     x     x     x     x     x     x     
+    [3 3] |.     .     .     .     .     .     x     x     x     x     x     x     
 
 If you want to do a context semiproduct
 
-    (context-semiprodukt ctx-1 ctx-2)
+    user=> (context-semiproduct ctx-1 ctx-2)
+          |[1 0] [2 0] [3 0] [a 1] [b 1] [c 1] [d 1] 
+    ------+------------------------------------------
+    [1 1] |.     x     x     x     x     .     x     
+    [2 1] |.     .     x     x     x     .     x     
+    [3 1] |.     .     .     x     x     .     x     
+    [1 2] |.     x     x     x     .     x     .     
+    [2 2] |.     .     x     x     .     x     .     
+    [3 2] |.     .     .     x     .     x     .     
+    [1 3] |.     x     x     .     .     x     x     
+    [2 3] |.     .     x     .     .     x     x     
+    [3 3] |.     .     .     .     .     x     x     
 
 Compute Xia's product
 
-    (context-xia-product ctx-1 ctx-2)
+    user=> (context-xia-product ctx-1 ctx-2)
+          |[1 a] [2 a] [3 a] [1 b] [2 b] [3 b] [1 c] [2 c] [3 c] [1 d] [2 d] [3 d] 
+    ------+------------------------------------------------------------------------
+    [1 1] |.     x     x     .     x     x     x     .     .     .     x     x     
+    [2 1] |.     .     x     .     .     x     x     x     .     .     .     x     
+    [3 1] |.     .     .     .     .     .     x     x     x     .     .     .     
+    [1 2] |.     x     x     x     .     .     .     x     x     x     .     .     
+    [2 2] |.     .     x     x     x     .     .     .     x     x     x     .     
+    [3 2] |.     .     .     x     x     x     .     .     .     x     x     x     
+    [1 3] |x     .     .     x     .     .     .     x     x     .     x     x     
+    [2 3] |x     x     .     x     x     .     .     .     x     .     .     x     
+    [3 3] |x     x     x     x     x     x     .     .     .     .     .     .     
