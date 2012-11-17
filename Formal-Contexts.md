@@ -67,7 +67,7 @@ One can enter the cross-table explicitly, using the function `make-context-from-
                                                  0 0 0 0 0 1]))
     #'user/ctx-3
 
-Here, instead of writing out the sets of objects and attributes explicitly, we have just entered their cardinality `6`.  With this, the set of objects and attributes automatically gets set to `#{1 2 3 4 5 6}`.  From time to time, this make safe some typing time.
+Here, instead of writing out the sets of objects and attributes explicitly, we have just entered their cardinality `6`.  With this, the set of objects and attributes automatically gets set to `#{1 2 3 4 5 6}`.  From time to time, this make save some typing time.
 
 ### Using a custom function
 
