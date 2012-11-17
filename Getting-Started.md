@@ -10,7 +10,12 @@ This will get you a prompt for conexp-clj, much like
 
     user=>
 
-You can now use all the power of formal concept analysis from conexp-clj.  Adventure Awaits!
+You can now use all the power of formal concept analysis from conexp-clj, and also everything Clojure provides.  For example, you can compute the value of the expression `1 + 1` as
+
+    user=> (+ 1 1)
+    2
+
+(where you do not type the `user=>` and the 2 is the result of the evaluation)
 
 ## Command Line Access from Source
 
@@ -32,11 +37,14 @@ It is also possible to get command line access for conexp-clj directly from its 
 
 ## File Based Access
 
-TDB
+Typing in long sequences of commands is tedious, and conexp-clj inherits from Clojure the possibility to compile and run complex programs.  Everything you can type into the prompt can also be written into a file, say `file.clj`.  To run (and compile) this file, just type do
+
+     user=> (load-file "file.clj")
+     ...
 
 ## Emacs and nrepl
 
-TBD
+A particularly interesting way to use conexp-clj (especially for development) is to use [nrepl](http://dev.clojure.org/jira/browse/NREPL) in combination with [nrepl.el](https://github.com/technomancy/nrepl.el), see the documentation of nrepl.el for further information.
 
 ## Other ways
 
