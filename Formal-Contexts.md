@@ -12,11 +12,23 @@ three options:
 
 ### Using a defined relation
 
-    (def ctx-1 (make-context [1 2 3] [1 2 3] <=))
+The fasted way to construct a formal context is just by writing it down, as in the following example.
+
+    user=> (def ctx-1 (make-context [1 2 3] [1 2 3] <=))
+    #'user/ctx-1
+
+To see the formal context, just evaluate its variable explicitly
+
+    user=> ctx-1
+      |1 2 3 
+    --+------
+    1 |x x x 
+    2 |. x x 
+    3 |. . x 
 
 ### Defining all sets explicitly
 
-This is the ordinale scale for the Chevron
+This is the ordinale scale for the Chevron (in ASCII Art, don't type this into the prompt)
 
      5   6
     | \ / |
@@ -27,36 +39,70 @@ This is the ordinale scale for the Chevron
 
 To obtain a formal context for this, we can use one of the following alternatives
 
-    (def ctx-2 (make-context #{1 2 3 4 5 6}
-                             #{1 2 3 4 5 6}
-                             #{[1 1] [1 2] [1 3] [1 5]
-                               [1 6] [2 2] [2 5] [3 3]
-                               [3 6] [4 4] [4 5] [4 6]
-                               [5 5] [6 6]}))
+    user=> (def ctx-2 (make-context #{1 2 3 4 5 6}
+                                    #{1 2 3 4 5 6}
+                                    #{[1 1] [1 2] [1 3] [1 5]
+                                      [1 6] [2 2] [2 5] [3 3]
+                                      [3 6] [4 4] [4 5] [4 6]
+                                      [5 5] [6 6]}))
+    #'user/ctx-2
+    user=> ctx-2
+      |1 2 3 4 5 6 
+    --+------------
+    1 |x x x . x x 
+    2 |. x . . x . 
+    3 |. . x . . x 
+    4 |. . . x x x 
+    5 |. . . . x . 
+    6 |. . . . . x 
+  
 or
 
-    (def ctx-3 (make-context-from-matrix 3 3
-                                         [0 0 1
-                                          1 0 1
-                                          1 1 0]))
+    user=> (def ctx-3 (make-context-from-matrix 3 3
+                                                [0 0 1
+                                                 1 0 1
+                                                 1 1 0]))
+    #'user/ctx-3
+    user=> ctx-3
+      |0 1 2 
+    --+------
+    0 |. . x 
+    1 |x . x 
+    2 |x x . 
+
+In the last example, the sets of objects or attributes could also have been specified explicitly, by using `[1 2 3]` instead of just `3` (as the first argument to `make-context-from-matrix`, say.)
 
 ### Using a custom function
 
 This will create a formal context with G = M = {1,2,3,4,5,6} and (n,m) in I if and only if gcd(n,m) = 1:
 
-    (def ctx-4 (make-context [1 2 3 4 5 6]
-                             [1 2 3 4 5 6]
-                             (fn [x y]
-                               (= 1 (gcd x y)))))
+    user=> (def ctx-4 (make-context [1 2 3 4 5 6]
+                                    [1 2 3 4 5 6]
+                                    (fn [x y]
+                                      (= 1 (gcd x y)))))
+    #'user/ctx-4
+    user=> ctx-4
+      |1 2 3 4 5 6 
+    --+------------
+    1 |x x x x x x 
+    2 |x . x . x . 
+    3 |x x . x x . 
+    4 |x . x . x . 
+    5 |x x x x . x 
+    6 |x . . . x .                  
 
 ### Creating Random Contexts
 
-For some experiments it is often helpful to randomly create contexts.  Here is how this can be done in conexp-clj.
+For some experiments it is often helpful to randomly create contexts.  Here is how this can be done in conexp-clj.  Of course, the exact result is probably not the one you see here
 
-    (rand-context #{1 2 3} 0.5)
+    user=> (rand-context #{1 2 3} 0.5)
+      |1 2 3 
+    --+------
+    1 |. . x 
+    2 |x x x 
+    3 |x x . 
 
-Here, the first parameter is the set of objects and attributes and the
-second parameter is the probality for the incidence.
+Here, the first parameter is the set of objects and attributes and the second parameter is the probality for the incidence.
 
 ## Working with Formal Contexts
 
