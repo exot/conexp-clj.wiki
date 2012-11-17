@@ -28,7 +28,7 @@ To see the formal context, just evaluate its variable explicitly
 
 ### Defining all sets explicitly
 
-This is the ordinale scale for the Chevron (in ASCII Art, don't type this into the prompt)
+This is the ordered set called *Chevron* (in ASCII Art, don't type this into the prompt)
 
      5   6
     | \ / |
