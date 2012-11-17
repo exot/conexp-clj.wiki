@@ -2,9 +2,9 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 
 ## conexp-clj
 
-1. [Getting Started](Getting Started)
+1. [Getting Started](wiki/Getting-Started)
 2. Basic Usage
-  1. [Creating and Working with Formal Contexts](Formal Contexts)
+  1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
   3. IO
   4. Implications
@@ -24,4 +24,4 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 
 There is a huge amount of FCA software out there (see http://www.upriss.org.uk/fca/fcasoftware.html), which however performs poorly on the level of interoperability.  To change this, this wiki is provided as discussion board on common standards.
 
-[FCA Software Interoperability Wiki](FCA Interoperability Wiki)
+[FCA Software Interoperability Wiki](wiki/FCA-Interoperability-Wiki)
