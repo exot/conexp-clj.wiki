@@ -3,20 +3,21 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 ## conexp-clj
 
 1. [Getting Started](wiki/Getting-Started)
-2. Basic Usage
+2. Basic Notation and Syntax
+3. Basic Usage
   1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
   3. IO
   4. Implications
   5. Exploration
-3. Advanced Usage
+4. Advanced Usage
   1. Factorizing Formal Contexts
   2. Fuzzy FCA in conexp-clj
-4. Use cases of conexp-clj
+5. Use cases of conexp-clj
   1. A Formal Context of Functions
   2. Context of All Permutations on a Finite Set
   3. The Tamari Lattice
-5. Other Features
+6. Other Features
   1. Using conexp-clj from [sage](http://sagemath.org)
   2. Calling conexp-clj functions from Java
 
