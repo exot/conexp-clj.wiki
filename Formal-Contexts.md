@@ -1,3 +1,5 @@
+As conexp-clj is a general purpose tool for Formal Concept Analysis, it lets you easily work with the basic structure of FCA, namely formal contexts.  This page discusses in which ways conexp-clj can work with and on formal contexts.
+
 ## Creating Formal Contexts
 
 conexp-clj lets you easily create formal contexts in a number of ways.  We shall describe some of them in the following.
@@ -69,6 +71,14 @@ Having created a formal context, there a plenty of possibilities to work with it
                                           0 0 0 0 1 0
                                           0 0 0 0 0 1]))
 Note that "'a" denotes the symbol named a.
+
+### Basic Accessors
+
+The most basic operation on formal contexts is to retrieve its components.  This can be done as follows
+
+    (objects ctx-1)
+    (attributes ctx-1)
+    (incidence ctx-1)
 
 ### Clarifying and Reducing Contexts
 
