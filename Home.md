@@ -10,12 +10,13 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
   4. Implications
   5. Exploration
 3. Advanced Usage
+  1. Factorizing Formal Contexts
+  2. Fuzzy FCA in conexp-clj
+4. Use cases of conexp-clj
   1. A Formal Context of Functions
-  2. Factorizing Formal Contexts
-  3. Fuzzy FCA in conexp-clj
-  4. Context of All Permutations on a Finite Set
-  5. The Tamari Lattice
-4. Other Features
+  2. Context of All Permutations on a Finite Set
+  3. The Tamari Lattice
+5. Other Features
   1. Using conexp-clj from [sage](http://sagemath.org)
   2. Calling conexp-clj functions from Java
 
