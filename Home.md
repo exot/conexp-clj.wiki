@@ -2,9 +2,9 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 
 ## conexp-clj
 
-1. [Getting Started](Getting-Started)
+1. [Getting Started](Getting Started)
 2. Basic Usage
-  1. [Creating and Working with Formal Contexts](Formal-Contexts)
+  1. [Creating and Working with Formal Contexts](Formal Contexts)
   2. Concept Lattices
   3. IO
   4. Implications
