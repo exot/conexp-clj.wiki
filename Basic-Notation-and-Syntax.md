@@ -82,7 +82,13 @@ Let's illustrate this with an example.  Suppose we want to define a function `f`
                nil
     #'user/f
 
-Note that the formatting is just for readability and does not effect the semantics of `f` in any way.
+There are (at least) two observations to make:
+
+1. There is no explicit return statement that constitutes the return-value of `f`.  Instead, in Clojure,
+   the return-value of `f` is implicitly computed as the value of the last expression in the body of `f`.  
+   In this case, the last (and only) expression is `(if (number? n) (+ n 1) nil)`, which evaluates to
+   `(+ n 1)` if `n` is a number, and `nil` otherwise.
+2. Formatting is just for readability and does not effect the semantics of `f` in any way.
 
 Now, calling this function with an argument works
 
