@@ -6,10 +6,10 @@ Of course, this is not a tutorial on programming in Clojure.  For this, consult 
 
 The most obvious difference between Clojure and standard math notation are
 
-1. Infix notiation
+1. Prefix notiation
 2. Special syntax for tuples and sets
 
-We shall explore infix notation (by means of examples) in the following section.
+We shall explore prefix notation (by means of examples) in the following section.
 
 The special syntax Clojure brings with it for tuples and sets are as follows: the tuple (1,2,3) is written in Clojure as
     
@@ -28,7 +28,41 @@ This is because the syntax `{1 2 3 4}` is reserved for hash-maps, i.e. functions
 
 ## Expressions
 
-tbd
+As a Lisp, Clojure inherits the quite special syntax of full parentheses prefix notation.  This may be quite strange-looking at first, but, as it turns out, has a lot of advantages over ALGOL-like syntax.  We give a short overview over the syntax of Clojure here.
+
+Say, for example, you want to compute the sum of 1 and 2.  This can be done (not only in your head, but) in Clojure (and therefore, in conexp-clj as well) by
+
+    user=> (+ 1 2)
+    3
+
+If you change your mind (as humans do quite often) and instead want to compute the sum of 1, 2, 3 and 4, you could say
+
+    user=> (+ (+ (+ 1 2) 3) 4)
+    10
+
+as this would be the straight forward translation from infix to prefix.  But Clojure can do better, as you can just say
+
+    user=> (+ 1 2 3 4)
+    10
+
+That said, the function `+` has no definite (and hence any) arity.  You can even call `+` with no arguments, to obtain the neutral element with respect to addition
+
+    user=> (+)
+    0
+
+In more general, suppose you have a function f of arity n and n arguments x_1, …, x_n.  Then, in Clojure, calling f with these arguments, i.e. evaluating f(x_1, …, x_n) is written as
+
+    user=> (f x_1 … x_n)
+    ...
+
+You see, there are no more parentheses as in the infix case, and you can even safe some commas.
+
+A last word on expressions in Clojure (and some Lisps in general): there is no distinction between statements and expressions in Clojure.  Hence, everything returns a value, even if it is considered to be a statement in other languages:
+
+    user=> (if (<= 1 2) 3 4)
+    3
+
+This even applies to otherwise inherently statement-ish things as function definitions, as we shall see in the following section.
 
 ## Functions
 
