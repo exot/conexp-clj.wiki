@@ -224,6 +224,10 @@ Note that this will not give you a picture of the lattice, but a representation 
     user=> (draw-lattice (concept-lattice ctx-1))
     {:frame …}
 
+This will open up a new window which should look like this
+
+![Sample screenshot of the lattice drawer](https://raw.github.com/wiki/exot/conexp-clj/cevron-concept-lattice.png)
+
 ### Canonical Base
 
 You get the canonical base with (who would have guessed that!)
