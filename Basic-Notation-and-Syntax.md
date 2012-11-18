@@ -66,4 +66,29 @@ This even applies to otherwise inherently statement-ish things as function defin
 
 ## Functions
 
-tdb
+As a (mostly) functional programming language, Clojure's main building material are functions.  Thereby, we refer to a *function* not in the sense of mathematics, but in the sense of computer science, although this distinction has made as small as possible in functional programming languages.  But, there are still differences.
+
+The basic syntax to define a function is the following:
+
+    user=> (defn f [x_1 … x_n]
+              some-expression)
+    #'user/f
+
+Let's illustrate this with an example.  Suppose we want to define a function `f` that, given a single argument `n`, returns `(+ 1 n)` if `n` is a number and `nil` (meaning *nothing*) else.  We can do this as follows
+
+    user=> (defn f [n]
+             (if (number? n)
+               (+ n 1)
+               nil
+    #'user/f
+
+Note that the formatting is just for readability and does not effect the semantics of `f` in any way.
+
+Now, calling this function with an argument works
+
+    user=> (f 1)
+    2
+    user=> (f "I am not a number")
+    nil
+    user=> (f 1.234)
+    2.234
