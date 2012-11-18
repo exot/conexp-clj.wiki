@@ -18,7 +18,7 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
   2. Context of All Permutations on a Finite Set
   3. The Tamari Lattice
 6. Other Features
-  1. Using conexp-clj from [sage](http://sagemath.org)
+  1. [Using conexp-clj from sage](wiki/Sage-Interoperability)
   2. Calling conexp-clj functions from Java
 
 ## FCA Software Interoperatbility
