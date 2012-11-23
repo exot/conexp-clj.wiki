@@ -48,7 +48,7 @@ It is also possible to add background knowledge to the exploration. Just give, a
 (explore-attributes ctx :background-knowledge #{(make-implication #{3} #{1})})
 ```
 
-This "shortens" the exploration a bit:
+This shortens the exploration "a bit":
 
 ```
 user=> (explore-attributes ctx :background-knowledge #{(make-implication #{3} #{1})})
