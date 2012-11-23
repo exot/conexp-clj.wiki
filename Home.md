@@ -9,7 +9,7 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
   2. Concept Lattices
   3. IO
   4. Implications
-  5. Exploration
+  5. [Exploration](wiki/Exploration)
 4. Advanced Usage
   1. Factorizing Formal Contexts
   2. Fuzzy FCA in conexp-clj
