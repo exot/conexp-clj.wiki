@@ -3,7 +3,7 @@ the book by Ganter and Wille for an introduction.
 
 Suppose we have given the following many-valued formal context
 
-```
+```plain
 user=> mv-context
   |color size       
 --+-----------------
@@ -23,7 +23,7 @@ provides some convenience definitions for known scales.
 
 Let us see how scaling can be done, and let us discuss the details afterwards.
 
-```
+```plain
 user=> (scale-mv-context-with mv-context
          [color] (nominal-scale values)
          [size]  (biordinal-scale '[small large very-large]
@@ -48,7 +48,7 @@ we can examine which contexts they produced.
 
 The nominal scale is not a surprise:
 
-```
+```plain
 user=> (nominal-scale '[blue green red])
       |blue green red 
 ------+---------------
@@ -67,7 +67,7 @@ To construct the biordinal scale, we supply five arguments:
 
 Looking at our particular example may help to understand this:
 
-```
+```plain
 user=> (biordinal-scale '[small large very-large]
                         '[small large very-large]
                         1
