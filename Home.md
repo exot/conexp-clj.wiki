@@ -10,6 +10,7 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
   3. IO
   4. Implications
   5. [Exploration](wiki/Exploration)
+  6. Scaling Many-Valued Contexts
 4. Advanced Usage
   1. Factorizing Formal Contexts
   2. Fuzzy FCA in conexp-clj
