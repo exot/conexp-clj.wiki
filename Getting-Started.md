@@ -52,4 +52,4 @@ It is also possible to use conexp-clj's incomplete GUI fragment.  You can start 
 
     $ conexp-clj --gui
 
-But please note that the GUI is not only (inherently) limited in its functionality, but also quite (not so say: really) buggy.
+But please note that the GUI is not only (inherently) limited in its functionality, but also quite (not to say: really) buggy.
