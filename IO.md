@@ -59,3 +59,12 @@ unary formal contexts.  The corresponding functions are `read-mv-context` and
 a list of available input formats with `list-mv-context-input-formats`, which gives you
 `:simple` and `:data-table`; `list-mv-context-output-formats` yields the list of available
 output formats.
+
+See
+[house-votes-84.data](https://github.com/exot/conexp-clj/blob/master/stuff/testing-data/house-votes-84.data)
+and
+[agaricus-lepiota.data](https://github.com/exot/conexp-clj/blob/master/stuff/testing-data/agaricus-lepiota.data)
+for examples of the `:data-table` format.  Note that the first line is always the set of
+attributes.  If the following lines have an entry more then the first line, the first
+entry will become the name of the object.  Otherwise, objects will be given arbitrary
+names.
