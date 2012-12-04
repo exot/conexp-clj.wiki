@@ -25,16 +25,17 @@ Let us see how scaling can be done, and let us discuss the details afterwards.
 
 ```
 user=> (scale-mv-context-with mv-context
-        [color] (nominal-scale values)
-        [size]  (biordinal-scale values values
-                                 2
-                                 (order-by '[very-large large])
-                                 (order-by '[small])))
-  |[color blue] [color green] [color red] [size <= large] [size <= very-large] [size >= small] 
+         [color] (nominal-scale values)
+         [size]  (biordinal-scale '[small large very-large]
+                                  '[small large very-large]
+                                  1
+                                  (order-by '[small])
+                                  (order-by '[large very-large])))
+  |[color blue] [color green] [color red] [size <= small] [size >= large] [size >= very-large] 
 --+--------------------------------------------------------------------------------------------
-1 |x            .             .           x               .                    .               
-2 |.            x             .           x               x                    .               
-3 |.            .             x           .               .                    x              
+1 |x            .             .           .               x               .                    
+2 |.            x             .           .               x               x                    
+3 |.            .             x           x               .               .                    
 ```
 
 Intuitively, we tell `scale-mv-context-with` to scale `mv-context` such that attribute
@@ -67,17 +68,17 @@ To construct the biordinal scale, we supply five arguments:
 Looking at our particular example may help to understand this:
 
 ```
-user=>(biordinal-scale '[very-large large small]
-                       '[very-large large small]
-                       2
-                       (order-by '[very-large large])
-                       (order-by '[small]))
-           | <= very-large <= large >= small 
+user=> (biordinal-scale '[small large very-large]
+                        '[small large very-large]
+                        1
+                        (order-by '[small])
+                        (order-by '[large very-large]))
+           |<= small >= large >= very-large 
 -----------+--------------------------------
-very-large | x             x        .    
-large      | .             x        .        
-small      | .             .        x        
+small      |x        .        .             
+large      |.        x        .             
+very-large |.        x        x             
 ```
 
-(Note: the names of the attributes may be misleading; they will be changed soon)
-
+Note that `biordinal-scale` expects the attributes in ascending order, otherwise the
+automatically constructed attributes names don't make any sense.
