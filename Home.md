@@ -7,7 +7,7 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 3. Basic Usage
   1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
-  3. IO
+  3. [IO](wiki/IO)
   4. Implications
   5. [Exploration](wiki/Exploration)
   6. Scaling Many-Valued Contexts
