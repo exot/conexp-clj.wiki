@@ -139,7 +139,7 @@ To see if `ctx-1` is clarified, you can also use
 
 or both steps at once using
 
-    user=> (clarified? ctx-1)
+    user=> (context-clarified? ctx-1)
     true
 
 If `ctx-1` would not be clarified, one could obtain a clarified version of `ctx-1` by using
@@ -157,7 +157,7 @@ As another example, for `ctx-1`, we could for instance compute the arrow relatio
 
 To directly see whether `ctx-1` is reduced, one could also use
 
-    user=> (reduced? ctx-1)
+    user=> (context-reduced? ctx-1)
     false
 
 and to obtain a reduced version of `ctx-1`
