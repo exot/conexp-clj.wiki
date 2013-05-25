@@ -338,35 +338,35 @@
 
 #### <a name="-&gt;Formal-Context"> Function `->Formal-Context` 
 
-Argument List: `([&zwj;objects attributes incidence])` 
+Argument List: <tt>([&zwj;objects attributes incidence])</tt> 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.contexts.Formal-Context. 
 
 #### <a name="-&gt;Implication"> Function `->Implication` 
 
-Argument List: `([&zwj;premise conclusion])` 
+Argument List: <tt>([&zwj;premise conclusion])</tt> 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.implications.Implication. 
 
 #### <a name="-&gt;Lattice"> Function `->Lattice` 
 
-Argument List: `([&zwj;base-set order-function inf sup])` 
+Argument List: <tt>([&zwj;base-set order-function inf sup])</tt> 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.lattices.Lattice. 
 
 #### <a name="-&gt;Many-Valued-Context"> Function `->Many-Valued-Context` 
 
-Argument List: `([&zwj;objects attributes incidence])` 
+Argument List: <tt>([&zwj;objects attributes incidence])</tt> 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.many_valued_contexts.Many-Valued-Context. 
 
 #### <a name="-?&gt;"> Function `-?>` 
 
-Argument List: `([&zwj;x form] [&zwj;x form & forms])` 
+Argument List: <tt>([&zwj;x form] [&zwj;x form & forms])</tt> 
 
 Documentation: 
 >   Same as clojure.core/-> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
@@ -377,7 +377,7 @@ Documentation:
 
 #### <a name="-?&gt;&gt;"> Function `-?>>` 
 
-Argument List: `([&zwj;x form] [&zwj;x form & forms])` 
+Argument List: <tt>([&zwj;x form] [&zwj;x form & forms])</tt> 
 
 Documentation: 
 >   Same as clojure.core/->> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
@@ -388,7 +388,7 @@ Documentation:
 
 #### <a name=".?."> Function `.?.` 
 
-Argument List: `([&zwj;x form] [&zwj;x form & forms])` 
+Argument List: <tt>([&zwj;x form] [&zwj;x form & forms])</tt> 
 
 Documentation: 
 >   Same as clojure.core/.. but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
@@ -399,56 +399,56 @@ Documentation:
 
 #### <a name="<=&gt;"> Function `<=>` 
 
-Argument List: `([&zwj;a b])` 
+Argument List: <tt>([&zwj;a b])</tt> 
 
 Documentation: 
 >   Implements equivalence. 
 
 #### <a name="=&gt;"> Function `=>` 
 
-Argument List: `([&zwj;a b])` 
+Argument List: <tt>([&zwj;a b])</tt> 
 
 Documentation: 
 >   Implements implication. 
 
 #### <a name="abs"> Function `abs` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   (abs n) is the absolute value of n 
 
 #### <a name="adiag-context"> Function `adiag-context` 
 
-Argument List: `([&zwj;base-set])` 
+Argument List: <tt>([&zwj;base-set])</tt> 
 
 Documentation: 
 >   Returns not= on base-set as context. 
 
 #### <a name="adprime"> Function `adprime` 
 
-Argument List: `([&zwj;ctx set-of-attributes])` 
+Argument List: <tt>([&zwj;ctx set-of-attributes])</tt> 
 
 Documentation: 
 >   Computes double prime in context ctx for the given set-of-attributes. 
 
 #### <a name="all-bonds"> Function `all-bonds` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Returns all bonds between ctx-1 and ctx-2. 
 
 #### <a name="all-bonds-by-shared-intents"> Function `all-bonds-by-shared-intents` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   All bonds between ctx-1 and ctx-2, computed using shared intents. 
 
 #### <a name="all-closed-sets"> Function `all-closed-sets` 
 
-Argument List: `([&zwj;base clop] [&zwj;base clop initial])` 
+Argument List: <tt>([&zwj;base clop] [&zwj;base clop initial])</tt> 
 
 Documentation: 
 >   Computes all closed sets of a given closure operator on a given
@@ -456,7 +456,7 @@ Documentation:
 
 #### <a name="all-closed-sets-in-family"> Function `all-closed-sets-in-family` 
 
-Argument List: `([&zwj;predicate base clop] [&zwj;predicate base clop initial])` 
+Argument List: <tt>([&zwj;predicate base clop] [&zwj;predicate base clop initial])</tt> 
 
 Documentation: 
 >   Computes all closed sets of a given closure operator on a given set
@@ -466,7 +466,7 @@ Documentation:
 
 #### <a name="all-shared-intents"> Function `all-shared-intents` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   All intents shared between contexts ctx-1 and ctx-2. ctx-1 and
@@ -474,14 +474,14 @@ Documentation:
 
 #### <a name="aprime"> Function `aprime` 
 
-Argument List: `([&zwj;ctx attributes])` 
+Argument List: <tt>([&zwj;ctx attributes])</tt> 
 
 Documentation: 
 >   Computes set of objects common to all attributes in context. 
 
 #### <a name="ask"> Function `ask` 
 
-Argument List: `([&zwj;prompt read & preds-and-fail-messages])` 
+Argument List: <tt>([&zwj;prompt read & preds-and-fail-messages])</tt> 
 
 Documentation: 
 >   Performs simple quering. prompt is printed first and then the user
@@ -495,14 +495,14 @@ Documentation:
 
 #### <a name="attribute-clarified?"> Function `attribute-clarified?` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Tests whether given context ctx is attribute clarified. 
 
 #### <a name="attribute-concept"> Function `attribute-concept` 
 
-Argument List: `([&zwj;ctx m])` 
+Argument List: <tt>([&zwj;ctx m])</tt> 
 
 Documentation: 
 >   Returns the attribute concept of the given attribute m in context
@@ -510,28 +510,28 @@ Documentation:
 
 #### <a name="attribute-derivation"> Function `attribute-derivation` 
 
-Argument List: `([&zwj;ctx attributes])` 
+Argument List: <tt>([&zwj;ctx attributes])</tt> 
 
 Documentation: 
 >   Computes set of objects common to all attributes in context. 
 
 #### <a name="attribute-reduced?"> Function `attribute-reduced?` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Tests whether given context ctx is attribute-reduced or not. 
 
 #### <a name="attributes"> Function `attributes` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns the attributes of a context. 
 
 #### <a name="available-formats"> Function `available-formats` 
 
-Argument List: `([&zwj;type])` 
+Argument List: <tt>([&zwj;type])</tt> 
 
 Documentation: 
 >   Returns for a given type (as string, i.e. "context") all
@@ -539,14 +539,14 @@ Documentation:
 
 #### <a name="base-set"> Function `base-set` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns the base set of lattice. 
 
 #### <a name="biordinal-scale"> Function `biordinal-scale` 
 
-Argument List: `([&zwj;values n] [&zwj;values others n <= >=])` 
+Argument List: <tt>([&zwj;values n] [&zwj;values others n <= >=])</tt> 
 
 Documentation: 
 >   Returns the biordinal scale on the sequence values, optionally given
@@ -556,14 +556,14 @@ Documentation:
 
 #### <a name="bond?"> Function `bond?` 
 
-Argument List: `([&zwj;ctx-1 ctx-2 ctx])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2 ctx])</tt> 
 
 Documentation: 
 >   Checks whether context ctx is a context between ctx-1 and ctx-2. 
 
 #### <a name="canonical-base"> Function `canonical-base` 
 
-Argument List: `([&zwj;ctx] [&zwj;ctx background-knowledge])` 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx background-knowledge])</tt> 
 
 Documentation: 
 >   Returns stem base of given context. Uses background-knowledge as
@@ -572,14 +572,14 @@ Documentation:
 
 #### <a name="canonical-base-from-base"> Function `canonical-base-from-base` 
 
-Argument List: `([&zwj;implications])` 
+Argument List: <tt>([&zwj;implications])</tt> 
 
 Documentation: 
 >   For a given set of implications returns its stem-base. 
 
 #### <a name="ceil"> Function `ceil` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   (ceil n) returns the least integer greater than or equal to n.
@@ -587,63 +587,63 @@ Documentation:
 
 #### <a name="clarify-attributes"> Function `clarify-attributes` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Clarifies attributes in context ctx. 
 
 #### <a name="clarify-context"> Function `clarify-context` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Clarifies context ctx. 
 
 #### <a name="clarify-objects"> Function `clarify-objects` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Clarifies objects in context ctx. 
 
 #### <a name="clojure-type"> Function `clojure-type` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Dispatch function for multimethods. 
 
 #### <a name="clop-by-implications"> Function `clop-by-implications` 
 
-Argument List: `([&zwj;implications])` 
+Argument List: <tt>([&zwj;implications])</tt> 
 
 Documentation: 
 >   Returns closure operator given by implications. 
 
 #### <a name="close-under-implications"> Function `close-under-implications` 
 
-Argument List: `([&zwj;implications set])` 
+Argument List: <tt>([&zwj;implications set])</tt> 
 
 Documentation: 
 >   Computes smallest superset of set being closed under given implications. 
 
 #### <a name="compatible-subcontext?"> Function `compatible-subcontext?` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Tests whether ctx-1 is a compatible subcontext of ctx-2. 
 
 #### <a name="compatible-subcontexts"> Function `compatible-subcontexts` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns all compatible subcontexts of ctx. ctx has to be reduced. 
 
 #### <a name="complete-implication-set?"> Function `complete-implication-set?` 
 
-Argument List: `([&zwj;ctx impl-set])` 
+Argument List: <tt>([&zwj;ctx impl-set])</tt> 
 
 Documentation: 
 >   Checks wheter given set of implications is complete in context ctx. This is a very costly
@@ -651,49 +651,49 @@ Documentation:
 
 #### <a name="concept-lattice"> Function `concept-lattice` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns for a given context ctx its concept lattice. 
 
 #### <a name="concept?"> Function `concept?` 
 
-Argument List: `([&zwj;ctx [&zwj;set-of-obj set-of-att]])` 
+Argument List: <tt>([&zwj;ctx [&zwj;set-of-obj set-of-att]])</tt> 
 
 Documentation: 
 >   Tests whether given pair is a concept in context ctx. 
 
 #### <a name="concepts"> Function `concepts` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns a sequence of all concepts of ctx. 
 
 #### <a name="conclusion"> Function `conclusion` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Returns conclusion of given object. 
 
 #### <a name="conexp-version"> Function `conexp-version` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns the version of conexp as a string. 
 
 #### <a name="confidence"> Function `confidence` 
 
-Argument List: `([&zwj;implication context])` 
+Argument List: <tt>([&zwj;implication context])</tt> 
 
 Documentation: 
 >   Computes the confidence of the given implication in the given context. 
 
 #### <a name="context-apposition"> Function `context-apposition` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Returns context apposition of ctx-1 and ctx-2, that is
@@ -703,21 +703,21 @@ Documentation:
 
 #### <a name="context-attribute-closure"> Function `context-attribute-closure` 
 
-Argument List: `([&zwj;ctx set-of-attributes])` 
+Argument List: <tt>([&zwj;ctx set-of-attributes])</tt> 
 
 Documentation: 
 >   Computes double prime in context ctx for the given set-of-attributes. 
 
 #### <a name="context-clarified?"> Function `context-clarified?` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Tests whether given context ctx is clarified. 
 
 #### <a name="context-composition"> Function `context-composition` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Returns context composition of ctx-1 and ctx-2, that is
@@ -727,14 +727,14 @@ Documentation:
 
 #### <a name="context-disjoint-union"> Function `context-disjoint-union` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Returns the disjoint union of ctx-1 and ctx-2. 
 
 #### <a name="context-from-clop"> Function `context-from-clop` 
 
-Argument List: `([&zwj;base-set clop])` 
+Argument List: <tt>([&zwj;base-set clop])</tt> 
 
 Documentation: 
 >   Returns a context whose intents are exactly the closed sets of the
@@ -742,21 +742,21 @@ Documentation:
 
 #### <a name="context-intersection"> Function `context-intersection` 
 
-Argument List: `([&zwj;ctx1 ctx2])` 
+Argument List: <tt>([&zwj;ctx1 ctx2])</tt> 
 
 Documentation: 
 >   Returns context intersection of ctx1 and ctx2. 
 
 #### <a name="context-object-closure"> Function `context-object-closure` 
 
-Argument List: `([&zwj;ctx set-of-objects])` 
+Argument List: <tt>([&zwj;ctx set-of-objects])</tt> 
 
 Documentation: 
 >   Computes double prime in context ctx for the given set-of-objects. 
 
 #### <a name="context-product"> Function `context-product` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Computes the context product of ctx-1 and ctx-2, that is
@@ -771,14 +771,14 @@ Documentation:
 
 #### <a name="context-reduced?"> Function `context-reduced?` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Tests whether given context ctx is reduced or not. 
 
 #### <a name="context-semiproduct"> Function `context-semiproduct` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Computes the context semiproduct of ctx-1 and ctx-2, where for
@@ -794,14 +794,14 @@ Documentation:
 
 #### <a name="context-size"> Function `context-size` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns tuple of number of objects, number of attributes and fill rate. 
 
 #### <a name="context-subposition"> Function `context-subposition` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Returns context subposition of ctx-1 and ctx-2, that is
@@ -813,7 +813,7 @@ Documentation:
 
 #### <a name="context-sum"> Function `context-sum` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Computes the context sum of ctx-1 and ctx-2, that is
@@ -826,7 +826,7 @@ Documentation:
 
 #### <a name="context-to-string"> Function `context-to-string` 
 
-Argument List: `([&zwj;ctx] [&zwj;ctx order-on-objects order-on-attributes])` 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx order-on-objects order-on-attributes])</tt> 
 
 Documentation: 
 >   Prints contexts in a human readable form. Orderings can be given as
@@ -838,14 +838,14 @@ Documentation:
 
 #### <a name="context-transitive-closure"> Function `context-transitive-closure` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Transitively closes incidence relation of ctx and returns corresponding context. 
 
 #### <a name="context-union"> Function `context-union` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Returns the union of ctx-1 and ctx-2. Note that this union is
@@ -853,7 +853,7 @@ Documentation:
 
 #### <a name="context-xia-product"> Function `context-xia-product` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Computes Xia's product of ctx-1 and ctx-2, where for two contexts
@@ -868,21 +868,21 @@ Documentation:
 
 #### <a name="context?"> Function `context?` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Returns true iff thing is a formal context. 
 
 #### <a name="cross-product"> Function `cross-product` 
 
-Argument List: `([&zwj;& sets])` 
+Argument List: <tt>([&zwj;& sets])</tt> 
 
 Documentation: 
 >   Returns cross product of set-1 and set-2. 
 
 #### <a name="defalias"> Function `defalias` 
 
-Argument List: `([&zwj;name orig] [&zwj;name orig doc])` 
+Argument List: <tt>([&zwj;name orig] [&zwj;name orig doc])</tt> 
 
 Documentation: 
 >   Defines an alias for a var: a new var with the same root binding (if
@@ -891,77 +891,77 @@ Documentation:
 
 #### <a name="default-handler"> Function `default-handler` 
 
-Argument List: `([&zwj;ctx known impl])` 
+Argument List: <tt>([&zwj;ctx known impl])</tt> 
 
 Documentation: 
 >   Default handler for attribute exploration. Does it's interaction on the console. 
 
 #### <a name="define-context-input-format"> Function `define-context-input-format` 
 
-Argument List: `([&zwj;input-format [&zwj;file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;file] & body])</tt> 
 
 Documentation: 
 >   Defines input format for contexts. 
 
 #### <a name="define-context-output-format"> Function `define-context-output-format` 
 
-Argument List: `([&zwj;input-format [&zwj;thing file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;thing file] & body])</tt> 
 
 Documentation: 
 >   Defines output format for contexts. 
 
 #### <a name="define-lattice-input-format"> Function `define-lattice-input-format` 
 
-Argument List: `([&zwj;input-format [&zwj;file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;file] & body])</tt> 
 
 Documentation: 
 >   Defines input format for lattices. 
 
 #### <a name="define-lattice-output-format"> Function `define-lattice-output-format` 
 
-Argument List: `([&zwj;input-format [&zwj;thing file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;thing file] & body])</tt> 
 
 Documentation: 
 >   Defines output format for lattices. 
 
 #### <a name="define-layout-input-format"> Function `define-layout-input-format` 
 
-Argument List: `([&zwj;input-format [&zwj;file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;file] & body])</tt> 
 
 Documentation: 
 >   Defines input format for layouts. 
 
 #### <a name="define-layout-output-format"> Function `define-layout-output-format` 
 
-Argument List: `([&zwj;input-format [&zwj;thing file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;thing file] & body])</tt> 
 
 Documentation: 
 >   Defines output format for layouts. 
 
 #### <a name="define-mv-context-input-format"> Function `define-mv-context-input-format` 
 
-Argument List: `([&zwj;input-format [&zwj;file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;file] & body])</tt> 
 
 Documentation: 
 >   Defines input format for mv-contexts. 
 
 #### <a name="define-mv-context-output-format"> Function `define-mv-context-output-format` 
 
-Argument List: `([&zwj;input-format [&zwj;thing file] & body])` 
+Argument List: <tt>([&zwj;input-format [&zwj;thing file] & body])</tt> 
 
 Documentation: 
 >   Defines output format for mv-contexts. 
 
 #### <a name="defmacro-"> Function `defmacro-` 
 
-Argument List: `([&zwj;name & decls])` 
+Argument List: <tt>([&zwj;name & decls])</tt> 
 
 Documentation: 
 >   Same as defmacro but yields a private definition 
 
 #### <a name="defnk"> Function `defnk` 
 
-Argument List: `([&zwj;fn-name & fn-tail])` 
+Argument List: <tt>([&zwj;fn-name & fn-tail])</tt> 
 
 Documentation: 
 >   Define a function accepting keyword arguments. Symbols up to the first
@@ -973,35 +973,35 @@ Documentation:
 
 #### <a name="defonce-"> Function `defonce-` 
 
-Argument List: `([&zwj;name expr] [&zwj;name expr doc])` 
+Argument List: <tt>([&zwj;name expr] [&zwj;name expr doc])</tt> 
 
 Documentation: 
 >   Same as defonce but yields a private definition 
 
 #### <a name="defvar"> Function `defvar` 
 
-Argument List: `([&zwj;name] [&zwj;name init] [&zwj;name init doc])` 
+Argument List: <tt>([&zwj;name] [&zwj;name init] [&zwj;name init doc])</tt> 
 
 Documentation: 
 >   Defines a var with an optional intializer and doc string 
 
 #### <a name="defvar-"> Function `defvar-` 
 
-Argument List: `([&zwj;name & decls])` 
+Argument List: <tt>([&zwj;name & decls])</tt> 
 
 Documentation: 
 >   Same as defvar but yields a private definition 
 
 #### <a name="diag-context"> Function `diag-context` 
 
-Argument List: `([&zwj;base-set])` 
+Argument List: <tt>([&zwj;base-set])</tt> 
 
 Documentation: 
 >   Returns = on base-set as context. 
 
 #### <a name="dichotomic-scale"> Function `dichotomic-scale` 
 
-Argument List: `([&zwj;values])` 
+Argument List: <tt>([&zwj;values])</tt> 
 
 Documentation: 
 >   Returns the dichotimic scale on the set values. Note that base must
@@ -1009,21 +1009,21 @@ Documentation:
 
 #### <a name="die-with-error"> Function `die-with-error` 
 
-Argument List: `([&zwj;error strings])` 
+Argument List: <tt>([&zwj;error strings])</tt> 
 
 Documentation: 
 >   Stops program by raising the given error with strings as message. 
 
 #### <a name="difference"> Function `difference` 
 
-Argument List: `([&zwj;s1] [&zwj;s1 s2] [&zwj;s1 s2 & sets])` 
+Argument List: <tt>([&zwj;s1] [&zwj;s1 s2] [&zwj;s1 s2 & sets])</tt> 
 
 Documentation: 
 >   Return a set that is the first set without elements of the remaining sets 
 
 #### <a name="direct-lower-concepts"> Function `direct-lower-concepts` 
 
-Argument List: `([&zwj;ctx [&zwj;A B]])` 
+Argument List: <tt>([&zwj;ctx [&zwj;A B]])</tt> 
 
 Documentation: 
 >   Computes the set of direct upper neighbours of the concept [A B] in
@@ -1031,7 +1031,7 @@ Documentation:
 
 #### <a name="direct-upper-concepts"> Function `direct-upper-concepts` 
 
-Argument List: `([&zwj;ctx [&zwj;A B]])` 
+Argument List: <tt>([&zwj;ctx [&zwj;A B]])</tt> 
 
 Documentation: 
 >   Computes the set of direct upper neighbours of the concept [A B] in
@@ -1039,14 +1039,14 @@ Documentation:
 
 #### <a name="directly-neighboured?"> Function `directly-neighboured?` 
 
-Argument List: `([&zwj;lat x y])` 
+Argument List: <tt>([&zwj;lat x y])</tt> 
 
 Documentation: 
 >   Checks whether x is direct lower neighbour of y in lattice lat. 
 
 #### <a name="disjoint-union"> Function `disjoint-union` 
 
-Argument List: `([&zwj;& sets])` 
+Argument List: <tt>([&zwj;& sets])</tt> 
 
 Documentation: 
 >   Computes the disjoint union of sets by joining the cross-products of the
@@ -1054,7 +1054,7 @@ Documentation:
 
 #### <a name="dissoc-in"> Function `dissoc-in` 
 
-Argument List: `([&zwj;m [&zwj;k & ks :as keys]])` 
+Argument List: <tt>([&zwj;m [&zwj;k & ks :as keys]])</tt> 
 
 Documentation: 
 >   Dissociates an entry from a nested associative structure returning a new
@@ -1063,7 +1063,7 @@ Documentation:
 
 #### <a name="distinct-by-key"> Function `distinct-by-key` 
 
-Argument List: `([&zwj;sequence key])` 
+Argument List: <tt>([&zwj;sequence key])</tt> 
 
 Documentation: 
 >   Returns a sequence of all elements of the given sequence with distinct key values,
@@ -1074,49 +1074,49 @@ Documentation:
 
 #### <a name="distributive?"> Function `distributive?` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Checks (primitively) whether given lattice lat is distributive or not. 
 
 #### <a name="div"> Function `div` 
 
-Argument List: `([&zwj;a b])` 
+Argument List: <tt>([&zwj;a b])</tt> 
 
 Documentation: 
 >   Integer division. 
 
 #### <a name="down-arrows"> Function `down-arrows` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Computes the down arrow relation of ctx. 
 
 #### <a name="dual-context"> Function `dual-context` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Dualizes context ctx, that is (G,M,I) gets (M,G,I^{-1}). 
 
 #### <a name="dual-lattice"> Function `dual-lattice` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Dualizes given lattice lat. 
 
 #### <a name="ensure-length"> Function `ensure-length` 
 
-Argument List: `([&zwj;string length] [&zwj;string length padding])` 
+Argument List: <tt>([&zwj;string length] [&zwj;string length padding])</tt> 
 
 Documentation: 
 >   Fills given string with padding to have at least the given length. 
 
 #### <a name="ensure-seq"> Function `ensure-seq` 
 
-Argument List: `([&zwj;x])` 
+Argument List: <tt>([&zwj;x])</tt> 
 
 Documentation: 
 >   Given anything that can be made a sequence from, returns that
@@ -1124,14 +1124,14 @@ Documentation:
 
 #### <a name="equivalent-implications?"> Function `equivalent-implications?` 
 
-Argument List: `([&zwj;impls-1 impls-2])` 
+Argument List: <tt>([&zwj;impls-1 impls-2])</tt> 
 
 Documentation: 
 >   Returns true iff the two seqs of implications are equivalent. 
 
 #### <a name="exact-integer-sqrt"> Function `exact-integer-sqrt` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   (exact-integer-sqrt n) expects a non-negative integer n, and returns [s r] where n = s^2+r and n < (s+1)^2.  In other words, it returns the floor of the square root and the 'remainder'.
@@ -1139,7 +1139,7 @@ Documentation:
 
 #### <a name="exists"> Function `exists` 
 
-Argument List: `([&zwj;bindings condition])` 
+Argument List: <tt>([&zwj;bindings condition])</tt> 
 
 Documentation: 
 >   Implements logical exists quantor. Bindings is of the form [var-1
@@ -1147,7 +1147,7 @@ Documentation:
 
 #### <a name="explore-attributes"> Function `explore-attributes` 
 
-Argument List: `([&zwj;ctx & options__314__auto__])` 
+Argument List: <tt>([&zwj;ctx & options__314__auto__])</tt> 
 
 Documentation: 
 >   Performs attribute exploration in given context. Returns a hashmap
@@ -1178,7 +1178,7 @@ Documentation:
 
 #### <a name="expt"> Function `expt` 
 
-Argument List: `([&zwj;a b])` 
+Argument List: <tt>([&zwj;a b])</tt> 
 
 Documentation: 
 >   Exponentiation of arguments. Is exact if given arguments are exact
@@ -1186,21 +1186,21 @@ Documentation:
 
 #### <a name="extents"> Function `extents` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Computes a sequence of all extents of ctx, in a lectic order. 
 
 #### <a name="first-non-nil"> Function `first-non-nil` 
 
-Argument List: `([&zwj;seq])` 
+Argument List: <tt>([&zwj;seq])</tt> 
 
 Documentation: 
 >   Returns first non-nil element in seq, or nil if there is none. 
 
 #### <a name="floor"> Function `floor` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   (floor n) returns the greatest integer less than or equal to n.
@@ -1208,7 +1208,7 @@ Documentation:
 
 #### <a name="follows-semantically?"> Function `follows-semantically?` 
 
-Argument List: `([&zwj;implication implications])` 
+Argument List: <tt>([&zwj;implication implications])</tt> 
 
 Documentation: 
 >   Returns true iff implication follows semantically from given
@@ -1216,7 +1216,7 @@ Documentation:
 
 #### <a name="follows?"> Function `follows?` 
 
-Argument List: `([&zwj;implication implications])` 
+Argument List: <tt>([&zwj;implication implications])</tt> 
 
 Documentation: 
 >   Returns true iff implication follows semantically from given
@@ -1224,7 +1224,7 @@ Documentation:
 
 #### <a name="forall"> Function `forall` 
 
-Argument List: `([&zwj;bindings condition])` 
+Argument List: <tt>([&zwj;bindings condition])</tt> 
 
 Documentation: 
 >   Implements logical forall quantor. Bindings is of the form [var-1
@@ -1232,7 +1232,7 @@ Documentation:
 
 #### <a name="frequent-closed-itemsets"> Function `frequent-closed-itemsets` 
 
-Argument List: `([&zwj;context minsupp])` 
+Argument List: <tt>([&zwj;context minsupp])</tt> 
 
 Documentation: 
 >   Computes for context a lazy sequence of all frequent and closed itemsets, given minsupp as
@@ -1240,63 +1240,63 @@ Documentation:
 
 #### <a name="gcd"> Function `gcd` 
 
-Argument List: `([&zwj;a b])` 
+Argument List: <tt>([&zwj;a b])</tt> 
 
 Documentation: 
 >   (gcd a b) returns the greatest common divisor of a and b 
 
 #### <a name="generic-equals"> Function `generic-equals` 
 
-Argument List: `([&zwj;[&zwj;this other] class fields])` 
+Argument List: <tt>([&zwj;[&zwj;this other] class fields])</tt> 
 
 Documentation: 
 >   Implements a generic equals for class on fields. 
 
 #### <a name="get-default-context-format"> Function `get-default-context-format` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns default write format for contexts. 
 
 #### <a name="get-default-lattice-format"> Function `get-default-lattice-format` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns default write format for lattices. 
 
 #### <a name="get-default-layout-format"> Function `get-default-layout-format` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns default write format for layouts. 
 
 #### <a name="get-default-mv-context-format"> Function `get-default-mv-context-format` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns default write format for mv-contexts. 
 
 #### <a name="graph-of-function?"> Function `graph-of-function?` 
 
-Argument List: `([&zwj;relation source target])` 
+Argument List: <tt>([&zwj;relation source target])</tt> 
 
 Documentation: 
 >   Returns true iff relation is the graph of a function from source to target. 
 
 #### <a name="has-lattice-order?"> Function `has-lattice-order?` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Given a lattice checks if its order is indeed a lattice order. 
 
 #### <a name="has-version?"> Function `has-version?` 
 
-Argument List: `([&zwj;{my-major :major, my-minor :minor, my-patch :patch}])` 
+Argument List: <tt>([&zwj;{my-major :major, my-minor :minor, my-patch :patch}])</tt> 
 
 Documentation: 
 >   Compares given version of conexp and returns true if and only if
@@ -1304,35 +1304,35 @@ Documentation:
 
 #### <a name="hash-combine-hash"> Function `hash-combine-hash` 
 
-Argument List: `([&zwj;& args])` 
+Argument List: <tt>([&zwj;& args])</tt> 
 
 Documentation: 
 >   Combines the hashes of all things given. 
 
 #### <a name="holds?"> Function `holds?` 
 
-Argument List: `([&zwj;impl ctx])` 
+Argument List: <tt>([&zwj;impl ctx])</tt> 
 
 Documentation: 
 >   Returns true iff impl holds in given context ctx. 
 
 #### <a name="illegal-argument"> Function `illegal-argument` 
 
-Argument List: `([&zwj;& strings])` 
+Argument List: <tt>([&zwj;& strings])</tt> 
 
 Documentation: 
 >   Throws IllegalArgumentException with given strings as message. 
 
 #### <a name="illegal-state"> Function `illegal-state` 
 
-Argument List: `([&zwj;& strings])` 
+Argument List: <tt>([&zwj;& strings])</tt> 
 
 Documentation: 
 >   Throws IllegalStateException with given strings as message. 
 
 #### <a name="immigrate"> Function `immigrate` 
 
-Argument List: `([&zwj;& ns-names])` 
+Argument List: <tt>([&zwj;& ns-names])</tt> 
 
 Documentation: 
 >   Create a public var in this namespace for each public var in the
@@ -1344,7 +1344,7 @@ Documentation:
 
 #### <a name="impl"> Function `impl` 
 
-Argument List: `([&zwj;& elements])` 
+Argument List: <tt>([&zwj;& elements])</tt> 
 
 Documentation: 
 >   Convenience interface for creating implications.  Write implications just as
@@ -1354,7 +1354,7 @@ Documentation:
 
 #### <a name="implication-context"> Function `implication-context` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   Returns a context for a non-negative number n which has as it's
@@ -1363,14 +1363,14 @@ Documentation:
 
 #### <a name="implication?"> Function `implication?` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Returns true iff thing is an implication. 
 
 #### <a name="improve-basic-order"> Function `improve-basic-order` 
 
-Argument List: `([&zwj;base clop])` 
+Argument List: <tt>([&zwj;base clop])</tt> 
 
 Documentation: 
 >   Improves basic order on the sequence base, where the closure operator
@@ -1378,14 +1378,14 @@ Documentation:
 
 #### <a name="incidence"> Function `incidence` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns the incidence of a context as a set of pairs. 
 
 #### <a name="incident?"> Function `incident?` 
 
-Argument List: `([&zwj;ctx g m])` 
+Argument List: <tt>([&zwj;ctx g m])</tt> 
 
 Documentation: 
 >   Returns true if and only if in context ctx, the object g is
@@ -1393,7 +1393,7 @@ Documentation:
 
 #### <a name="index"> Function `index` 
 
-Argument List: `([&zwj;xrel ks])` 
+Argument List: <tt>([&zwj;xrel ks])</tt> 
 
 Documentation: 
 >   Returns a map of the distinct values of ks in the xrel mapped to a
@@ -1401,42 +1401,42 @@ Documentation:
 
 #### <a name="inf"> Function `inf` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns a function computing the infimum in lattice. 
 
 #### <a name="inf-additive-layout"> Function `inf-additive-layout` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns an infimum additive layout for lattice. 
 
 #### <a name="inits"> Function `inits` 
 
-Argument List: `([&zwj;sqn])` 
+Argument List: <tt>([&zwj;sqn])</tt> 
 
 Documentation: 
 >   Returns a lazy sequence of the beginnings of sqn. 
 
 #### <a name="integer-length"> Function `integer-length` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   Length of integer in binary 
 
 #### <a name="intents"> Function `intents` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Computes a sequence of all intents of ctx, in a lectic order. 
 
 #### <a name="interordinal-scale"> Function `interordinal-scale` 
 
-Argument List: `([&zwj;values] [&zwj;values <= >=] [&zwj;values others <= >=])` 
+Argument List: <tt>([&zwj;values] [&zwj;values <= >=] [&zwj;values others <= >=])</tt> 
 
 Documentation: 
 >   Returns the interordinal scale on the set base, optionally given
@@ -1444,14 +1444,14 @@ Documentation:
 
 #### <a name="intersection"> Function `intersection` 
 
-Argument List: `([&zwj;s1] [&zwj;s1 s2] [&zwj;s1 s2 & sets])` 
+Argument List: <tt>([&zwj;s1] [&zwj;s1 s2] [&zwj;s1 s2 & sets])</tt> 
 
 Documentation: 
 >   Return a set that is the intersection of the input sets 
 
 #### <a name="interval-scale"> Function `interval-scale` 
 
-Argument List: `([&zwj;values] [&zwj;values others] [&zwj;values others < >=])` 
+Argument List: <tt>([&zwj;values] [&zwj;values others] [&zwj;values others < >=])</tt> 
 
 Documentation: 
 >   Returns the interval scale on the set values. Note that values must
@@ -1460,14 +1460,14 @@ Documentation:
 
 #### <a name="invert-context"> Function `invert-context` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Inverts context ctx, that is (G,M,I) gets (G,M,(G x M) \ I). 
 
 #### <a name="irredundant-subset"> Function `irredundant-subset` 
 
-Argument List: `([&zwj;impls])` 
+Argument List: <tt>([&zwj;impls])</tt> 
 
 Documentation: 
 >   Given a set impls of implications, returns an irredundant subset of impls.  Note that
@@ -1475,7 +1475,7 @@ Documentation:
 
 #### <a name="join"> Function `join` 
 
-Argument List: `([&zwj;xrel yrel] [&zwj;xrel yrel km])` 
+Argument List: <tt>([&zwj;xrel yrel] [&zwj;xrel yrel km])</tt> 
 
 Documentation: 
 >   When passed 2 rels, returns the rel corresponding to the natural
@@ -1484,84 +1484,84 @@ Documentation:
 
 #### <a name="latex"> Function `latex` 
 
-Argument List: `([&zwj;this] [&zwj;this choice])` 
+Argument List: <tt>([&zwj;this] [&zwj;this choice])</tt> 
 
 Documentation: 
 >   Returns a string representation of this. 
 
 #### <a name="lattice-atoms"> Function `lattice-atoms` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the lattice atoms of lat. 
 
 #### <a name="lattice-coatoms"> Function `lattice-coatoms` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the lattice coatoms of lat. 
 
 #### <a name="lattice-doubly-irreducibles"> Function `lattice-doubly-irreducibles` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns all (i.e. sup and inf) irreducible elements of lattice lat. 
 
 #### <a name="lattice-inf-irreducibles"> Function `lattice-inf-irreducibles` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the inf-irreducible elements of lattice lat. 
 
 #### <a name="lattice-lower-neighbours"> Function `lattice-lower-neighbours` 
 
-Argument List: `([&zwj;lat y])` 
+Argument List: <tt>([&zwj;lat y])</tt> 
 
 Documentation: 
 >   Returns all direct lower neighbours of y in lattice lat. 
 
 #### <a name="lattice-one"> Function `lattice-one` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the one element of lattice lat. 
 
 #### <a name="lattice-sup-irreducibles"> Function `lattice-sup-irreducibles` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the sup-irreducible elements of lattice lat. 
 
 #### <a name="lattice-upper-neighbours"> Function `lattice-upper-neighbours` 
 
-Argument List: `([&zwj;lat x])` 
+Argument List: <tt>([&zwj;lat x])</tt> 
 
 Documentation: 
 >   Returns all direct upper neighbours of x in lattice lat. 
 
 #### <a name="lattice-zero"> Function `lattice-zero` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the zero element of lattice lat. 
 
 #### <a name="lcm"> Function `lcm` 
 
-Argument List: `([&zwj;a b])` 
+Argument List: <tt>([&zwj;a b])</tt> 
 
 Documentation: 
 >   (lcm a b) returns the least common multiple of a and b 
 
 #### <a name="lectic-<"> Function `lectic-<` 
 
-Argument List: `([&zwj;base A B])` 
+Argument List: <tt>([&zwj;base A B])</tt> 
 
 Documentation: 
 >   Implements lectic ordering. The basic order is given by the ordering of base
@@ -1569,7 +1569,7 @@ Documentation:
 
 #### <a name="lectic-<_i"> Function `lectic-<_i` 
 
-Argument List: `([&zwj;base i A B])` 
+Argument List: <tt>([&zwj;base i A B])</tt> 
 
 Documentation: 
 >   Implements lectic < at position i. The basic order is given by the ordering
@@ -1579,91 +1579,91 @@ Documentation:
 
 #### <a name="list-context-formats"> Function `list-context-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known context IO formats, i.e. formats for which reading and writing is defined. 
 
 #### <a name="list-context-input-formats"> Function `list-context-input-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known context input formats 
 
 #### <a name="list-context-output-formats"> Function `list-context-output-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known context input formats 
 
 #### <a name="list-lattice-formats"> Function `list-lattice-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known lattice IO formats, i.e. formats for which reading and writing is defined. 
 
 #### <a name="list-lattice-input-formats"> Function `list-lattice-input-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known lattice input formats 
 
 #### <a name="list-lattice-output-formats"> Function `list-lattice-output-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known lattice input formats 
 
 #### <a name="list-layout-formats"> Function `list-layout-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known layout IO formats, i.e. formats for which reading and writing is defined. 
 
 #### <a name="list-layout-input-formats"> Function `list-layout-input-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known layout input formats 
 
 #### <a name="list-layout-output-formats"> Function `list-layout-output-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known layout input formats 
 
 #### <a name="list-mv-context-formats"> Function `list-mv-context-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known mv-context IO formats, i.e. formats for which reading and writing is defined. 
 
 #### <a name="list-mv-context-input-formats"> Function `list-mv-context-input-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known mv-context input formats 
 
 #### <a name="list-mv-context-output-formats"> Function `list-mv-context-output-formats` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns a list of known mv-context input formats 
 
 #### <a name="luxenburger-base"> Function `luxenburger-base` 
 
-Argument List: `([&zwj;context minsupp minconf])` 
+Argument List: <tt>([&zwj;context minsupp minconf])</tt> 
 
 Documentation: 
 >   Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
@@ -1671,7 +1671,7 @@ Documentation:
 
 #### <a name="luxenburger-basis"> Function `luxenburger-basis` 
 
-Argument List: `([&zwj;context minsupp minconf])` 
+Argument List: <tt>([&zwj;context minsupp minconf])</tt> 
 
 Documentation: 
 >   Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
@@ -1679,7 +1679,7 @@ Documentation:
 
 #### <a name="make-context"> Function `make-context` 
 
-Argument List: `([&zwj;objects attributes incidence])` 
+Argument List: <tt>([&zwj;objects attributes incidence])</tt> 
 
 Documentation: 
 >   Standard constructor for contexts. Takes a sequence of objects,
@@ -1692,7 +1692,7 @@ Documentation:
 
 #### <a name="make-context-from-matrix"> Function `make-context-from-matrix` 
 
-Argument List: `([&zwj;G M bits])` 
+Argument List: <tt>([&zwj;G M bits])</tt> 
 
 Documentation: 
 >   Given objects G and attribute M and an incidence matrix constructs
@@ -1701,7 +1701,7 @@ Documentation:
 
 #### <a name="make-context-nc"> Function `make-context-nc` 
 
-Argument List: `([&zwj;objects attributes incidence])` 
+Argument List: <tt>([&zwj;objects attributes incidence])</tt> 
 
 Documentation: 
 >   Context constructor similar to make-context, but does not do any
@@ -1709,7 +1709,7 @@ Documentation:
 
 #### <a name="make-handler"> Function `make-handler` 
 
-Argument List: `([&zwj;& options__314__auto__])` 
+Argument List: <tt>([&zwj;& options__314__auto__])</tt> 
 
 Documentation: 
 >   Creates a handler for attribute exploration. Valid keys are
@@ -1719,14 +1719,14 @@ Documentation:
 
 #### <a name="make-implication"> Function `make-implication` 
 
-Argument List: `([&zwj;premise conclusion])` 
+Argument List: <tt>([&zwj;premise conclusion])</tt> 
 
 Documentation: 
 >   Creates an implication (premise => conclusion \ premise). 
 
 #### <a name="make-lattice"> Function `make-lattice` 
 
-Argument List: `([&zwj;& args])` 
+Argument List: <tt>([&zwj;& args])</tt> 
 
 Documentation: 
 >   Standard constructor for makeing lattice. Call with two arguments
@@ -1741,7 +1741,7 @@ Documentation:
 
 #### <a name="make-lattice-nc"> Function `make-lattice-nc` 
 
-Argument List: `([&zwj;base-set order-function] [&zwj;base-set inf sup] [&zwj;base-set order-function inf sup])` 
+Argument List: <tt>([&zwj;base-set order-function] [&zwj;base-set inf sup] [&zwj;base-set order-function inf sup])</tt> 
 
 Documentation: 
 >   Creates a new lattice from the given arguments, without any
@@ -1749,7 +1749,7 @@ Documentation:
 
 #### <a name="make-mv-context"> Function `make-mv-context` 
 
-Argument List: `([&zwj;objects attributes incidence])` 
+Argument List: <tt>([&zwj;objects attributes incidence])</tt> 
 
 Documentation: 
 >   Constructs a many-valued context from a set of objects, a set of
@@ -1758,7 +1758,7 @@ Documentation:
 
 #### <a name="make-mv-context-from-matrix"> Function `make-mv-context-from-matrix` 
 
-Argument List: `([&zwj;objects attributes values])` 
+Argument List: <tt>([&zwj;objects attributes values])</tt> 
 
 Documentation: 
 >   Creates a many-valued context from a given matrix of
@@ -1769,7 +1769,7 @@ Documentation:
 
 #### <a name="make-mv-context-nc"> Function `make-mv-context-nc` 
 
-Argument List: `([&zwj;objects attributes incidence])` 
+Argument List: <tt>([&zwj;objects attributes incidence])</tt> 
 
 Documentation: 
 >   Just creates a many-valued context from a set of objects, a set of
@@ -1778,7 +1778,7 @@ Documentation:
 
 #### <a name="map-by-fn"> Function `map-by-fn` 
 
-Argument List: `([&zwj;function keys])` 
+Argument List: <tt>([&zwj;function keys])</tt> 
 
 Documentation: 
 >   Returns a hash map with the values of keys as keys and their values
@@ -1786,21 +1786,21 @@ Documentation:
 
 #### <a name="map-invert"> Function `map-invert` 
 
-Argument List: `([&zwj;m])` 
+Argument List: <tt>([&zwj;m])</tt> 
 
 Documentation: 
 >   Returns the map with the vals mapped to the keys. 
 
 #### <a name="memo-fn"> Function `memo-fn` 
 
-Argument List: `([&zwj;name args & body])` 
+Argument List: <tt>([&zwj;name args & body])</tt> 
 
 Documentation: 
 >   Defines memoized, anonymous function. 
 
 #### <a name="minimal-generating-subsets"> Function `minimal-generating-subsets` 
 
-Argument List: `([&zwj;clop A])` 
+Argument List: <tt>([&zwj;clop A])</tt> 
 
 Documentation: 
 >   Given a set A and a closure operator clop returns all subsets B of
@@ -1808,7 +1808,7 @@ Documentation:
 
 #### <a name="minimal-hypergraph-transversals"> Function `minimal-hypergraph-transversals` 
 
-Argument List: `([&zwj;vertices edges])` 
+Argument List: <tt>([&zwj;vertices edges])</tt> 
 
 Documentation: 
 >   Returns all minimal hypergraph transversals of the hypergraph defined by «edges» on the
@@ -1816,7 +1816,7 @@ Documentation:
 
 #### <a name="minimal-implication-set?"> Function `minimal-implication-set?` 
 
-Argument List: `([&zwj;impl-set])` 
+Argument List: <tt>([&zwj;impl-set])</tt> 
 
 Documentation: 
 >   Checks whether given set of implications is minimal, i.e. no
@@ -1824,7 +1824,7 @@ Documentation:
 
 #### <a name="minimum-set-covers"> Function `minimum-set-covers` 
 
-Argument List: `([&zwj;base-set sets])` 
+Argument List: <tt>([&zwj;base-set sets])</tt> 
 
 Documentation: 
 >   For a given set base-set and a collection of sets returns all subcollections of sets such that
@@ -1832,14 +1832,14 @@ Documentation:
 
 #### <a name="modular?"> Function `modular?` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Checks (primitively) whether given lattice lat is modular or not. 
 
 #### <a name="mv-context-to-string"> Function `mv-context-to-string` 
 
-Argument List: `([&zwj;mv-ctx] [&zwj;mv-ctx order-on-objects order-on-attributes])` 
+Argument List: <tt>([&zwj;mv-ctx] [&zwj;mv-ctx order-on-objects order-on-attributes])</tt> 
 
 Documentation: 
 >   Returns a string representing the given many-valued context mv-ctx
@@ -1847,7 +1847,7 @@ Documentation:
 
 #### <a name="name-with-attributes"> Function `name-with-attributes` 
 
-Argument List: `([&zwj;name macro-args])` 
+Argument List: <tt>([&zwj;name macro-args])</tt> 
 
 Documentation: 
 >   To be used in macro definitions.
@@ -1862,14 +1862,14 @@ Documentation:
 
 #### <a name="new-by-name"> Function `new-by-name` 
 
-Argument List: `([&zwj;class-name & args])` 
+Argument List: <tt>([&zwj;class-name & args])</tt> 
 
 Documentation: 
 >   Constructs a Java object whose class is specified by a String. 
 
 #### <a name="next-closed-set"> Function `next-closed-set` 
 
-Argument List: `([&zwj;base clop A])` 
+Argument List: <tt>([&zwj;base clop A])</tt> 
 
 Documentation: 
 >   Computes next closed set of the closure operator clop after A with
@@ -1879,7 +1879,7 @@ Documentation:
 
 #### <a name="next-closed-set-in-family"> Function `next-closed-set-in-family` 
 
-Argument List: `([&zwj;predicate base clop A])` 
+Argument List: <tt>([&zwj;predicate base clop A])</tt> 
 
 Documentation: 
 >   Computes next closed set as with next-closed-set, which is in the
@@ -1891,14 +1891,14 @@ Documentation:
 
 #### <a name="nominal-scale"> Function `nominal-scale` 
 
-Argument List: `([&zwj;values] [&zwj;values others])` 
+Argument List: <tt>([&zwj;values] [&zwj;values others])</tt> 
 
 Documentation: 
 >   Returns the nominal scale on the set base. 
 
 #### <a name="not-yet-implemented"> Function `not-yet-implemented` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Throws UnsupportedOperationException with "Not yet implemented"
@@ -1906,84 +1906,84 @@ Documentation:
 
 #### <a name="now"> Function `now` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Returns the current time in a human readable format. 
 
 #### <a name="ns-doc"> Function `ns-doc` 
 
-Argument List: `([&zwj;doc])` 
+Argument List: <tt>([&zwj;doc])</tt> 
 
 Documentation: 
 >   Sets the documentation of the current namespace to be doc. 
 
 #### <a name="null-context"> Function `null-context` 
 
-Argument List: `([&zwj;base-set])` 
+Argument List: <tt>([&zwj;base-set])</tt> 
 
 Documentation: 
 >   Returns context with no crosses. 
 
 #### <a name="object-clarified?"> Function `object-clarified?` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Tests whether given context ctx is object clarified. 
 
 #### <a name="object-concept"> Function `object-concept` 
 
-Argument List: `([&zwj;ctx g])` 
+Argument List: <tt>([&zwj;ctx g])</tt> 
 
 Documentation: 
 >   Returns the object concept of the given object g in context ctx. 
 
 #### <a name="object-derivation"> Function `object-derivation` 
 
-Argument List: `([&zwj;ctx objects])` 
+Argument List: <tt>([&zwj;ctx objects])</tt> 
 
 Documentation: 
 >   Computes set of attributes common to all objects in context. 
 
 #### <a name="object-reduced?"> Function `object-reduced?` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Tests whether given context ctx is object-reduced or not. 
 
 #### <a name="objects"> Function `objects` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns the objects of a context. 
 
 #### <a name="odprime"> Function `odprime` 
 
-Argument List: `([&zwj;ctx set-of-objects])` 
+Argument List: <tt>([&zwj;ctx set-of-objects])</tt> 
 
 Documentation: 
 >   Computes double prime in context ctx for the given set-of-objects. 
 
 #### <a name="one-context"> Function `one-context` 
 
-Argument List: `([&zwj;base-set])` 
+Argument List: <tt>([&zwj;base-set])</tt> 
 
 Documentation: 
 >   Returns context full of crosses. 
 
 #### <a name="oprime"> Function `oprime` 
 
-Argument List: `([&zwj;ctx objects])` 
+Argument List: <tt>([&zwj;ctx objects])</tt> 
 
 Documentation: 
 >   Computes set of attributes common to all objects in context. 
 
 #### <a name="order"> Function `order` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns a function of one or two arguments representing the order
@@ -1992,7 +1992,7 @@ Documentation:
 
 #### <a name="order-by"> Function `order-by` 
 
-Argument List: `([&zwj;sequence])` 
+Argument List: <tt>([&zwj;sequence])</tt> 
 
 Documentation: 
 >   Returns a function on two arguments a and b that returns true if and only if b occurs
@@ -2000,7 +2000,7 @@ Documentation:
 
 #### <a name="ordinal-scale"> Function `ordinal-scale` 
 
-Argument List: `([&zwj;values] [&zwj;values <=] [&zwj;values others <=])` 
+Argument List: <tt>([&zwj;values] [&zwj;values <=] [&zwj;values others <=])</tt> 
 
 Documentation: 
 >   Returns the ordinal scale on the set values, optionally given an
@@ -2008,7 +2008,7 @@ Documentation:
 
 #### <a name="partial-max"> Function `partial-max` 
 
-Argument List: `([&zwj;<= xs])` 
+Argument List: <tt>([&zwj;<= xs])</tt> 
 
 Documentation: 
 >   For a given partial order <= and given elements returns the maximal
@@ -2016,7 +2016,7 @@ Documentation:
 
 #### <a name="partial-min"> Function `partial-min` 
 
-Argument List: `([&zwj;<= xs])` 
+Argument List: <tt>([&zwj;<= xs])</tt> 
 
 Documentation: 
 >   For a given partial order <= and given elements returns the minimal
@@ -2024,14 +2024,14 @@ Documentation:
 
 #### <a name="premise"> Function `premise` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Returns premise of given object. 
 
 #### <a name="print-context"> Function `print-context` 
 
-Argument List: `([&zwj;ctx & args])` 
+Argument List: <tt>([&zwj;ctx & args])</tt> 
 
 Documentation: 
 >   Prints the result of applying context-to-string to the given
@@ -2039,7 +2039,7 @@ Documentation:
 
 #### <a name="prod"> Function `prod` 
 
-Argument List: `([&zwj;index start end & expr])` 
+Argument List: <tt>([&zwj;index start end & expr])</tt> 
 
 Documentation: 
 >   Computes the product of expr for indices from start to end, named
@@ -2047,14 +2047,14 @@ Documentation:
 
 #### <a name="project"> Function `project` 
 
-Argument List: `([&zwj;xrel ks])` 
+Argument List: <tt>([&zwj;xrel ks])</tt> 
 
 Documentation: 
 >   Returns a rel of the elements of xrel with only the keys in ks 
 
 #### <a name="proper-conclusion"> Function `proper-conclusion` 
 
-Argument List: `([&zwj;ctx A])` 
+Argument List: <tt>([&zwj;ctx A])</tt> 
 
 Documentation: 
 >   Returns all elements which are implied in context ctx by A but are neither contained in A or
@@ -2062,7 +2062,7 @@ Documentation:
 
 #### <a name="proper-premise-implications"> Function `proper-premise-implications` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns all implications based on the proper premises of the
@@ -2070,7 +2070,7 @@ Documentation:
 
 #### <a name="proper-premise?"> Function `proper-premise?` 
 
-Argument List: `([&zwj;ctx A])` 
+Argument List: <tt>([&zwj;ctx A])</tt> 
 
 Documentation: 
 >   Returns true iff set A is a subset of the attributes of context ctx
@@ -2078,21 +2078,21 @@ Documentation:
 
 #### <a name="proper-premises"> Function `proper-premises` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns the proper premises of the given context ctx as a lazy sequence. 
 
 #### <a name="proper-premises-for-attribute"> Function `proper-premises-for-attribute` 
 
-Argument List: `([&zwj;ctx m])` 
+Argument List: <tt>([&zwj;ctx m])</tt> 
 
 Documentation: 
 >   Returns all proper premises for the attribute «m» in the formal context «ctx». 
 
 #### <a name="pseudo-clop-by-implications"> Function `pseudo-clop-by-implications` 
 
-Argument List: `([&zwj;implications])` 
+Argument List: <tt>([&zwj;implications])</tt> 
 
 Documentation: 
 >   Returns for a given set of implications the corresponding closure
@@ -2100,7 +2100,7 @@ Documentation:
 
 #### <a name="pseudo-close-under-implications"> Function `pseudo-close-under-implications` 
 
-Argument List: `([&zwj;implications set])` 
+Argument List: <tt>([&zwj;implications set])</tt> 
 
 Documentation: 
 >   Computes smallest superset of set being pseudo-closed under given
@@ -2108,21 +2108,21 @@ Documentation:
 
 #### <a name="pseudo-intents"> Function `pseudo-intents` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns the pseudo intents of the given context ctx. 
 
 #### <a name="quit"> Function `quit` 
 
-Argument List: `([&zwj;])` 
+Argument List: <tt>([&zwj;])</tt> 
 
 Documentation: 
 >   Quits conexp-clj. 
 
 #### <a name="rand-context"> Function `rand-context` 
 
-Argument List: `([&zwj;base-set fill-rate] [&zwj;objects attributes fill-rate])` 
+Argument List: <tt>([&zwj;base-set fill-rate] [&zwj;objects attributes fill-rate])</tt> 
 
 Documentation: 
 >   Randomly fills context on base-set (or on objects and attributes)
@@ -2132,7 +2132,7 @@ Documentation:
 
 #### <a name="random-context"> Function `random-context` 
 
-Argument List: `([&zwj;base-set fill-rate] [&zwj;objects attributes fill-rate])` 
+Argument List: <tt>([&zwj;base-set fill-rate] [&zwj;objects attributes fill-rate])</tt> 
 
 Documentation: 
 >   Randomly fills context on base-set (or on objects and attributes)
@@ -2142,7 +2142,7 @@ Documentation:
 
 #### <a name="random-contexts"> Function `random-contexts` 
 
-Argument List: `([&zwj;number upper-limit])` 
+Argument List: <tt>([&zwj;number upper-limit])</tt> 
 
 Documentation: 
 >   Returns a sequence of number contexts, with random fill rate and random
@@ -2150,35 +2150,35 @@ Documentation:
 
 #### <a name="read-context"> Function `read-context` 
 
-Argument List: `([&zwj;file] [&zwj;file explicit-format])` 
+Argument List: <tt>([&zwj;file] [&zwj;file explicit-format])</tt> 
 
 Documentation: 
 >   Reads context from file, automatically determining the format used. 
 
 #### <a name="read-lattice"> Function `read-lattice` 
 
-Argument List: `([&zwj;file] [&zwj;file explicit-format])` 
+Argument List: <tt>([&zwj;file] [&zwj;file explicit-format])</tt> 
 
 Documentation: 
 >   Reads lattice from file, automatically determining the format used. 
 
 #### <a name="read-layout"> Function `read-layout` 
 
-Argument List: `([&zwj;file] [&zwj;file explicit-format])` 
+Argument List: <tt>([&zwj;file] [&zwj;file explicit-format])</tt> 
 
 Documentation: 
 >   Reads layout from file, automatically determining the format used. 
 
 #### <a name="read-mv-context"> Function `read-mv-context` 
 
-Argument List: `([&zwj;file] [&zwj;file explicit-format])` 
+Argument List: <tt>([&zwj;file] [&zwj;file explicit-format])</tt> 
 
 Documentation: 
 >   Reads mv-context from file, automatically determining the format used. 
 
 #### <a name="reduce!"> Function `reduce!` 
 
-Argument List: `([&zwj;fn initial-value coll])` 
+Argument List: <tt>([&zwj;fn initial-value coll])</tt> 
 
 Documentation: 
 >   Does the same as reduce, but calls transient on the initial value
@@ -2186,28 +2186,28 @@ Documentation:
 
 #### <a name="reduce-attributes"> Function `reduce-attributes` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Attribute reduction for ctx. 
 
 #### <a name="reduce-context"> Function `reduce-context` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Reduces context ctx. 
 
 #### <a name="reduce-objects"> Function `reduce-objects` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Object reduction for ctx. 
 
 #### <a name="reflexive-transitive-closure"> Function `reflexive-transitive-closure` 
 
-Argument List: `([&zwj;base-set pairs])` 
+Argument List: <tt>([&zwj;base-set pairs])</tt> 
 
 Documentation: 
 >   Computes the reflexive, transitive closure of a given set of pairs
@@ -2215,49 +2215,49 @@ Documentation:
 
 #### <a name="rename"> Function `rename` 
 
-Argument List: `([&zwj;xrel kmap])` 
+Argument List: <tt>([&zwj;xrel kmap])</tt> 
 
 Documentation: 
 >   Returns a rel of the maps in xrel with the keys in kmap renamed to the vals in kmap 
 
 #### <a name="rename-attributes"> Function `rename-attributes` 
 
-Argument List: `([&zwj;ctx old-to-new])` 
+Argument List: <tt>([&zwj;ctx old-to-new])</tt> 
 
 Documentation: 
 >   Rename attributes in ctx by given function old-to-new. 
 
 #### <a name="rename-keys"> Function `rename-keys` 
 
-Argument List: `([&zwj;map kmap])` 
+Argument List: <tt>([&zwj;map kmap])</tt> 
 
 Documentation: 
 >   Returns the map with the keys in kmap renamed to the vals in kmap 
 
 #### <a name="rename-objects"> Function `rename-objects` 
 
-Argument List: `([&zwj;ctx old-to-new])` 
+Argument List: <tt>([&zwj;ctx old-to-new])</tt> 
 
 Documentation: 
 >   Rename objects in ctx by given function old-to-new. 
 
 #### <a name="respects?"> Function `respects?` 
 
-Argument List: `([&zwj;set impl])` 
+Argument List: <tt>([&zwj;set impl])</tt> 
 
 Documentation: 
 >   Returns true iff set respects given implication impl. 
 
 #### <a name="restrict-concept"> Function `restrict-concept` 
 
-Argument List: `([&zwj;concept subcontext])` 
+Argument List: <tt>([&zwj;concept subcontext])</tt> 
 
 Documentation: 
 >   Restricts the given concept to the given subcontext. 
 
 #### <a name="round"> Function `round` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   (round n) rounds to the nearest integer.
@@ -2265,14 +2265,14 @@ Documentation:
 
 #### <a name="ryssel-base"> Function `ryssel-base` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns the implications computed by Ryssels Algorithm, as a lazy sequence. 
 
 #### <a name="scale-mv-context"> Function `scale-mv-context` 
 
-Argument List: `([&zwj;mv-ctx scales] [&zwj;mv-ctx scales default])` 
+Argument List: <tt>([&zwj;mv-ctx scales] [&zwj;mv-ctx scales default])</tt> 
 
 Documentation: 
 >   Scales given many-valued context mv-ctx with given scales. scales must be a map from attributes m
@@ -2283,7 +2283,7 @@ Documentation:
 
 #### <a name="scale-mv-context-with"> Function `scale-mv-context-with` 
 
-Argument List: `([&zwj;ctx & scales])` 
+Argument List: <tt>([&zwj;ctx & scales])</tt> 
 
 Documentation: 
 >   Scales the given many-valued context ctx with the given scales. These are of the form
@@ -2304,49 +2304,49 @@ Documentation:
 
 #### <a name="select"> Function `select` 
 
-Argument List: `([&zwj;pred xset])` 
+Argument List: <tt>([&zwj;pred xset])</tt> 
 
 Documentation: 
 >   Returns a set of the elements for which pred is true 
 
 #### <a name="seqable?"> Function `seqable?` 
 
-Argument List: `([&zwj;x])` 
+Argument List: <tt>([&zwj;x])</tt> 
 
 Documentation: 
 >   Returns true if (seq x) will succeed, false otherwise. 
 
 #### <a name="set-default-context-format!"> Function `set-default-context-format!` 
 
-Argument List: `([&zwj;format__3637__auto__])` 
+Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for contexts to format. 
 
 #### <a name="set-default-lattice-format!"> Function `set-default-lattice-format!` 
 
-Argument List: `([&zwj;format__3637__auto__])` 
+Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for lattices to format. 
 
 #### <a name="set-default-layout-format!"> Function `set-default-layout-format!` 
 
-Argument List: `([&zwj;format__3637__auto__])` 
+Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for layouts to format. 
 
 #### <a name="set-default-mv-context-format!"> Function `set-default-mv-context-format!` 
 
-Argument List: `([&zwj;format__3637__auto__])` 
+Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for mv-contexts to format. 
 
 #### <a name="set-of"> Function `set-of` 
 
-Argument List: `([&zwj;thing & condition])` 
+Argument List: <tt>([&zwj;thing & condition])</tt> 
 
 Documentation: 
 >   Macro for writing sets as mathematicians do (at least similar to
@@ -2367,7 +2367,7 @@ Documentation:
 
 #### <a name="set-of-range"> Function `set-of-range` 
 
-Argument List: `([&zwj;end] [&zwj;start end] [&zwj;start end step])` 
+Argument List: <tt>([&zwj;end] [&zwj;start end] [&zwj;start end step])</tt> 
 
 Documentation: 
 >   Returns a set of all numbers from start upto (but not including) end,
@@ -2375,14 +2375,14 @@ Documentation:
 
 #### <a name="singleton?"> Function `singleton?` 
 
-Argument List: `([&zwj;x])` 
+Argument List: <tt>([&zwj;x])</tt> 
 
 Documentation: 
 >   Returns true iff given thing is a singleton sequence or set. 
 
 #### <a name="smallest-bond"> Function `smallest-bond` 
 
-Argument List: `([&zwj;ctx-1 ctx-2 rel])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2 rel])</tt> 
 
 Documentation: 
 >   Returns the smallest bond between ctx-1 and ctx-2 that has the
@@ -2390,14 +2390,14 @@ Documentation:
 
 #### <a name="sort-by-first"> Function `sort-by-first` 
 
-Argument List: `([&zwj;x y])` 
+Argument List: <tt>([&zwj;x y])</tt> 
 
 Documentation: 
 >   Ensures that pairs are ordered by first entry first. 
 
 #### <a name="sort-by-second"> Function `sort-by-second` 
 
-Argument List: `([&zwj;x y])` 
+Argument List: <tt>([&zwj;x y])</tt> 
 
 Documentation: 
 >   Ensures that pairs are ordered by second entry first. This gives
@@ -2405,7 +2405,7 @@ Documentation:
 
 #### <a name="sound-implication-set?"> Function `sound-implication-set?` 
 
-Argument List: `([&zwj;ctx impl-set])` 
+Argument List: <tt>([&zwj;ctx impl-set])</tt> 
 
 Documentation: 
 >   Checks whether given set of implications is sound, i.e. every
@@ -2413,7 +2413,7 @@ Documentation:
 
 #### <a name="split-at-first"> Function `split-at-first` 
 
-Argument List: `([&zwj;predicate sequence])` 
+Argument List: <tt>([&zwj;predicate sequence])</tt> 
 
 Documentation: 
 >   Splits given sequence at first element satisfing predicate.
@@ -2421,7 +2421,7 @@ Documentation:
 
 #### <a name="split-at-last"> Function `split-at-last` 
 
-Argument List: `([&zwj;predicate sequence])` 
+Argument List: <tt>([&zwj;predicate sequence])</tt> 
 
 Documentation: 
 >   Splits given sequence at last element satisfing predicate.
@@ -2429,28 +2429,28 @@ Documentation:
 
 #### <a name="sqrt"> Function `sqrt` 
 
-Argument List: `([&zwj;n])` 
+Argument List: <tt>([&zwj;n])</tt> 
 
 Documentation: 
 >   Square root, but returns exact number if possible. 
 
 #### <a name="standard-context"> Function `standard-context` 
 
-Argument List: `([&zwj;lat])` 
+Argument List: <tt>([&zwj;lat])</tt> 
 
 Documentation: 
 >   Returns the standard context of lattice lat. 
 
 #### <a name="standard-layout"> Function `standard-layout` 
 
-Argument List: `` 
+Argument List: <tt></tt> 
 
 Documentation: 
 >   Standard layout function. Call on a lattice to get a layout. 
 
 #### <a name="stem-base"> Function `stem-base` 
 
-Argument List: `([&zwj;ctx] [&zwj;ctx background-knowledge])` 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx background-knowledge])</tt> 
 
 Documentation: 
 >   Returns stem base of given context. Uses background-knowledge as
@@ -2459,35 +2459,35 @@ Documentation:
 
 #### <a name="stem-base-from-base"> Function `stem-base-from-base` 
 
-Argument List: `([&zwj;implications])` 
+Argument List: <tt>([&zwj;implications])</tt> 
 
 Documentation: 
 >   For a given set of implications returns its stem-base. 
 
 #### <a name="subcontext?"> Function `subcontext?` 
 
-Argument List: `([&zwj;ctx-1 ctx-2])` 
+Argument List: <tt>([&zwj;ctx-1 ctx-2])</tt> 
 
 Documentation: 
 >   Tests whether ctx-1 is a subcontext ctx-2 or not. 
 
 #### <a name="subset?"> Function `subset?` 
 
-Argument List: `([&zwj;set1 set2])` 
+Argument List: <tt>([&zwj;set1 set2])</tt> 
 
 Documentation: 
 >   Is set1 a subset of set2? 
 
 #### <a name="subsets"> Function `subsets` 
 
-Argument List: `([&zwj;set])` 
+Argument List: <tt>([&zwj;set])</tt> 
 
 Documentation: 
 >   Returns all subsets of set. 
 
 #### <a name="sum"> Function `sum` 
 
-Argument List: `([&zwj;index start end & expr])` 
+Argument List: <tt>([&zwj;index start end & expr])</tt> 
 
 Documentation: 
 >   Computes the sum of expr for indices from start to end, named as
@@ -2495,21 +2495,21 @@ Documentation:
 
 #### <a name="sup"> Function `sup` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns a function computing the supremum in lattice. 
 
 #### <a name="superset?"> Function `superset?` 
 
-Argument List: `([&zwj;set1 set2])` 
+Argument List: <tt>([&zwj;set1 set2])</tt> 
 
 Documentation: 
 >   Is set1 a superset of set2? 
 
 #### <a name="support"> Function `support` 
 
-Argument List: `([&zwj;thing ctx])` 
+Argument List: <tt>([&zwj;thing ctx])</tt> 
 
 Documentation: 
 >   Computes the support of the set of attributes B in context ctx. If an implications is given,
@@ -2517,14 +2517,14 @@ Documentation:
 
 #### <a name="tails"> Function `tails` 
 
-Argument List: `([&zwj;sqn])` 
+Argument List: <tt>([&zwj;sqn])</tt> 
 
 Documentation: 
 >   Returns a lazy sequence of the tails of sqn. 
 
 #### <a name="test-conexp"> Function `test-conexp` 
 
-Argument List: `([&zwj;] [&zwj;with-contrib?])` 
+Argument List: <tt>([&zwj;] [&zwj;with-contrib?])</tt> 
 
 Documentation: 
 >   Runs tests for conexp. If with-contrib? is given and true, tests
@@ -2532,7 +2532,7 @@ Documentation:
 
 #### <a name="tests-to-run"> Function `tests-to-run` 
 
-Argument List: `([&zwj;& namespaces])` 
+Argument List: <tt>([&zwj;& namespaces])</tt> 
 
 Documentation: 
 >   Defines tests to run when the namespace in which this macro is
@@ -2541,7 +2541,7 @@ Documentation:
 
 #### <a name="to-set"> Function `to-set` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Converts given argument «thing» to a set. If it is a number,
@@ -2550,7 +2550,7 @@ Documentation:
 
 #### <a name="topological-sort"> Function `topological-sort` 
 
-Argument List: `([&zwj;comp coll])` 
+Argument List: <tt>([&zwj;comp coll])</tt> 
 
 Documentation: 
 >   Returns a linear extension of the given collection coll and the
@@ -2558,14 +2558,14 @@ Documentation:
 
 #### <a name="transitive-closure"> Function `transitive-closure` 
 
-Argument List: `([&zwj;pairs])` 
+Argument List: <tt>([&zwj;pairs])</tt> 
 
 Documentation: 
 >   Computes transitive closure of a given set of pairs. 
 
 #### <a name="transitive-reduction"> Function `transitive-reduction` 
 
-Argument List: `([&zwj;pairs] [&zwj;base pred])` 
+Argument List: <tt>([&zwj;pairs] [&zwj;base pred])</tt> 
 
 Documentation: 
 >   Returns for a set of pairs its transitive reduction. Alternatively,
@@ -2578,42 +2578,42 @@ Documentation:
 
 #### <a name="union"> Function `union` 
 
-Argument List: `([&zwj;] [&zwj;s1] [&zwj;s1 s2] [&zwj;s1 s2 & sets])` 
+Argument List: <tt>([&zwj;] [&zwj;s1] [&zwj;s1 s2] [&zwj;s1 s2 & sets])</tt> 
 
 Documentation: 
 >   Return a set that is the union of the input sets 
 
 #### <a name="unsupported-operation"> Function `unsupported-operation` 
 
-Argument List: `([&zwj;& strings])` 
+Argument List: <tt>([&zwj;& strings])</tt> 
 
 Documentation: 
 >   Throws UnsupportedOperationException with given strings as message. 
 
 #### <a name="up-arrows"> Function `up-arrows` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Computes the up arrow relation of ctx. 
 
 #### <a name="up-down-arrows"> Function `up-down-arrows` 
 
-Argument List: `([&zwj;ctx])` 
+Argument List: <tt>([&zwj;ctx])</tt> 
 
 Documentation: 
 >   Returns up-down-arrow relation of ctx. 
 
 #### <a name="update-ns-meta!"> Function `update-ns-meta!` 
 
-Argument List: `([&zwj;ns & key-value-description])` 
+Argument List: <tt>([&zwj;ns & key-value-description])</tt> 
 
 Documentation: 
 >   Updates meta hash of given namespace with given description. 
 
 #### <a name="values-of-attribute"> Function `values-of-attribute` 
 
-Argument List: `([&zwj;mv-ctx m])` 
+Argument List: <tt>([&zwj;mv-ctx m])</tt> 
 
 Documentation: 
 >   For a given many-valued context mv-ctx and a given attribute m,
@@ -2621,7 +2621,7 @@ Documentation:
 
 #### <a name="values-of-object"> Function `values-of-object` 
 
-Argument List: `([&zwj;mv-ctx g])` 
+Argument List: <tt>([&zwj;mv-ctx g])</tt> 
 
 Documentation: 
 >   For a given many-valued context mv-ctx and a given object g,
@@ -2629,14 +2629,14 @@ Documentation:
 
 #### <a name="warn"> Function `warn` 
 
-Argument List: `([&zwj;message])` 
+Argument List: <tt>([&zwj;message])</tt> 
 
 Documentation: 
 >   Emits a warning message on *out*. 
 
 #### <a name="with-altered-vars"> Function `with-altered-vars` 
 
-Argument List: `([&zwj;bindings & body])` 
+Argument List: <tt>([&zwj;bindings & body])</tt> 
 
 Documentation: 
 >   Executes the code given in a dynamic environment where the var
@@ -2649,28 +2649,28 @@ Documentation:
 
 #### <a name="with-memoized-fns"> Function `with-memoized-fns` 
 
-Argument List: `([&zwj;functions & body])` 
+Argument List: <tt>([&zwj;functions & body])</tt> 
 
 Documentation: 
 >   Runs code in body with all given functions memoized. 
 
 #### <a name="with-printed-result"> Function `with-printed-result` 
 
-Argument List: `([&zwj;string & body])` 
+Argument List: <tt>([&zwj;string & body])</tt> 
 
 Documentation: 
 >   Prints string followed by result, returning it. 
 
 #### <a name="with-str-out"> Function `with-str-out` 
 
-Argument List: `([&zwj;& body])` 
+Argument List: <tt>([&zwj;& body])</tt> 
 
 Documentation: 
 >   Returns string of all output being made in (flatten body). 
 
 #### <a name="with-testing-data"> Function `with-testing-data` 
 
-Argument List: `([&zwj;bindings & body])` 
+Argument List: <tt>([&zwj;bindings & body])</tt> 
 
 Documentation: 
 >   Expects for all bindings the body to be evaluated to true. bindings
@@ -2678,7 +2678,7 @@ Documentation:
 
 #### <a name="with-var-bindings"> Function `with-var-bindings` 
 
-Argument List: `([&zwj;bindings & body])` 
+Argument List: <tt>([&zwj;bindings & body])</tt> 
 
 Documentation: 
 >   Executes body with the vars in bindings set to the corresponding
@@ -2686,35 +2686,35 @@ Documentation:
 
 #### <a name="write-context"> Function `write-context` 
 
-Argument List: `([&zwj;format context file] [&zwj;context file])` 
+Argument List: <tt>([&zwj;format context file] [&zwj;context file])</tt> 
 
 Documentation: 
 >   Writes context to file using format. 
 
 #### <a name="write-lattice"> Function `write-lattice` 
 
-Argument List: `([&zwj;format lattice file] [&zwj;lattice file])` 
+Argument List: <tt>([&zwj;format lattice file] [&zwj;lattice file])</tt> 
 
 Documentation: 
 >   Writes lattice to file using format. 
 
 #### <a name="write-layout"> Function `write-layout` 
 
-Argument List: `([&zwj;format layout file] [&zwj;layout file])` 
+Argument List: <tt>([&zwj;format layout file] [&zwj;layout file])</tt> 
 
 Documentation: 
 >   Writes layout to file using format. 
 
 #### <a name="write-mv-context"> Function `write-mv-context` 
 
-Argument List: `([&zwj;format mv-context file] [&zwj;mv-context file])` 
+Argument List: <tt>([&zwj;format mv-context file] [&zwj;mv-context file])</tt> 
 
 Documentation: 
 >   Writes mv-context to file using format. 
 
 #### <a name="yes-or-no?"> Function `yes-or-no?` 
 
-Argument List: `([&zwj;question])` 
+Argument List: <tt>([&zwj;question])</tt> 
 
 Documentation: 
 >   Asks string, expecting 'yes' or 'no'. Returns true when answered
@@ -2722,7 +2722,7 @@ Documentation:
 
 #### <a name="zip"> Function `zip` 
 
-Argument List: `([&zwj;seq-1 seq-2])` 
+Argument List: <tt>([&zwj;seq-1 seq-2])</tt> 
 
 Documentation: 
 >   Returns sequence of pairs [x,y] where x runs through seq-1 and
@@ -2774,14 +2774,14 @@ Documentation:
 
 #### <a name="-&gt;Layout"> Function `->Layout` 
 
-Argument List: `([&zwj;lattice positions connections upper-labels lower-labels information])` 
+Argument List: <tt>([&zwj;lattice positions connections upper-labels lower-labels information])</tt> 
 
 Documentation: 
 >   Positional factory function for class conexp.layouts.base.Layout. 
 
 #### <a name="annotation"> Function `annotation` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the annotation of this layout as hash-map of nodes to
@@ -2790,14 +2790,14 @@ Documentation:
 
 #### <a name="concept-lattice-annotation"> Function `concept-lattice-annotation` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the shortend annotation for a concept lattice. 
 
 #### <a name="concept-lattice-layout?"> Function `concept-lattice-layout?` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Tests whether layout comes from a concept lattice.
@@ -2808,21 +2808,21 @@ Documentation:
 
 #### <a name="connections"> Function `connections` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns set of connections of layout. 
 
 #### <a name="context"> Function `context` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns a context whose lattice is represented by this layout. 
 
 #### <a name="def-layout-fn"> Function `def-layout-fn` 
 
-Argument List: `([&zwj;name doc-string [&zwj;layout & args] & body])` 
+Argument List: <tt>([&zwj;name doc-string [&zwj;layout & args] & body])</tt> 
 
 Documentation: 
 >   Defines a function name on layout. If this function has been called
@@ -2831,7 +2831,7 @@ Documentation:
 
 #### <a name="full-order-relation"> Function `full-order-relation` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns underlying order relation of layout. This operation may be
@@ -2839,70 +2839,70 @@ Documentation:
 
 #### <a name="inf-irreducibles"> Function `inf-irreducibles` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the set of infimum irreducible elements of layout. 
 
 #### <a name="information"> Function `information` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns stored additional information of layout. 
 
 #### <a name="lattice"> Function `lattice` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the lattice underlying the given layout. 
 
 #### <a name="lattice-from-layout-data"> Function `lattice-from-layout-data` 
 
-Argument List: `([&zwj;positions connections])` 
+Argument List: <tt>([&zwj;positions connections])</tt> 
 
 Documentation: 
 >   Returns lattice represented by layout. 
 
 #### <a name="layout?"> Function `layout?` 
 
-Argument List: `([&zwj;thing])` 
+Argument List: <tt>([&zwj;thing])</tt> 
 
 Documentation: 
 >   Returns true iff thing is a layout. 
 
 #### <a name="lower-label"> Function `lower-label` 
 
-Argument List: `([&zwj;layout x])` 
+Argument List: <tt>([&zwj;layout x])</tt> 
 
 Documentation: 
 >   Returns the lower label of x in layout, if it exists. Otherwise returns nil. 
 
 #### <a name="lower-label-position"> Function `lower-label-position` 
 
-Argument List: `([&zwj;layout x])` 
+Argument List: <tt>([&zwj;layout x])</tt> 
 
 Documentation: 
 >   Returns the position of the lower label of x in layout, if existent. Otherwise returns nil. 
 
 #### <a name="lower-labels"> Function `lower-labels` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the lower labels of a given layout. 
 
 #### <a name="lower-neighbours"> Function `lower-neighbours` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns hash-map mapping node names to sets of their upper neighbours. 
 
 #### <a name="make-layout"> Function `make-layout` 
 
-Argument List: `([&zwj;lattice positions connections upper-label lower-label] [&zwj;positions connections upper-label lower-label] [&zwj;lattice positions connections] [&zwj;positions connections])` 
+Argument List: <tt>([&zwj;lattice positions connections upper-label lower-label] [&zwj;positions connections upper-label lower-label] [&zwj;lattice positions connections] [&zwj;positions connections])</tt> 
 
 Documentation: 
 >   Creates layout datatype from given positions hash-map, mapping node
@@ -2911,7 +2911,7 @@ Documentation:
 
 #### <a name="make-layout-nc"> Function `make-layout-nc` 
 
-Argument List: `([&zwj;lattice positions connections upper-labels lower-labels] [&zwj;lattice positions connections] [&zwj;positions connections upper-label lower-label] [&zwj;positions connections])` 
+Argument List: <tt>([&zwj;lattice positions connections upper-labels lower-labels] [&zwj;lattice positions connections] [&zwj;positions connections upper-label lower-label] [&zwj;positions connections])</tt> 
 
 Documentation: 
 >   Creates layout datatype from given information. The arguments thereby have the following meaning:
@@ -2926,35 +2926,35 @@ Documentation:
 
 #### <a name="nodes"> Function `nodes` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns all nodes of a given layout. 
 
 #### <a name="positions"> Function `positions` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Return positions map of layout. 
 
 #### <a name="set-to-label"> Function `set-to-label` 
 
-Argument List: `([&zwj;set])` 
+Argument List: <tt>([&zwj;set])</tt> 
 
 Documentation: 
 >   Converts set of elements to a label. 
 
 #### <a name="sup-irreducibles"> Function `sup-irreducibles` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the set of supremum irreducible elements of layout. 
 
 #### <a name="update-positions"> Function `update-positions` 
 
-Argument List: `([&zwj;layout new-positions])` 
+Argument List: <tt>([&zwj;layout new-positions])</tt> 
 
 Documentation: 
 >   Updates position map in layout to be new-positions. Keys of both
@@ -2962,35 +2962,35 @@ Documentation:
 
 #### <a name="upper-label"> Function `upper-label` 
 
-Argument List: `([&zwj;layout x])` 
+Argument List: <tt>([&zwj;layout x])</tt> 
 
 Documentation: 
 >   Returns the upper label of x in layout, if it exists. Otherwise returns nil. 
 
 #### <a name="upper-label-position"> Function `upper-label-position` 
 
-Argument List: `([&zwj;layout x])` 
+Argument List: <tt>([&zwj;layout x])</tt> 
 
 Documentation: 
 >   Returns the position of the upper label of x in layout, if existent. Otherwise returns nil. 
 
 #### <a name="upper-labels"> Function `upper-labels` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the upper labels of a given layout. 
 
 #### <a name="upper-neighbours"> Function `upper-neighbours` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns hash-map mapping node names to sets of their upper neighbours. 
 
 #### <a name="upper-neighbours-of-inf-irreducibles"> Function `upper-neighbours-of-inf-irreducibles` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns hash-map mapping the infimum irreducible elements to their
@@ -3012,7 +3012,7 @@ Documentation:
 
 #### <a name="layout-by-placement"> Function `layout-by-placement` 
 
-Argument List: `([&zwj;lattice top placement])` 
+Argument List: <tt>([&zwj;lattice top placement])</tt> 
 
 Documentation: 
 >   Computes additive layout of lattice by given positions of the keys
@@ -3021,7 +3021,7 @@ Documentation:
 
 #### <a name="placement-by-initials"> Function `placement-by-initials` 
 
-Argument List: `([&zwj;lattice top placement])` 
+Argument List: <tt>([&zwj;lattice top placement])</tt> 
 
 Documentation: 
 >   Computes placement for all elements by positions of some initial
@@ -3029,7 +3029,7 @@ Documentation:
 
 #### <a name="to-inf-additive-layout"> Function `to-inf-additive-layout` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns an infimum additive layout from given layout, taking the
@@ -3064,21 +3064,21 @@ Documentation:
 
 #### <a name="attractive-energy"> Function `attractive-energy` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Computes the attractive energy of the given layout. 
 
 #### <a name="distance"> Function `distance` 
 
-Argument List: `([&zwj;[&zwj;x_1 y_1] [&zwj;x_2 y_2]])` 
+Argument List: <tt>([&zwj;[&zwj;x_1 y_1] [&zwj;x_2 y_2]])</tt> 
 
 Documentation: 
 >   Returns distance of two points. 
 
 #### <a name="energy-by-inf-irr-positions"> Function `energy-by-inf-irr-positions` 
 
-Argument List: `([&zwj;layout seq-of-inf-irrs])` 
+Argument List: <tt>([&zwj;layout seq-of-inf-irrs])</tt> 
 
 Documentation: 
 >   Returns pair of energy function and function returning the n-th
@@ -3086,35 +3086,35 @@ Documentation:
 
 #### <a name="force-layout"> Function `force-layout` 
 
-Argument List: `([&zwj;layout] [&zwj;layout iterations])` 
+Argument List: <tt>([&zwj;layout] [&zwj;layout iterations])</tt> 
 
 Documentation: 
 >   Improves given layout with force layout. 
 
 #### <a name="gravitative-energy"> Function `gravitative-energy` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the gravitative energy of the given layout. 
 
 #### <a name="layout-energy"> Function `layout-energy` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the overall energy of the given layout. 
 
 #### <a name="line-length-squared"> Function `line-length-squared` 
 
-Argument List: `([&zwj;[&zwj;x_1 y_1] [&zwj;x_2 y_2]])` 
+Argument List: <tt>([&zwj;[&zwj;x_1 y_1] [&zwj;x_2 y_2]])</tt> 
 
 Documentation: 
 >   Returns the square of the length of the line between [x_1, y_1] and [x_2, y_2]. 
 
 #### <a name="node-line-distance"> Function `node-line-distance` 
 
-Argument List: `([&zwj;[&zwj;x y] [&zwj;x_1 y_1] [&zwj;x_2 y_2]])` 
+Argument List: <tt>([&zwj;[&zwj;x y] [&zwj;x_1 y_1] [&zwj;x_2 y_2]])</tt> 
 
 Documentation: 
 >   Returns the distance from node [x,y] to the line between [x_1, y_1]
@@ -3122,7 +3122,7 @@ Documentation:
 
 #### <a name="phi"> Function `phi` 
 
-Argument List: `([&zwj;[&zwj;x_1 y_1] [&zwj;x_2 y_2]])` 
+Argument List: <tt>([&zwj;[&zwj;x_1 y_1] [&zwj;x_2 y_2]])</tt> 
 
 Documentation: 
 >   Returns the angle between an inf-irreducible node [x_1,y_1]
@@ -3130,14 +3130,14 @@ Documentation:
 
 #### <a name="repulsive-energy"> Function `repulsive-energy` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Computes the repulsive energy of the given layout. 
 
 #### <a name="sum"> Function `sum` 
 
-Argument List: `([&zwj;bindings expr])` 
+Argument List: <tt>([&zwj;bindings expr])</tt> 
 
 Documentation: 
 >   Sums up all values of bindings obtained with expr. See doseq. 
@@ -3155,14 +3155,14 @@ Documentation:
 
 #### <a name="freese-layout"> Function `freese-layout` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns the Freese Layout of the given lattice. 
 
 #### <a name="interactive-freese-layout"> Function `interactive-freese-layout` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns the interactive Freese Layout of the given lattice. This is
@@ -3185,14 +3185,14 @@ Documentation:
 
 #### <a name="as-chain"> Function `as-chain` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns the layout of lattice as a simple chain. 
 
 #### <a name="layer-coordinates"> Function `layer-coordinates` 
 
-Argument List: `([&zwj;number layer])` 
+Argument List: <tt>([&zwj;number layer])</tt> 
 
 Documentation: 
 >   Assigns coordinates to a given layer such that it is centerer
@@ -3200,7 +3200,7 @@ Documentation:
 
 #### <a name="simple-layered-layout"> Function `simple-layered-layout` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Simple layered layout for lattice visualization. 
@@ -3230,7 +3230,7 @@ Documentation:
 
 #### <a name="compute-below-above"> Function `compute-below-above` 
 
-Argument List: `([&zwj;edges])` 
+Argument List: <tt>([&zwj;edges])</tt> 
 
 Documentation: 
 >   Computes maps mapping endpoints of edges to all elements above and
@@ -3238,7 +3238,7 @@ Documentation:
 
 #### <a name="discretize-layout"> Function `discretize-layout` 
 
-Argument List: `([&zwj;layout x_cells y_cells])` 
+Argument List: <tt>([&zwj;layout x_cells y_cells])</tt> 
 
 Documentation: 
 >   Adjusts the given layout to fit on a grid of x_cells cells in the x
@@ -3246,7 +3246,7 @@ Documentation:
 
 #### <a name="edges"> Function `edges` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns a sequence of pairs of vertices of lattice which are
@@ -3254,7 +3254,7 @@ Documentation:
 
 #### <a name="edges-by-border"> Function `edges-by-border` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Computes edges of a lattice by a border algorithm as given by José
@@ -3262,7 +3262,7 @@ Documentation:
 
 #### <a name="enclosing-rectangle"> Function `enclosing-rectangle` 
 
-Argument List: `([&zwj;points])` 
+Argument List: <tt>([&zwj;points])</tt> 
 
 Documentation: 
 >   Returns left lower and right upper edge of the minimal rectangle
@@ -3271,7 +3271,7 @@ Documentation:
 
 #### <a name="fit-layout-to-grid"> Function `fit-layout-to-grid` 
 
-Argument List: `([&zwj;layout origin x_pad y_pad])` 
+Argument List: <tt>([&zwj;layout origin x_pad y_pad])</tt> 
 
 Documentation: 
 >   Specifies a grid by a origin point and paddings x_pad and y_pad
@@ -3281,7 +3281,7 @@ Documentation:
 
 #### <a name="fit-point-to-grid"> Function `fit-point-to-grid` 
 
-Argument List: `([&zwj;[&zwj;x_origin y_origin] x_pad y_pad [&zwj;x y]])` 
+Argument List: <tt>([&zwj;[&zwj;x_origin y_origin] x_pad y_pad [&zwj;x y]])</tt> 
 
 Documentation: 
 >   Moves given point [x y] to the next point on the grid given by the
@@ -3289,7 +3289,7 @@ Documentation:
 
 #### <a name="lattice-&gt;graph"> Function `lattice->graph` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Converts given lattice to it's corresponding graph with loops
@@ -3297,7 +3297,7 @@ Documentation:
 
 #### <a name="layers"> Function `layers` 
 
-Argument List: `([&zwj;lattice])` 
+Argument List: <tt>([&zwj;lattice])</tt> 
 
 Documentation: 
 >   Returns the layers of the given lattice, that is sequence of points
@@ -3305,14 +3305,14 @@ Documentation:
 
 #### <a name="scale-layout"> Function `scale-layout` 
 
-Argument List: `([&zwj;[&zwj;x1 y1] [&zwj;x2 y2] layout])` 
+Argument List: <tt>([&zwj;[&zwj;x1 y1] [&zwj;x2 y2] layout])</tt> 
 
 Documentation: 
 >   Scales given layout to rectangle [x1 y1], [x2 y2]. 
 
 #### <a name="scale-points-to-rectangle"> Function `scale-points-to-rectangle` 
 
-Argument List: `([&zwj;[&zwj;x1 y1] [&zwj;x2 y2] points])` 
+Argument List: <tt>([&zwj;[&zwj;x1 y1] [&zwj;x2 y2] points])</tt> 
 
 Documentation: 
 >   Scales the collection of points such that they fit in the
@@ -3320,7 +3320,7 @@ Documentation:
 
 #### <a name="top-down-elements-in-layout"> Function `top-down-elements-in-layout` 
 
-Argument List: `([&zwj;layout])` 
+Argument List: <tt>([&zwj;layout])</tt> 
 
 Documentation: 
 >   Returns the elements in layout ordered top down. 
