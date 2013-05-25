@@ -336,35 +336,35 @@
 
 ### Function Documentation 
 
-#### <a name="->Formal-Context"> Function `->Formal-Context` 
+#### <a name="-&gt;Formal-Context"> Function `-&gt;Formal-Context` 
 
 Argument List: `([objects attributes incidence])` 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.contexts.Formal-Context. 
 
-#### <a name="->Implication"> Function `->Implication` 
+#### <a name="-&gt;Implication"> Function `-&gt;Implication` 
 
 Argument List: `([premise conclusion])` 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.implications.Implication. 
 
-#### <a name="->Lattice"> Function `->Lattice` 
+#### <a name="-&gt;Lattice"> Function `-&gt;Lattice` 
 
 Argument List: `([base-set order-function inf sup])` 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.lattices.Lattice. 
 
-#### <a name="->Many-Valued-Context"> Function `->Many-Valued-Context` 
+#### <a name="-&gt;Many-Valued-Context"> Function `-&gt;Many-Valued-Context` 
 
 Argument List: `([objects attributes incidence])` 
 
 Documentation: 
 >   Positional factory function for class conexp.fca.many_valued_contexts.Many-Valued-Context. 
 
-#### <a name="-?>"> Function `-?>` 
+#### <a name="-?&gt;"> Function `-?&gt;` 
 
 Argument List: `([x form] [x form & forms])` 
 
@@ -375,7 +375,7 @@ Documentation:
 >    (-?> nil .toUpperCase (.substring 1)) returns nil
 >     
 
-#### <a name="-?>>"> Function `-?>>` 
+#### <a name="-?&gt;&gt;"> Function `-?&gt;&gt;` 
 
 Argument List: `([x form] [x form & forms])` 
 
@@ -397,14 +397,14 @@ Documentation:
 >    (.?. nil .toUpperCase (.substring 1)) returns nil
 >     
 
-#### <a name="<=>"> Function `<=>` 
+#### <a name="<=&gt;"> Function `<=&gt;` 
 
 Argument List: `([a b])` 
 
 Documentation: 
 >   Implements equivalence. 
 
-#### <a name="=>"> Function `=>` 
+#### <a name="=&gt;"> Function `=&gt;` 
 
 Argument List: `([a b])` 
 
@@ -2772,7 +2772,7 @@ Documentation:
 
 ### Function Documentation 
 
-#### <a name="->Layout"> Function `->Layout` 
+#### <a name="-&gt;Layout"> Function `-&gt;Layout` 
 
 Argument List: `([lattice positions connections upper-labels lower-labels information])` 
 
@@ -3287,7 +3287,7 @@ Documentation:
 >   Moves given point [x y] to the next point on the grid given by the
 >   origin [x_origin y_origin] and the paddings x_pad and y_pad. 
 
-#### <a name="lattice->graph"> Function `lattice->graph` 
+#### <a name="lattice-&gt;graph"> Function `lattice-&gt;graph` 
 
 Argument List: `([lattice])` 
 
