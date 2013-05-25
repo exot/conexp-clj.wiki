@@ -1,4 +1,5 @@
-This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It may serve both as discussion board for conexp-clj in particular, and for FCA software in general.
+This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It may serve
+both as discussion board for conexp-clj in particular, and for FCA software in general.
 
 ## conexp-clj
 
@@ -21,9 +22,13 @@ This is the [conexp-clj](http://github.com/exot/conexp-clj) community wiki.  It 
 6. Other Features
   1. [Using conexp-clj from sage](wiki/Sage-Interoperability)
   2. Calling conexp-clj functions from Java
+7. API documentation
 
 ## FCA Software Interoperatbility
 
-There is a huge amount of FCA software out there (see http://www.upriss.org.uk/fca/fcasoftware.html), which however performs poorly on the level of interoperability.  To change this, this wiki is provided as discussion board on common standards.
+There is a huge amount of FCA software out there (see
+http://www.upriss.org.uk/fca/fcasoftware.html), which however performs poorly on the level
+of interoperability.  To change this, this wiki is provided as discussion board on common
+standards.
 
 [FCA Software Interoperability Wiki](wiki/FCA-Interoperability-Wiki)
