@@ -22,7 +22,7 @@ both as discussion board for conexp-clj in particular, and for FCA software in g
 6. Other Features
   1. [Using conexp-clj from sage](wiki/Sage-Interoperability)
   2. Calling conexp-clj functions from Java
-7. API documentation
+7. [API documentation](wiki/API.md)
 
 ## FCA Software Interoperatbility
 
