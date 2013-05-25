@@ -336,136 +336,136 @@
 
 ### Function Documentation 
 
-- <a name="->Formal-Context"> Function `->Formal-Context` 
+#### <a name="->Formal-Context"> Function `->Formal-Context` 
 
- * Argument List: `([objects attributes incidence])` 
+Argument List: `([objects attributes incidence])` 
 
- * Documentation: Positional factory function for class conexp.fca.contexts.Formal-Context. 
+Documentation: Positional factory function for class conexp.fca.contexts.Formal-Context. 
 
-- <a name="->Implication"> Function `->Implication` 
+#### <a name="->Implication"> Function `->Implication` 
 
- * Argument List: `([premise conclusion])` 
+Argument List: `([premise conclusion])` 
 
- * Documentation: Positional factory function for class conexp.fca.implications.Implication. 
+Documentation: Positional factory function for class conexp.fca.implications.Implication. 
 
-- <a name="->Lattice"> Function `->Lattice` 
+#### <a name="->Lattice"> Function `->Lattice` 
 
- * Argument List: `([base-set order-function inf sup])` 
+Argument List: `([base-set order-function inf sup])` 
 
- * Documentation: Positional factory function for class conexp.fca.lattices.Lattice. 
+Documentation: Positional factory function for class conexp.fca.lattices.Lattice. 
 
-- <a name="->Many-Valued-Context"> Function `->Many-Valued-Context` 
+#### <a name="->Many-Valued-Context"> Function `->Many-Valued-Context` 
 
- * Argument List: `([objects attributes incidence])` 
+Argument List: `([objects attributes incidence])` 
 
- * Documentation: Positional factory function for class conexp.fca.many_valued_contexts.Many-Valued-Context. 
+Documentation: Positional factory function for class conexp.fca.many_valued_contexts.Many-Valued-Context. 
 
-- <a name="-?>"> Function `-?>` 
+#### <a name="-?>"> Function `-?>` 
 
- * Argument List: `([x form] [x form & forms])` 
+Argument List: `([x form] [x form & forms])` 
 
- * Documentation: Same as clojure.core/-> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
+Documentation: Same as clojure.core/-> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
     Examples :
     (-?> "foo" .toUpperCase (.substring 1)) returns "OO"
     (-?> nil .toUpperCase (.substring 1)) returns nil
      
 
-- <a name="-?>>"> Function `-?>>` 
+#### <a name="-?>>"> Function `-?>>` 
 
- * Argument List: `([x form] [x form & forms])` 
+Argument List: `([x form] [x form & forms])` 
 
- * Documentation: Same as clojure.core/->> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
+Documentation: Same as clojure.core/->> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
     Examples :
     (-?>> (range 5) (map inc)) returns (1 2 3 4 5)
     (-?>> [] seq (map inc)) returns nil
      
 
-- <a name=".?."> Function `.?.` 
+#### <a name=".?."> Function `.?.` 
 
- * Argument List: `([x form] [x form & forms])` 
+Argument List: `([x form] [x form & forms])` 
 
- * Documentation: Same as clojure.core/.. but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
+Documentation: Same as clojure.core/.. but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
     Examples :
     (.?. "foo" .toUpperCase (.substring 1)) returns "OO"
     (.?. nil .toUpperCase (.substring 1)) returns nil
      
 
-- <a name="<=>"> Function `<=>` 
+#### <a name="<=>"> Function `<=>` 
 
- * Argument List: `([a b])` 
+Argument List: `([a b])` 
 
- * Documentation: Implements equivalence. 
+Documentation: Implements equivalence. 
 
-- <a name="=>"> Function `=>` 
+#### <a name="=>"> Function `=>` 
 
- * Argument List: `([a b])` 
+Argument List: `([a b])` 
 
- * Documentation: Implements implication. 
+Documentation: Implements implication. 
 
-- <a name="abs"> Function `abs` 
+#### <a name="abs"> Function `abs` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: (abs n) is the absolute value of n 
+Documentation: (abs n) is the absolute value of n 
 
-- <a name="adiag-context"> Function `adiag-context` 
+#### <a name="adiag-context"> Function `adiag-context` 
 
- * Argument List: `([base-set])` 
+Argument List: `([base-set])` 
 
- * Documentation: Returns not= on base-set as context. 
+Documentation: Returns not= on base-set as context. 
 
-- <a name="adprime"> Function `adprime` 
+#### <a name="adprime"> Function `adprime` 
 
- * Argument List: `([ctx set-of-attributes])` 
+Argument List: `([ctx set-of-attributes])` 
 
- * Documentation: Computes double prime in context ctx for the given set-of-attributes. 
+Documentation: Computes double prime in context ctx for the given set-of-attributes. 
 
-- <a name="all-bonds"> Function `all-bonds` 
+#### <a name="all-bonds"> Function `all-bonds` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Returns all bonds between ctx-1 and ctx-2. 
+Documentation: Returns all bonds between ctx-1 and ctx-2. 
 
-- <a name="all-bonds-by-shared-intents"> Function `all-bonds-by-shared-intents` 
+#### <a name="all-bonds-by-shared-intents"> Function `all-bonds-by-shared-intents` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: All bonds between ctx-1 and ctx-2, computed using shared intents. 
+Documentation: All bonds between ctx-1 and ctx-2, computed using shared intents. 
 
-- <a name="all-closed-sets"> Function `all-closed-sets` 
+#### <a name="all-closed-sets"> Function `all-closed-sets` 
 
- * Argument List: `([base clop] [base clop initial])` 
+Argument List: `([base clop] [base clop initial])` 
 
- * Documentation: Computes all closed sets of a given closure operator on a given
+Documentation: Computes all closed sets of a given closure operator on a given
    set. Uses initial as first closed set if supplied. 
 
-- <a name="all-closed-sets-in-family"> Function `all-closed-sets-in-family` 
+#### <a name="all-closed-sets-in-family"> Function `all-closed-sets-in-family` 
 
- * Argument List: `([predicate base clop] [predicate base clop initial])` 
+Argument List: `([predicate base clop] [predicate base clop initial])` 
 
- * Documentation: Computes all closed sets of a given closure operator on a given set
+Documentation: Computes all closed sets of a given closure operator on a given set
    base contained in the family described by predicate. See
    documentation of next-closed-set-in-family for more details. Uses
    initial as first closed set if supplied. 
 
-- <a name="all-shared-intents"> Function `all-shared-intents` 
+#### <a name="all-shared-intents"> Function `all-shared-intents` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: All intents shared between contexts ctx-1 and ctx-2. ctx-1 and
+Documentation: All intents shared between contexts ctx-1 and ctx-2. ctx-1 and
    ctx-2 must have the same attribute set. 
 
-- <a name="aprime"> Function `aprime` 
+#### <a name="aprime"> Function `aprime` 
 
- * Argument List: `([ctx attributes])` 
+Argument List: `([ctx attributes])` 
 
- * Documentation: Computes set of objects common to all attributes in context. 
+Documentation: Computes set of objects common to all attributes in context. 
 
-- <a name="ask"> Function `ask` 
+#### <a name="ask"> Function `ask` 
 
- * Argument List: `([prompt read & preds-and-fail-messages])` 
+Argument List: `([prompt read & preds-and-fail-messages])` 
 
- * Documentation: Performs simple quering. prompt is printed first and then the user
+Documentation: Performs simple quering. prompt is printed first and then the user
    is asked for an answer (via read). The other arguments are
    predicates with corresponding error messages. If a given answer does
    not satisfy some predicate pred, it's associated error message is
@@ -474,237 +474,237 @@
    result is printed. In any case, the user is asked again, until the
    given answer fulfills all given predicates. 
 
-- <a name="attribute-clarified?"> Function `attribute-clarified?` 
+#### <a name="attribute-clarified?"> Function `attribute-clarified?` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Tests whether given context ctx is attribute clarified. 
+Documentation: Tests whether given context ctx is attribute clarified. 
 
-- <a name="attribute-concept"> Function `attribute-concept` 
+#### <a name="attribute-concept"> Function `attribute-concept` 
 
- * Argument List: `([ctx m])` 
+Argument List: `([ctx m])` 
 
- * Documentation: Returns the attribute concept of the given attribute m in context
+Documentation: Returns the attribute concept of the given attribute m in context
    ctx. 
 
-- <a name="attribute-derivation"> Function `attribute-derivation` 
+#### <a name="attribute-derivation"> Function `attribute-derivation` 
 
- * Argument List: `([ctx attributes])` 
+Argument List: `([ctx attributes])` 
 
- * Documentation: Computes set of objects common to all attributes in context. 
+Documentation: Computes set of objects common to all attributes in context. 
 
-- <a name="attribute-reduced?"> Function `attribute-reduced?` 
+#### <a name="attribute-reduced?"> Function `attribute-reduced?` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Tests whether given context ctx is attribute-reduced or not. 
+Documentation: Tests whether given context ctx is attribute-reduced or not. 
 
-- <a name="attributes"> Function `attributes` 
+#### <a name="attributes"> Function `attributes` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns the attributes of a context. 
+Documentation: Returns the attributes of a context. 
 
-- <a name="available-formats"> Function `available-formats` 
+#### <a name="available-formats"> Function `available-formats` 
 
- * Argument List: `([type])` 
+Argument List: `([type])` 
 
- * Documentation: Returns for a given type (as string, i.e. "context") all
+Documentation: Returns for a given type (as string, i.e. "context") all
    available output methods. 
 
-- <a name="base-set"> Function `base-set` 
+#### <a name="base-set"> Function `base-set` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns the base set of lattice. 
+Documentation: Returns the base set of lattice. 
 
-- <a name="biordinal-scale"> Function `biordinal-scale` 
+#### <a name="biordinal-scale"> Function `biordinal-scale` 
 
- * Argument List: `([values n] [values others n <= >=])` 
+Argument List: `([values n] [values others n <= >=])` 
 
- * Documentation: Returns the biordinal scale on the sequence values, optionally given
+Documentation: Returns the biordinal scale on the sequence values, optionally given
    two order relations <= and >=. Note that values (and others) must be
    ordered (e.g. vector or list), because otherwise the result will be
    arbitrary. 
 
-- <a name="bond?"> Function `bond?` 
+#### <a name="bond?"> Function `bond?` 
 
- * Argument List: `([ctx-1 ctx-2 ctx])` 
+Argument List: `([ctx-1 ctx-2 ctx])` 
 
- * Documentation: Checks whether context ctx is a context between ctx-1 and ctx-2. 
+Documentation: Checks whether context ctx is a context between ctx-1 and ctx-2. 
 
-- <a name="canonical-base"> Function `canonical-base` 
+#### <a name="canonical-base"> Function `canonical-base` 
 
- * Argument List: `([ctx] [ctx background-knowledge])` 
+Argument List: `([ctx] [ctx background-knowledge])` 
 
- * Documentation: Returns stem base of given context. Uses background-knowledge as
+Documentation: Returns stem base of given context. Uses background-knowledge as
    starting set of implications, which will also be subtracted from the
    final result. 
 
-- <a name="canonical-base-from-base"> Function `canonical-base-from-base` 
+#### <a name="canonical-base-from-base"> Function `canonical-base-from-base` 
 
- * Argument List: `([implications])` 
+Argument List: `([implications])` 
 
- * Documentation: For a given set of implications returns its stem-base. 
+Documentation: For a given set of implications returns its stem-base. 
 
-- <a name="ceil"> Function `ceil` 
+#### <a name="ceil"> Function `ceil` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: (ceil n) returns the least integer greater than or equal to n.
+Documentation: (ceil n) returns the least integer greater than or equal to n.
    If n is an exact number, ceil returns an integer, otherwise a double. 
 
-- <a name="clarify-attributes"> Function `clarify-attributes` 
+#### <a name="clarify-attributes"> Function `clarify-attributes` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Clarifies attributes in context ctx. 
+Documentation: Clarifies attributes in context ctx. 
 
-- <a name="clarify-context"> Function `clarify-context` 
+#### <a name="clarify-context"> Function `clarify-context` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Clarifies context ctx. 
+Documentation: Clarifies context ctx. 
 
-- <a name="clarify-objects"> Function `clarify-objects` 
+#### <a name="clarify-objects"> Function `clarify-objects` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Clarifies objects in context ctx. 
+Documentation: Clarifies objects in context ctx. 
 
-- <a name="clojure-type"> Function `clojure-type` 
+#### <a name="clojure-type"> Function `clojure-type` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Dispatch function for multimethods. 
+Documentation: Dispatch function for multimethods. 
 
-- <a name="clop-by-implications"> Function `clop-by-implications` 
+#### <a name="clop-by-implications"> Function `clop-by-implications` 
 
- * Argument List: `([implications])` 
+Argument List: `([implications])` 
 
- * Documentation: Returns closure operator given by implications. 
+Documentation: Returns closure operator given by implications. 
 
-- <a name="close-under-implications"> Function `close-under-implications` 
+#### <a name="close-under-implications"> Function `close-under-implications` 
 
- * Argument List: `([implications set])` 
+Argument List: `([implications set])` 
 
- * Documentation: Computes smallest superset of set being closed under given implications. 
+Documentation: Computes smallest superset of set being closed under given implications. 
 
-- <a name="compatible-subcontext?"> Function `compatible-subcontext?` 
+#### <a name="compatible-subcontext?"> Function `compatible-subcontext?` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Tests whether ctx-1 is a compatible subcontext of ctx-2. 
+Documentation: Tests whether ctx-1 is a compatible subcontext of ctx-2. 
 
-- <a name="compatible-subcontexts"> Function `compatible-subcontexts` 
+#### <a name="compatible-subcontexts"> Function `compatible-subcontexts` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns all compatible subcontexts of ctx. ctx has to be reduced. 
+Documentation: Returns all compatible subcontexts of ctx. ctx has to be reduced. 
 
-- <a name="complete-implication-set?"> Function `complete-implication-set?` 
+#### <a name="complete-implication-set?"> Function `complete-implication-set?` 
 
- * Argument List: `([ctx impl-set])` 
+Argument List: `([ctx impl-set])` 
 
- * Documentation: Checks wheter given set of implications is complete in context ctx. This is a very costly
+Documentation: Checks wheter given set of implications is complete in context ctx. This is a very costly
    computation. 
 
-- <a name="concept-lattice"> Function `concept-lattice` 
+#### <a name="concept-lattice"> Function `concept-lattice` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns for a given context ctx its concept lattice. 
+Documentation: Returns for a given context ctx its concept lattice. 
 
-- <a name="concept?"> Function `concept?` 
+#### <a name="concept?"> Function `concept?` 
 
- * Argument List: `([ctx [set-of-obj set-of-att]])` 
+Argument List: `([ctx [set-of-obj set-of-att]])` 
 
- * Documentation: Tests whether given pair is a concept in context ctx. 
+Documentation: Tests whether given pair is a concept in context ctx. 
 
-- <a name="concepts"> Function `concepts` 
+#### <a name="concepts"> Function `concepts` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns a sequence of all concepts of ctx. 
+Documentation: Returns a sequence of all concepts of ctx. 
 
-- <a name="conclusion"> Function `conclusion` 
+#### <a name="conclusion"> Function `conclusion` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Returns conclusion of given object. 
+Documentation: Returns conclusion of given object. 
 
-- <a name="conexp-version"> Function `conexp-version` 
+#### <a name="conexp-version"> Function `conexp-version` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns the version of conexp as a string. 
+Documentation: Returns the version of conexp as a string. 
 
-- <a name="confidence"> Function `confidence` 
+#### <a name="confidence"> Function `confidence` 
 
- * Argument List: `([implication context])` 
+Argument List: `([implication context])` 
 
- * Documentation: Computes the confidence of the given implication in the given context. 
+Documentation: Computes the confidence of the given implication in the given context. 
 
-- <a name="context-apposition"> Function `context-apposition` 
+#### <a name="context-apposition"> Function `context-apposition` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Returns context apposition of ctx-1 and ctx-2, that is
+Documentation: Returns context apposition of ctx-1 and ctx-2, that is
    
     (G_1,M_1,I_1) | (G_1,M_2,I_2) := (G_1,M_1 dunion M_2,I_1 dunion I_2).
     
 
-- <a name="context-attribute-closure"> Function `context-attribute-closure` 
+#### <a name="context-attribute-closure"> Function `context-attribute-closure` 
 
- * Argument List: `([ctx set-of-attributes])` 
+Argument List: `([ctx set-of-attributes])` 
 
- * Documentation: Computes double prime in context ctx for the given set-of-attributes. 
+Documentation: Computes double prime in context ctx for the given set-of-attributes. 
 
-- <a name="context-clarified?"> Function `context-clarified?` 
+#### <a name="context-clarified?"> Function `context-clarified?` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Tests whether given context ctx is clarified. 
+Documentation: Tests whether given context ctx is clarified. 
 
-- <a name="context-composition"> Function `context-composition` 
+#### <a name="context-composition"> Function `context-composition` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Returns context composition of ctx-1 and ctx-2, that is
+Documentation: Returns context composition of ctx-1 and ctx-2, that is
    
      (G_1,M_1,I_1) o (G_2,M_2,I_2) := (G_1,M_2,I_1 o I_2).
     
 
-- <a name="context-disjoint-union"> Function `context-disjoint-union` 
+#### <a name="context-disjoint-union"> Function `context-disjoint-union` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Returns the disjoint union of ctx-1 and ctx-2. 
+Documentation: Returns the disjoint union of ctx-1 and ctx-2. 
 
-- <a name="context-from-clop"> Function `context-from-clop` 
+#### <a name="context-from-clop"> Function `context-from-clop` 
 
- * Argument List: `([base-set clop])` 
+Argument List: `([base-set clop])` 
 
- * Documentation: Returns a context whose intents are exactly the closed sets of the
+Documentation: Returns a context whose intents are exactly the closed sets of the
    given closure operator on the given base-set. 
 
-- <a name="context-intersection"> Function `context-intersection` 
+#### <a name="context-intersection"> Function `context-intersection` 
 
- * Argument List: `([ctx1 ctx2])` 
+Argument List: `([ctx1 ctx2])` 
 
- * Documentation: Returns context intersection of ctx1 and ctx2. 
+Documentation: Returns context intersection of ctx1 and ctx2. 
 
-- <a name="context-object-closure"> Function `context-object-closure` 
+#### <a name="context-object-closure"> Function `context-object-closure` 
 
- * Argument List: `([ctx set-of-objects])` 
+Argument List: `([ctx set-of-objects])` 
 
- * Documentation: Computes double prime in context ctx for the given set-of-objects. 
+Documentation: Computes double prime in context ctx for the given set-of-objects. 
 
-- <a name="context-product"> Function `context-product` 
+#### <a name="context-product"> Function `context-product` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Computes the context product of ctx-1 and ctx-2, that is
+Documentation: Computes the context product of ctx-1 and ctx-2, that is
    
      (G_1,M_1,I_1) x (G_2,M_2,I_2) :=
        (G_1 x G_2, M_1 x M_2, nabla)
@@ -714,17 +714,17 @@
      (g_1,g_2) nabla (m_1,m_2) <=> g_1I_1m_1 or g_2I_2m_2.
     
 
-- <a name="context-reduced?"> Function `context-reduced?` 
+#### <a name="context-reduced?"> Function `context-reduced?` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Tests whether given context ctx is reduced or not. 
+Documentation: Tests whether given context ctx is reduced or not. 
 
-- <a name="context-semiproduct"> Function `context-semiproduct` 
+#### <a name="context-semiproduct"> Function `context-semiproduct` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Computes the context semiproduct of ctx-1 and ctx-2, where for
+Documentation: Computes the context semiproduct of ctx-1 and ctx-2, where for
    contexts (G_1,M_1,I_1) and (G_2,M_2,I_2) their semidirect product is
    defined as
    
@@ -735,28 +735,28 @@
      (g_1,g_2) nabla (j,m) <=> g_jI_jm for j in {1,2}.
     
 
-- <a name="context-size"> Function `context-size` 
+#### <a name="context-size"> Function `context-size` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns tuple of number of objects, number of attributes and fill rate. 
+Documentation: Returns tuple of number of objects, number of attributes and fill rate. 
 
-- <a name="context-subposition"> Function `context-subposition` 
+#### <a name="context-subposition"> Function `context-subposition` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Returns context subposition of ctx-1 and ctx-2, that is
+Documentation: Returns context subposition of ctx-1 and ctx-2, that is
    
       (G_1,M_1,I_1)
      --------------- := (G_1 dunion G_2, M_1, I_1 union I_2).
       (G_2,M_1,I_2)
     
 
-- <a name="context-sum"> Function `context-sum` 
+#### <a name="context-sum"> Function `context-sum` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Computes the context sum of ctx-1 and ctx-2, that is
+Documentation: Computes the context sum of ctx-1 and ctx-2, that is
    
      (G_1,M_1,I_1) + (G_2,M_2,I_2) :=
        (G_1 dunion G_2, M_1 dunion M_2, I_1 dunion I_2
@@ -764,35 +764,35 @@
    
    where all set unions are disjoint set unions. 
 
-- <a name="context-to-string"> Function `context-to-string` 
+#### <a name="context-to-string"> Function `context-to-string` 
 
- * Argument List: `([ctx] [ctx order-on-objects order-on-attributes])` 
+Argument List: `([ctx] [ctx order-on-objects order-on-attributes])` 
 
- * Documentation: Prints contexts in a human readable form. Orderings can be given as
+Documentation: Prints contexts in a human readable form. Orderings can be given as
    sequences or as functions. If given as sequence, the corresponding
    elements will be ordered that way, with all remaining elements at
    the end. If given as function, sort the corresponding elements with
    that function. If no ordering is given for objects and attributes,
    sort-by-second is used.  
 
-- <a name="context-transitive-closure"> Function `context-transitive-closure` 
+#### <a name="context-transitive-closure"> Function `context-transitive-closure` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Transitively closes incidence relation of ctx and returns corresponding context. 
+Documentation: Transitively closes incidence relation of ctx and returns corresponding context. 
 
-- <a name="context-union"> Function `context-union` 
+#### <a name="context-union"> Function `context-union` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Returns the union of ctx-1 and ctx-2. Note that this union is
+Documentation: Returns the union of ctx-1 and ctx-2. Note that this union is
    inclusive, use context-disjoint-union if this is not what you want. 
 
-- <a name="context-xia-product"> Function `context-xia-product` 
+#### <a name="context-xia-product"> Function `context-xia-product` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Computes Xia's product of ctx-1 and ctx-2, where for two contexts
+Documentation: Computes Xia's product of ctx-1 and ctx-2, where for two contexts
    (G_1,M_1,I_1) and (G_2,M_2,I_2) their Xia product is defined as
    
      (G_1 x G_2, M_1 x M_2, ~)
@@ -802,253 +802,253 @@
      (g_1,g_2) ~ (m_1,m_2) <=> (g_1I_1m_1 <=> g_2I_2m_2).
     
 
-- <a name="context?"> Function `context?` 
+#### <a name="context?"> Function `context?` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Returns true iff thing is a formal context. 
+Documentation: Returns true iff thing is a formal context. 
 
-- <a name="cross-product"> Function `cross-product` 
+#### <a name="cross-product"> Function `cross-product` 
 
- * Argument List: `([& sets])` 
+Argument List: `([& sets])` 
 
- * Documentation: Returns cross product of set-1 and set-2. 
+Documentation: Returns cross product of set-1 and set-2. 
 
-- <a name="defalias"> Function `defalias` 
+#### <a name="defalias"> Function `defalias` 
 
- * Argument List: `([name orig] [name orig doc])` 
+Argument List: `([name orig] [name orig doc])` 
 
- * Documentation: Defines an alias for a var: a new var with the same root binding (if
+Documentation: Defines an alias for a var: a new var with the same root binding (if
    any) and similar metadata. The metadata of the alias is its initial
    metadata (as provided by def) merged into the metadata of the original. 
 
-- <a name="default-handler"> Function `default-handler` 
+#### <a name="default-handler"> Function `default-handler` 
 
- * Argument List: `([ctx known impl])` 
+Argument List: `([ctx known impl])` 
 
- * Documentation: Default handler for attribute exploration. Does it's interaction on the console. 
+Documentation: Default handler for attribute exploration. Does it's interaction on the console. 
 
-- <a name="define-context-input-format"> Function `define-context-input-format` 
+#### <a name="define-context-input-format"> Function `define-context-input-format` 
 
- * Argument List: `([input-format [file] & body])` 
+Argument List: `([input-format [file] & body])` 
 
- * Documentation: Defines input format for contexts. 
+Documentation: Defines input format for contexts. 
 
-- <a name="define-context-output-format"> Function `define-context-output-format` 
+#### <a name="define-context-output-format"> Function `define-context-output-format` 
 
- * Argument List: `([input-format [thing file] & body])` 
+Argument List: `([input-format [thing file] & body])` 
 
- * Documentation: Defines output format for contexts. 
+Documentation: Defines output format for contexts. 
 
-- <a name="define-lattice-input-format"> Function `define-lattice-input-format` 
+#### <a name="define-lattice-input-format"> Function `define-lattice-input-format` 
 
- * Argument List: `([input-format [file] & body])` 
+Argument List: `([input-format [file] & body])` 
 
- * Documentation: Defines input format for lattices. 
+Documentation: Defines input format for lattices. 
 
-- <a name="define-lattice-output-format"> Function `define-lattice-output-format` 
+#### <a name="define-lattice-output-format"> Function `define-lattice-output-format` 
 
- * Argument List: `([input-format [thing file] & body])` 
+Argument List: `([input-format [thing file] & body])` 
 
- * Documentation: Defines output format for lattices. 
+Documentation: Defines output format for lattices. 
 
-- <a name="define-layout-input-format"> Function `define-layout-input-format` 
+#### <a name="define-layout-input-format"> Function `define-layout-input-format` 
 
- * Argument List: `([input-format [file] & body])` 
+Argument List: `([input-format [file] & body])` 
 
- * Documentation: Defines input format for layouts. 
+Documentation: Defines input format for layouts. 
 
-- <a name="define-layout-output-format"> Function `define-layout-output-format` 
+#### <a name="define-layout-output-format"> Function `define-layout-output-format` 
 
- * Argument List: `([input-format [thing file] & body])` 
+Argument List: `([input-format [thing file] & body])` 
 
- * Documentation: Defines output format for layouts. 
+Documentation: Defines output format for layouts. 
 
-- <a name="define-mv-context-input-format"> Function `define-mv-context-input-format` 
+#### <a name="define-mv-context-input-format"> Function `define-mv-context-input-format` 
 
- * Argument List: `([input-format [file] & body])` 
+Argument List: `([input-format [file] & body])` 
 
- * Documentation: Defines input format for mv-contexts. 
+Documentation: Defines input format for mv-contexts. 
 
-- <a name="define-mv-context-output-format"> Function `define-mv-context-output-format` 
+#### <a name="define-mv-context-output-format"> Function `define-mv-context-output-format` 
 
- * Argument List: `([input-format [thing file] & body])` 
+Argument List: `([input-format [thing file] & body])` 
 
- * Documentation: Defines output format for mv-contexts. 
+Documentation: Defines output format for mv-contexts. 
 
-- <a name="defmacro-"> Function `defmacro-` 
+#### <a name="defmacro-"> Function `defmacro-` 
 
- * Argument List: `([name & decls])` 
+Argument List: `([name & decls])` 
 
- * Documentation: Same as defmacro but yields a private definition 
+Documentation: Same as defmacro but yields a private definition 
 
-- <a name="defnk"> Function `defnk` 
+#### <a name="defnk"> Function `defnk` 
 
- * Argument List: `([fn-name & fn-tail])` 
+Argument List: `([fn-name & fn-tail])` 
 
- * Documentation: Define a function accepting keyword arguments. Symbols up to the first
+Documentation: Define a function accepting keyword arguments. Symbols up to the first
    keyword in the parameter list are taken as positional arguments. Then
    an alternating sequence of keywords and defaults values is expected. The
    values of the keyword arguments are available in the function body by
    virtue of the symbol corresponding to the keyword (cf. :keys destructuring).
    defnk accepts an optional docstring as well as an optional metadata map. 
 
-- <a name="defonce-"> Function `defonce-` 
+#### <a name="defonce-"> Function `defonce-` 
 
- * Argument List: `([name expr] [name expr doc])` 
+Argument List: `([name expr] [name expr doc])` 
 
- * Documentation: Same as defonce but yields a private definition 
+Documentation: Same as defonce but yields a private definition 
 
-- <a name="defvar"> Function `defvar` 
+#### <a name="defvar"> Function `defvar` 
 
- * Argument List: `([name] [name init] [name init doc])` 
+Argument List: `([name] [name init] [name init doc])` 
 
- * Documentation: Defines a var with an optional intializer and doc string 
+Documentation: Defines a var with an optional intializer and doc string 
 
-- <a name="defvar-"> Function `defvar-` 
+#### <a name="defvar-"> Function `defvar-` 
 
- * Argument List: `([name & decls])` 
+Argument List: `([name & decls])` 
 
- * Documentation: Same as defvar but yields a private definition 
+Documentation: Same as defvar but yields a private definition 
 
-- <a name="diag-context"> Function `diag-context` 
+#### <a name="diag-context"> Function `diag-context` 
 
- * Argument List: `([base-set])` 
+Argument List: `([base-set])` 
 
- * Documentation: Returns = on base-set as context. 
+Documentation: Returns = on base-set as context. 
 
-- <a name="dichotomic-scale"> Function `dichotomic-scale` 
+#### <a name="dichotomic-scale"> Function `dichotomic-scale` 
 
- * Argument List: `([values])` 
+Argument List: `([values])` 
 
- * Documentation: Returns the dichotimic scale on the set values. Note that base must
+Documentation: Returns the dichotimic scale on the set values. Note that base must
    have exactly two arguments. 
 
-- <a name="die-with-error"> Function `die-with-error` 
+#### <a name="die-with-error"> Function `die-with-error` 
 
- * Argument List: `([error strings])` 
+Argument List: `([error strings])` 
 
- * Documentation: Stops program by raising the given error with strings as message. 
+Documentation: Stops program by raising the given error with strings as message. 
 
-- <a name="difference"> Function `difference` 
+#### <a name="difference"> Function `difference` 
 
- * Argument List: `([s1] [s1 s2] [s1 s2 & sets])` 
+Argument List: `([s1] [s1 s2] [s1 s2 & sets])` 
 
- * Documentation: Return a set that is the first set without elements of the remaining sets 
+Documentation: Return a set that is the first set without elements of the remaining sets 
 
-- <a name="direct-lower-concepts"> Function `direct-lower-concepts` 
+#### <a name="direct-lower-concepts"> Function `direct-lower-concepts` 
 
- * Argument List: `([ctx [A B]])` 
+Argument List: `([ctx [A B]])` 
 
- * Documentation: Computes the set of direct upper neighbours of the concept [A B] in
+Documentation: Computes the set of direct upper neighbours of the concept [A B] in
    the concept lattice of ctx. Uses Lindig's Algorithm for that. 
 
-- <a name="direct-upper-concepts"> Function `direct-upper-concepts` 
+#### <a name="direct-upper-concepts"> Function `direct-upper-concepts` 
 
- * Argument List: `([ctx [A B]])` 
+Argument List: `([ctx [A B]])` 
 
- * Documentation: Computes the set of direct upper neighbours of the concept [A B] in
+Documentation: Computes the set of direct upper neighbours of the concept [A B] in
    the concept lattice of ctx. Uses Lindig's Algorithm for that. 
 
-- <a name="directly-neighboured?"> Function `directly-neighboured?` 
+#### <a name="directly-neighboured?"> Function `directly-neighboured?` 
 
- * Argument List: `([lat x y])` 
+Argument List: `([lat x y])` 
 
- * Documentation: Checks whether x is direct lower neighbour of y in lattice lat. 
+Documentation: Checks whether x is direct lower neighbour of y in lattice lat. 
 
-- <a name="disjoint-union"> Function `disjoint-union` 
+#### <a name="disjoint-union"> Function `disjoint-union` 
 
- * Argument List: `([& sets])` 
+Argument List: `([& sets])` 
 
- * Documentation: Computes the disjoint union of sets by joining the cross-products of the
+Documentation: Computes the disjoint union of sets by joining the cross-products of the
    sets with natural numbers. 
 
-- <a name="dissoc-in"> Function `dissoc-in` 
+#### <a name="dissoc-in"> Function `dissoc-in` 
 
- * Argument List: `([m [k & ks :as keys]])` 
+Argument List: `([m [k & ks :as keys]])` 
 
- * Documentation: Dissociates an entry from a nested associative structure returning a new
+Documentation: Dissociates an entry from a nested associative structure returning a new
    nested structure. keys is a sequence of keys. Any empty maps that result
    will not be present in the new structure. 
 
-- <a name="distinct-by-key"> Function `distinct-by-key` 
+#### <a name="distinct-by-key"> Function `distinct-by-key` 
 
- * Argument List: `([sequence key])` 
+Argument List: `([sequence key])` 
 
- * Documentation: Returns a sequence of all elements of the given sequence with distinct key values,
+Documentation: Returns a sequence of all elements of the given sequence with distinct key values,
    where key is a function from the elements of the given sequence. If two elements
    correspond to the same key, the one is chosen which appeared earlier in the sequence.
    
    This function is copied from clojure.core/distinct and adapted for using a key function. 
 
-- <a name="distributive?"> Function `distributive?` 
+#### <a name="distributive?"> Function `distributive?` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Checks (primitively) whether given lattice lat is distributive or not. 
+Documentation: Checks (primitively) whether given lattice lat is distributive or not. 
 
-- <a name="div"> Function `div` 
+#### <a name="div"> Function `div` 
 
- * Argument List: `([a b])` 
+Argument List: `([a b])` 
 
- * Documentation: Integer division. 
+Documentation: Integer division. 
 
-- <a name="down-arrows"> Function `down-arrows` 
+#### <a name="down-arrows"> Function `down-arrows` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Computes the down arrow relation of ctx. 
+Documentation: Computes the down arrow relation of ctx. 
 
-- <a name="dual-context"> Function `dual-context` 
+#### <a name="dual-context"> Function `dual-context` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Dualizes context ctx, that is (G,M,I) gets (M,G,I^{-1}). 
+Documentation: Dualizes context ctx, that is (G,M,I) gets (M,G,I^{-1}). 
 
-- <a name="dual-lattice"> Function `dual-lattice` 
+#### <a name="dual-lattice"> Function `dual-lattice` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Dualizes given lattice lat. 
+Documentation: Dualizes given lattice lat. 
 
-- <a name="ensure-length"> Function `ensure-length` 
+#### <a name="ensure-length"> Function `ensure-length` 
 
- * Argument List: `([string length] [string length padding])` 
+Argument List: `([string length] [string length padding])` 
 
- * Documentation: Fills given string with padding to have at least the given length. 
+Documentation: Fills given string with padding to have at least the given length. 
 
-- <a name="ensure-seq"> Function `ensure-seq` 
+#### <a name="ensure-seq"> Function `ensure-seq` 
 
- * Argument List: `([x])` 
+Argument List: `([x])` 
 
- * Documentation: Given anything that can be made a sequence from, returns that
+Documentation: Given anything that can be made a sequence from, returns that
    sequence. If given a number x, returns (range x). 
 
-- <a name="equivalent-implications?"> Function `equivalent-implications?` 
+#### <a name="equivalent-implications?"> Function `equivalent-implications?` 
 
- * Argument List: `([impls-1 impls-2])` 
+Argument List: `([impls-1 impls-2])` 
 
- * Documentation: Returns true iff the two seqs of implications are equivalent. 
+Documentation: Returns true iff the two seqs of implications are equivalent. 
 
-- <a name="exact-integer-sqrt"> Function `exact-integer-sqrt` 
+#### <a name="exact-integer-sqrt"> Function `exact-integer-sqrt` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: (exact-integer-sqrt n) expects a non-negative integer n, and returns [s r] where n = s^2+r and n < (s+1)^2.  In other words, it returns the floor of the square root and the 'remainder'.
+Documentation: (exact-integer-sqrt n) expects a non-negative integer n, and returns [s r] where n = s^2+r and n < (s+1)^2.  In other words, it returns the floor of the square root and the 'remainder'.
    For example, (exact-integer-sqrt 15) is [3 6] because 15 = 3^2+6. 
 
-- <a name="exists"> Function `exists` 
+#### <a name="exists"> Function `exists` 
 
- * Argument List: `([bindings condition])` 
+Argument List: `([bindings condition])` 
 
- * Documentation: Implements logical exists quantor. Bindings is of the form [var-1
+Documentation: Implements logical exists quantor. Bindings is of the form [var-1
    seq-1 var-2 seq-2 ...]. Returns boolean value. 
 
-- <a name="explore-attributes"> Function `explore-attributes` 
+#### <a name="explore-attributes"> Function `explore-attributes` 
 
- * Argument List: `([ctx & options__314__auto__])` 
+Argument List: `([ctx & options__314__auto__])` 
 
- * Documentation: Performs attribute exploration in given context. Returns a hashmap
+Documentation: Performs attribute exploration in given context. Returns a hashmap
    of implications computed and the final context, stored with keys
    :implications and :context, respectively.
    
@@ -1074,445 +1074,445 @@
    to construct a special handler using the «make-handler»
    function. See its documentation. 
 
-- <a name="expt"> Function `expt` 
+#### <a name="expt"> Function `expt` 
 
- * Argument List: `([a b])` 
+Argument List: `([a b])` 
 
- * Documentation: Exponentiation of arguments. Is exact if given arguments are exact
+Documentation: Exponentiation of arguments. Is exact if given arguments are exact
    and returns double otherwise. 
 
-- <a name="extents"> Function `extents` 
+#### <a name="extents"> Function `extents` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Computes a sequence of all extents of ctx, in a lectic order. 
+Documentation: Computes a sequence of all extents of ctx, in a lectic order. 
 
-- <a name="first-non-nil"> Function `first-non-nil` 
+#### <a name="first-non-nil"> Function `first-non-nil` 
 
- * Argument List: `([seq])` 
+Argument List: `([seq])` 
 
- * Documentation: Returns first non-nil element in seq, or nil if there is none. 
+Documentation: Returns first non-nil element in seq, or nil if there is none. 
 
-- <a name="floor"> Function `floor` 
+#### <a name="floor"> Function `floor` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: (floor n) returns the greatest integer less than or equal to n.
+Documentation: (floor n) returns the greatest integer less than or equal to n.
    If n is an exact number, floor returns an integer, otherwise a double. 
 
-- <a name="follows-semantically?"> Function `follows-semantically?` 
+#### <a name="follows-semantically?"> Function `follows-semantically?` 
 
- * Argument List: `([implication implications])` 
+Argument List: `([implication implications])` 
 
- * Documentation: Returns true iff implication follows semantically from given
+Documentation: Returns true iff implication follows semantically from given
    implications. 
 
-- <a name="follows?"> Function `follows?` 
+#### <a name="follows?"> Function `follows?` 
 
- * Argument List: `([implication implications])` 
+Argument List: `([implication implications])` 
 
- * Documentation: Returns true iff implication follows semantically from given
+Documentation: Returns true iff implication follows semantically from given
    implications. 
 
-- <a name="forall"> Function `forall` 
+#### <a name="forall"> Function `forall` 
 
- * Argument List: `([bindings condition])` 
+Argument List: `([bindings condition])` 
 
- * Documentation: Implements logical forall quantor. Bindings is of the form [var-1
+Documentation: Implements logical forall quantor. Bindings is of the form [var-1
    seq-1 var-2 seq-2 ...]. Returns boolean value. 
 
-- <a name="frequent-closed-itemsets"> Function `frequent-closed-itemsets` 
+#### <a name="frequent-closed-itemsets"> Function `frequent-closed-itemsets` 
 
- * Argument List: `([context minsupp])` 
+Argument List: `([context minsupp])` 
 
- * Documentation: Computes for context a lazy sequence of all frequent and closed itemsets, given minsupp as
+Documentation: Computes for context a lazy sequence of all frequent and closed itemsets, given minsupp as
    minimal support. 
 
-- <a name="gcd"> Function `gcd` 
+#### <a name="gcd"> Function `gcd` 
 
- * Argument List: `([a b])` 
+Argument List: `([a b])` 
 
- * Documentation: (gcd a b) returns the greatest common divisor of a and b 
+Documentation: (gcd a b) returns the greatest common divisor of a and b 
 
-- <a name="generic-equals"> Function `generic-equals` 
+#### <a name="generic-equals"> Function `generic-equals` 
 
- * Argument List: `([[this other] class fields])` 
+Argument List: `([[this other] class fields])` 
 
- * Documentation: Implements a generic equals for class on fields. 
+Documentation: Implements a generic equals for class on fields. 
 
-- <a name="get-default-context-format"> Function `get-default-context-format` 
+#### <a name="get-default-context-format"> Function `get-default-context-format` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns default write format for contexts. 
+Documentation: Returns default write format for contexts. 
 
-- <a name="get-default-lattice-format"> Function `get-default-lattice-format` 
+#### <a name="get-default-lattice-format"> Function `get-default-lattice-format` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns default write format for lattices. 
+Documentation: Returns default write format for lattices. 
 
-- <a name="get-default-layout-format"> Function `get-default-layout-format` 
+#### <a name="get-default-layout-format"> Function `get-default-layout-format` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns default write format for layouts. 
+Documentation: Returns default write format for layouts. 
 
-- <a name="get-default-mv-context-format"> Function `get-default-mv-context-format` 
+#### <a name="get-default-mv-context-format"> Function `get-default-mv-context-format` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns default write format for mv-contexts. 
+Documentation: Returns default write format for mv-contexts. 
 
-- <a name="graph-of-function?"> Function `graph-of-function?` 
+#### <a name="graph-of-function?"> Function `graph-of-function?` 
 
- * Argument List: `([relation source target])` 
+Argument List: `([relation source target])` 
 
- * Documentation: Returns true iff relation is the graph of a function from source to target. 
+Documentation: Returns true iff relation is the graph of a function from source to target. 
 
-- <a name="has-lattice-order?"> Function `has-lattice-order?` 
+#### <a name="has-lattice-order?"> Function `has-lattice-order?` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Given a lattice checks if its order is indeed a lattice order. 
+Documentation: Given a lattice checks if its order is indeed a lattice order. 
 
-- <a name="has-version?"> Function `has-version?` 
+#### <a name="has-version?"> Function `has-version?` 
 
- * Argument List: `([{my-major :major, my-minor :minor, my-patch :patch}])` 
+Argument List: `([{my-major :major, my-minor :minor, my-patch :patch}])` 
 
- * Documentation: Compares given version of conexp and returns true if and only if
+Documentation: Compares given version of conexp and returns true if and only if
    the current version of conexp is higher or equal than the given one 
 
-- <a name="hash-combine-hash"> Function `hash-combine-hash` 
+#### <a name="hash-combine-hash"> Function `hash-combine-hash` 
 
- * Argument List: `([& args])` 
+Argument List: `([& args])` 
 
- * Documentation: Combines the hashes of all things given. 
+Documentation: Combines the hashes of all things given. 
 
-- <a name="holds?"> Function `holds?` 
+#### <a name="holds?"> Function `holds?` 
 
- * Argument List: `([impl ctx])` 
+Argument List: `([impl ctx])` 
 
- * Documentation: Returns true iff impl holds in given context ctx. 
+Documentation: Returns true iff impl holds in given context ctx. 
 
-- <a name="illegal-argument"> Function `illegal-argument` 
+#### <a name="illegal-argument"> Function `illegal-argument` 
 
- * Argument List: `([& strings])` 
+Argument List: `([& strings])` 
 
- * Documentation: Throws IllegalArgumentException with given strings as message. 
+Documentation: Throws IllegalArgumentException with given strings as message. 
 
-- <a name="illegal-state"> Function `illegal-state` 
+#### <a name="illegal-state"> Function `illegal-state` 
 
- * Argument List: `([& strings])` 
+Argument List: `([& strings])` 
 
- * Documentation: Throws IllegalStateException with given strings as message. 
+Documentation: Throws IllegalStateException with given strings as message. 
 
-- <a name="immigrate"> Function `immigrate` 
+#### <a name="immigrate"> Function `immigrate` 
 
- * Argument List: `([& ns-names])` 
+Argument List: `([& ns-names])` 
 
- * Documentation: Create a public var in this namespace for each public var in the
+Documentation: Create a public var in this namespace for each public var in the
    namespaces named by ns-names. The created vars have the same name, root
    binding, and metadata as the original except that their :ns metadata
    value is this namespace.
    
    This function is literally copied from the clojure.contrib.ns-utils library. 
 
-- <a name="impl"> Function `impl` 
+#### <a name="impl"> Function `impl` 
 
- * Argument List: `([& elements])` 
+Argument List: `([& elements])` 
 
- * Documentation: Convenience interface for creating implications.  Write implications just as
+Documentation: Convenience interface for creating implications.  Write implications just as
    
      user=> (impl 1 2 3 ==> 4 5 6)
      (#{1 2 3} ==> #{4 5 6}) 
 
-- <a name="implication-context"> Function `implication-context` 
+#### <a name="implication-context"> Function `implication-context` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: Returns a context for a non-negative number n which has as it's
+Documentation: Returns a context for a non-negative number n which has as it's
    extents the closure systems on the set {0 .. (n-1)} and as it's
    intents the corresponding implicational theory. 
 
-- <a name="implication?"> Function `implication?` 
+#### <a name="implication?"> Function `implication?` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Returns true iff thing is an implication. 
+Documentation: Returns true iff thing is an implication. 
 
-- <a name="improve-basic-order"> Function `improve-basic-order` 
+#### <a name="improve-basic-order"> Function `improve-basic-order` 
 
- * Argument List: `([base clop])` 
+Argument List: `([base clop])` 
 
- * Documentation: Improves basic order on the sequence base, where the closure operator
+Documentation: Improves basic order on the sequence base, where the closure operator
    clop operates on. 
 
-- <a name="incidence"> Function `incidence` 
+#### <a name="incidence"> Function `incidence` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns the incidence of a context as a set of pairs. 
+Documentation: Returns the incidence of a context as a set of pairs. 
 
-- <a name="incident?"> Function `incident?` 
+#### <a name="incident?"> Function `incident?` 
 
- * Argument List: `([ctx g m])` 
+Argument List: `([ctx g m])` 
 
- * Documentation: Returns true if and only if in context ctx, the object g is
+Documentation: Returns true if and only if in context ctx, the object g is
    incident with the attribute m. 
 
-- <a name="index"> Function `index` 
+#### <a name="index"> Function `index` 
 
- * Argument List: `([xrel ks])` 
+Argument List: `([xrel ks])` 
 
- * Documentation: Returns a map of the distinct values of ks in the xrel mapped to a
+Documentation: Returns a map of the distinct values of ks in the xrel mapped to a
    set of the maps in xrel with the corresponding values of ks. 
 
-- <a name="inf"> Function `inf` 
+#### <a name="inf"> Function `inf` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns a function computing the infimum in lattice. 
+Documentation: Returns a function computing the infimum in lattice. 
 
-- <a name="inf-additive-layout"> Function `inf-additive-layout` 
+#### <a name="inf-additive-layout"> Function `inf-additive-layout` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns an infimum additive layout for lattice. 
+Documentation: Returns an infimum additive layout for lattice. 
 
-- <a name="inits"> Function `inits` 
+#### <a name="inits"> Function `inits` 
 
- * Argument List: `([sqn])` 
+Argument List: `([sqn])` 
 
- * Documentation: Returns a lazy sequence of the beginnings of sqn. 
+Documentation: Returns a lazy sequence of the beginnings of sqn. 
 
-- <a name="integer-length"> Function `integer-length` 
+#### <a name="integer-length"> Function `integer-length` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: Length of integer in binary 
+Documentation: Length of integer in binary 
 
-- <a name="intents"> Function `intents` 
+#### <a name="intents"> Function `intents` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Computes a sequence of all intents of ctx, in a lectic order. 
+Documentation: Computes a sequence of all intents of ctx, in a lectic order. 
 
-- <a name="interordinal-scale"> Function `interordinal-scale` 
+#### <a name="interordinal-scale"> Function `interordinal-scale` 
 
- * Argument List: `([values] [values <= >=] [values others <= >=])` 
+Argument List: `([values] [values <= >=] [values others <= >=])` 
 
- * Documentation: Returns the interordinal scale on the set base, optionally given
+Documentation: Returns the interordinal scale on the set base, optionally given
    two order relations <= and >=. 
 
-- <a name="intersection"> Function `intersection` 
+#### <a name="intersection"> Function `intersection` 
 
- * Argument List: `([s1] [s1 s2] [s1 s2 & sets])` 
+Argument List: `([s1] [s1 s2] [s1 s2 & sets])` 
 
- * Documentation: Return a set that is the intersection of the input sets 
+Documentation: Return a set that is the intersection of the input sets 
 
-- <a name="interval-scale"> Function `interval-scale` 
+#### <a name="interval-scale"> Function `interval-scale` 
 
- * Argument List: `([values] [values others] [values others < >=])` 
+Argument List: `([values] [values others] [values others < >=])` 
 
- * Documentation: Returns the interval scale on the set values. Note that values must
+Documentation: Returns the interval scale on the set values. Note that values must
    be ordered (e.g. vector or list), because otherwise the result will
    be arbitrary 
 
-- <a name="invert-context"> Function `invert-context` 
+#### <a name="invert-context"> Function `invert-context` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Inverts context ctx, that is (G,M,I) gets (G,M,(G x M) \ I). 
+Documentation: Inverts context ctx, that is (G,M,I) gets (G,M,(G x M) \ I). 
 
-- <a name="irredundant-subset"> Function `irredundant-subset` 
+#### <a name="irredundant-subset"> Function `irredundant-subset` 
 
- * Argument List: `([impls])` 
+Argument List: `([impls])` 
 
- * Documentation: Given a set impls of implications, returns an irredundant subset of impls.  Note that
+Documentation: Given a set impls of implications, returns an irredundant subset of impls.  Note that
    this set does not need to be of minimal cardinality. 
 
-- <a name="join"> Function `join` 
+#### <a name="join"> Function `join` 
 
- * Argument List: `([xrel yrel] [xrel yrel km])` 
+Argument List: `([xrel yrel] [xrel yrel km])` 
 
- * Documentation: When passed 2 rels, returns the rel corresponding to the natural
+Documentation: When passed 2 rels, returns the rel corresponding to the natural
    join. When passed an additional keymap, joins on the corresponding
    keys. 
 
-- <a name="latex"> Function `latex` 
+#### <a name="latex"> Function `latex` 
 
- * Argument List: `([this] [this choice])` 
+Argument List: `([this] [this choice])` 
 
- * Documentation: Returns a string representation of this. 
+Documentation: Returns a string representation of this. 
 
-- <a name="lattice-atoms"> Function `lattice-atoms` 
+#### <a name="lattice-atoms"> Function `lattice-atoms` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the lattice atoms of lat. 
+Documentation: Returns the lattice atoms of lat. 
 
-- <a name="lattice-coatoms"> Function `lattice-coatoms` 
+#### <a name="lattice-coatoms"> Function `lattice-coatoms` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the lattice coatoms of lat. 
+Documentation: Returns the lattice coatoms of lat. 
 
-- <a name="lattice-doubly-irreducibles"> Function `lattice-doubly-irreducibles` 
+#### <a name="lattice-doubly-irreducibles"> Function `lattice-doubly-irreducibles` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns all (i.e. sup and inf) irreducible elements of lattice lat. 
+Documentation: Returns all (i.e. sup and inf) irreducible elements of lattice lat. 
 
-- <a name="lattice-inf-irreducibles"> Function `lattice-inf-irreducibles` 
+#### <a name="lattice-inf-irreducibles"> Function `lattice-inf-irreducibles` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the inf-irreducible elements of lattice lat. 
+Documentation: Returns the inf-irreducible elements of lattice lat. 
 
-- <a name="lattice-lower-neighbours"> Function `lattice-lower-neighbours` 
+#### <a name="lattice-lower-neighbours"> Function `lattice-lower-neighbours` 
 
- * Argument List: `([lat y])` 
+Argument List: `([lat y])` 
 
- * Documentation: Returns all direct lower neighbours of y in lattice lat. 
+Documentation: Returns all direct lower neighbours of y in lattice lat. 
 
-- <a name="lattice-one"> Function `lattice-one` 
+#### <a name="lattice-one"> Function `lattice-one` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the one element of lattice lat. 
+Documentation: Returns the one element of lattice lat. 
 
-- <a name="lattice-sup-irreducibles"> Function `lattice-sup-irreducibles` 
+#### <a name="lattice-sup-irreducibles"> Function `lattice-sup-irreducibles` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the sup-irreducible elements of lattice lat. 
+Documentation: Returns the sup-irreducible elements of lattice lat. 
 
-- <a name="lattice-upper-neighbours"> Function `lattice-upper-neighbours` 
+#### <a name="lattice-upper-neighbours"> Function `lattice-upper-neighbours` 
 
- * Argument List: `([lat x])` 
+Argument List: `([lat x])` 
 
- * Documentation: Returns all direct upper neighbours of x in lattice lat. 
+Documentation: Returns all direct upper neighbours of x in lattice lat. 
 
-- <a name="lattice-zero"> Function `lattice-zero` 
+#### <a name="lattice-zero"> Function `lattice-zero` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the zero element of lattice lat. 
+Documentation: Returns the zero element of lattice lat. 
 
-- <a name="lcm"> Function `lcm` 
+#### <a name="lcm"> Function `lcm` 
 
- * Argument List: `([a b])` 
+Argument List: `([a b])` 
 
- * Documentation: (lcm a b) returns the least common multiple of a and b 
+Documentation: (lcm a b) returns the least common multiple of a and b 
 
-- <a name="lectic-<"> Function `lectic-<` 
+#### <a name="lectic-<"> Function `lectic-<` 
 
- * Argument List: `([base A B])` 
+Argument List: `([base A B])` 
 
- * Documentation: Implements lectic ordering. The basic order is given by the ordering of base
+Documentation: Implements lectic ordering. The basic order is given by the ordering of base
    which is interpreted as increasing order. 
 
-- <a name="lectic-<_i"> Function `lectic-<_i` 
+#### <a name="lectic-<_i"> Function `lectic-<_i` 
 
- * Argument List: `([base i A B])` 
+Argument List: `([base i A B])` 
 
- * Documentation: Implements lectic < at position i. The basic order is given by the ordering
+Documentation: Implements lectic < at position i. The basic order is given by the ordering
    of base which is interpreted as increasing order.
    
    A and B have to be sets. 
 
-- <a name="list-context-formats"> Function `list-context-formats` 
+#### <a name="list-context-formats"> Function `list-context-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known context IO formats, i.e. formats for which reading and writing is defined. 
+Documentation: Returns a list of known context IO formats, i.e. formats for which reading and writing is defined. 
 
-- <a name="list-context-input-formats"> Function `list-context-input-formats` 
+#### <a name="list-context-input-formats"> Function `list-context-input-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known context input formats 
+Documentation: Returns a list of known context input formats 
 
-- <a name="list-context-output-formats"> Function `list-context-output-formats` 
+#### <a name="list-context-output-formats"> Function `list-context-output-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known context input formats 
+Documentation: Returns a list of known context input formats 
 
-- <a name="list-lattice-formats"> Function `list-lattice-formats` 
+#### <a name="list-lattice-formats"> Function `list-lattice-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known lattice IO formats, i.e. formats for which reading and writing is defined. 
+Documentation: Returns a list of known lattice IO formats, i.e. formats for which reading and writing is defined. 
 
-- <a name="list-lattice-input-formats"> Function `list-lattice-input-formats` 
+#### <a name="list-lattice-input-formats"> Function `list-lattice-input-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known lattice input formats 
+Documentation: Returns a list of known lattice input formats 
 
-- <a name="list-lattice-output-formats"> Function `list-lattice-output-formats` 
+#### <a name="list-lattice-output-formats"> Function `list-lattice-output-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known lattice input formats 
+Documentation: Returns a list of known lattice input formats 
 
-- <a name="list-layout-formats"> Function `list-layout-formats` 
+#### <a name="list-layout-formats"> Function `list-layout-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known layout IO formats, i.e. formats for which reading and writing is defined. 
+Documentation: Returns a list of known layout IO formats, i.e. formats for which reading and writing is defined. 
 
-- <a name="list-layout-input-formats"> Function `list-layout-input-formats` 
+#### <a name="list-layout-input-formats"> Function `list-layout-input-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known layout input formats 
+Documentation: Returns a list of known layout input formats 
 
-- <a name="list-layout-output-formats"> Function `list-layout-output-formats` 
+#### <a name="list-layout-output-formats"> Function `list-layout-output-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known layout input formats 
+Documentation: Returns a list of known layout input formats 
 
-- <a name="list-mv-context-formats"> Function `list-mv-context-formats` 
+#### <a name="list-mv-context-formats"> Function `list-mv-context-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known mv-context IO formats, i.e. formats for which reading and writing is defined. 
+Documentation: Returns a list of known mv-context IO formats, i.e. formats for which reading and writing is defined. 
 
-- <a name="list-mv-context-input-formats"> Function `list-mv-context-input-formats` 
+#### <a name="list-mv-context-input-formats"> Function `list-mv-context-input-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known mv-context input formats 
+Documentation: Returns a list of known mv-context input formats 
 
-- <a name="list-mv-context-output-formats"> Function `list-mv-context-output-formats` 
+#### <a name="list-mv-context-output-formats"> Function `list-mv-context-output-formats` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns a list of known mv-context input formats 
+Documentation: Returns a list of known mv-context input formats 
 
-- <a name="luxenburger-base"> Function `luxenburger-base` 
+#### <a name="luxenburger-base"> Function `luxenburger-base` 
 
- * Argument List: `([context minsupp minconf])` 
+Argument List: `([context minsupp minconf])` 
 
- * Documentation: Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
+Documentation: Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
    minconf. The result returned will be a lazy sequence. 
 
-- <a name="luxenburger-basis"> Function `luxenburger-basis` 
+#### <a name="luxenburger-basis"> Function `luxenburger-basis` 
 
- * Argument List: `([context minsupp minconf])` 
+Argument List: `([context minsupp minconf])` 
 
- * Documentation: Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
+Documentation: Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
    minconf. The result returned will be a lazy sequence. 
 
-- <a name="make-context"> Function `make-context` 
+#### <a name="make-context"> Function `make-context` 
 
- * Argument List: `([objects attributes incidence])` 
+Argument List: `([objects attributes incidence])` 
 
- * Documentation: Standard constructor for contexts. Takes a sequence of objects,
+Documentation: Standard constructor for contexts. Takes a sequence of objects,
    a sequence of attributes and either a set of pairs or function of
    two elements being true iff its arguments are incident. Note that
    the object and attribute sequences are converted to sets and
@@ -1520,41 +1520,41 @@
    relation is auzomatically restricted to the cartesian product of the
    object an the attribute set. 
 
-- <a name="make-context-from-matrix"> Function `make-context-from-matrix` 
+#### <a name="make-context-from-matrix"> Function `make-context-from-matrix` 
 
- * Argument List: `([G M bits])` 
+Argument List: `([G M bits])` 
 
- * Documentation: Given objects G and attribute M and an incidence matrix constructs
+Documentation: Given objects G and attribute M and an incidence matrix constructs
    the corresponding context. G and M may also be numbers where they
    represent (range G) and (range M) respectively. 
 
-- <a name="make-context-nc"> Function `make-context-nc` 
+#### <a name="make-context-nc"> Function `make-context-nc` 
 
- * Argument List: `([objects attributes incidence])` 
+Argument List: `([objects attributes incidence])` 
 
- * Documentation: Context constructor similar to make-context, but does not do any
+Documentation: Context constructor similar to make-context, but does not do any
    safety checking and is therefore faster. Use with care. 
 
-- <a name="make-handler"> Function `make-handler` 
+#### <a name="make-handler"> Function `make-handler` 
 
- * Argument List: `([& options__314__auto__])` 
+Argument List: `([& options__314__auto__])` 
 
- * Documentation: Creates a handler for attribute exploration. Valid keys are
+Documentation: Creates a handler for attribute exploration. Valid keys are
    
    - automorphisms: A sequence of automorphisms of the overall context,
        used to construct more examples from a given one. 
 
-- <a name="make-implication"> Function `make-implication` 
+#### <a name="make-implication"> Function `make-implication` 
 
- * Argument List: `([premise conclusion])` 
+Argument List: `([premise conclusion])` 
 
- * Documentation: Creates an implication (premise => conclusion \ premise). 
+Documentation: Creates an implication (premise => conclusion \ premise). 
 
-- <a name="make-lattice"> Function `make-lattice` 
+#### <a name="make-lattice"> Function `make-lattice` 
 
- * Argument List: `([& args])` 
+Argument List: `([& args])` 
 
- * Documentation: Standard constructor for makeing lattice. Call with two arguments
+Documentation: Standard constructor for makeing lattice. Call with two arguments
    [base-set order] to construct the lattice by its order
    relation (given as a set of pairs or as a function of two
    arguments). Call with three arguments [base-set inf sup] to
@@ -1564,104 +1564,104 @@
    which may take some time. If you don't want this, use
    make-lattice-nc. 
 
-- <a name="make-lattice-nc"> Function `make-lattice-nc` 
+#### <a name="make-lattice-nc"> Function `make-lattice-nc` 
 
- * Argument List: `([base-set order-function] [base-set inf sup] [base-set order-function inf sup])` 
+Argument List: `([base-set order-function] [base-set inf sup] [base-set order-function inf sup])` 
 
- * Documentation: Creates a new lattice from the given arguments, without any
+Documentation: Creates a new lattice from the given arguments, without any
    checks. Use with care. 
 
-- <a name="make-mv-context"> Function `make-mv-context` 
+#### <a name="make-mv-context"> Function `make-mv-context` 
 
- * Argument List: `([objects attributes incidence])` 
+Argument List: `([objects attributes incidence])` 
 
- * Documentation: Constructs a many-valued context from a set of objects, a set of
+Documentation: Constructs a many-valued context from a set of objects, a set of
    attributes and an incidence relation, given as set of triples [g m w]
    or as a function from two arguments g and m to values w. 
 
-- <a name="make-mv-context-from-matrix"> Function `make-mv-context-from-matrix` 
+#### <a name="make-mv-context-from-matrix"> Function `make-mv-context-from-matrix` 
 
- * Argument List: `([objects attributes values])` 
+Argument List: `([objects attributes values])` 
 
- * Documentation: Creates a many-valued context from a given matrix of
+Documentation: Creates a many-valued context from a given matrix of
    values. objects and attributes may either be given as numbers
    representing the corresponding number of objects and attributes
    respectively, or as collections. The number of entries in values
    must match the number of objects times the number of attributes. 
 
-- <a name="make-mv-context-nc"> Function `make-mv-context-nc` 
+#### <a name="make-mv-context-nc"> Function `make-mv-context-nc` 
 
- * Argument List: `([objects attributes incidence])` 
+Argument List: `([objects attributes incidence])` 
 
- * Documentation: Just creates a many-valued context from a set of objects, a set of
+Documentation: Just creates a many-valued context from a set of objects, a set of
    attributes and a hashmap from pairs of objects and attributes to
    values. Does no checking, use with care. 
 
-- <a name="map-by-fn"> Function `map-by-fn` 
+#### <a name="map-by-fn"> Function `map-by-fn` 
 
- * Argument List: `([function keys])` 
+Argument List: `([function keys])` 
 
- * Documentation: Returns a hash map with the values of keys as keys and their values
+Documentation: Returns a hash map with the values of keys as keys and their values
    under function as values. 
 
-- <a name="map-invert"> Function `map-invert` 
+#### <a name="map-invert"> Function `map-invert` 
 
- * Argument List: `([m])` 
+Argument List: `([m])` 
 
- * Documentation: Returns the map with the vals mapped to the keys. 
+Documentation: Returns the map with the vals mapped to the keys. 
 
-- <a name="memo-fn"> Function `memo-fn` 
+#### <a name="memo-fn"> Function `memo-fn` 
 
- * Argument List: `([name args & body])` 
+Argument List: `([name args & body])` 
 
- * Documentation: Defines memoized, anonymous function. 
+Documentation: Defines memoized, anonymous function. 
 
-- <a name="minimal-generating-subsets"> Function `minimal-generating-subsets` 
+#### <a name="minimal-generating-subsets"> Function `minimal-generating-subsets` 
 
- * Argument List: `([clop A])` 
+Argument List: `([clop A])` 
 
- * Documentation: Given a set A and a closure operator clop returns all subsets B of
+Documentation: Given a set A and a closure operator clop returns all subsets B of
    A such that (= (clop A) (clop B)). 
 
-- <a name="minimal-hypergraph-transversals"> Function `minimal-hypergraph-transversals` 
+#### <a name="minimal-hypergraph-transversals"> Function `minimal-hypergraph-transversals` 
 
- * Argument List: `([vertices edges])` 
+Argument List: `([vertices edges])` 
 
- * Documentation: Returns all minimal hypergraph transversals of the hypergraph defined by «edges» on the
+Documentation: Returns all minimal hypergraph transversals of the hypergraph defined by «edges» on the
    vertex sets «vertices». 
 
-- <a name="minimal-implication-set?"> Function `minimal-implication-set?` 
+#### <a name="minimal-implication-set?"> Function `minimal-implication-set?` 
 
- * Argument List: `([impl-set])` 
+Argument List: `([impl-set])` 
 
- * Documentation: Checks whether given set of implications is minimal, i.e. no
+Documentation: Checks whether given set of implications is minimal, i.e. no
    implication in this set follows from the others. 
 
-- <a name="minimum-set-covers"> Function `minimum-set-covers` 
+#### <a name="minimum-set-covers"> Function `minimum-set-covers` 
 
- * Argument List: `([base-set sets])` 
+Argument List: `([base-set sets])` 
 
- * Documentation: For a given set base-set and a collection of sets returns all subcollections of sets such that
+Documentation: For a given set base-set and a collection of sets returns all subcollections of sets such that
    the union of the contained sets cover base-set and that are minimal with that property. 
 
-- <a name="modular?"> Function `modular?` 
+#### <a name="modular?"> Function `modular?` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Checks (primitively) whether given lattice lat is modular or not. 
+Documentation: Checks (primitively) whether given lattice lat is modular or not. 
 
-- <a name="mv-context-to-string"> Function `mv-context-to-string` 
+#### <a name="mv-context-to-string"> Function `mv-context-to-string` 
 
- * Argument List: `([mv-ctx] [mv-ctx order-on-objects order-on-attributes])` 
+Argument List: `([mv-ctx] [mv-ctx order-on-objects order-on-attributes])` 
 
- * Documentation: Returns a string representing the given many-valued context mv-ctx
+Documentation: Returns a string representing the given many-valued context mv-ctx
    as a value-table. 
 
-- <a name="name-with-attributes"> Function `name-with-attributes` 
+#### <a name="name-with-attributes"> Function `name-with-attributes` 
 
- * Argument List: `([name macro-args])` 
+Argument List: `([name macro-args])` 
 
- * Documentation: To be used in macro definitions.
+Documentation: To be used in macro definitions.
    Handles optional docstrings and attribute maps for a name to be defined
    in a list of macro arguments. If the first macro argument is a string,
    it is added as a docstring to name and removed from the macro argument
@@ -1671,377 +1671,377 @@
    with its extended metadata map and the list of unprocessed macro
    arguments. 
 
-- <a name="new-by-name"> Function `new-by-name` 
+#### <a name="new-by-name"> Function `new-by-name` 
 
- * Argument List: `([class-name & args])` 
+Argument List: `([class-name & args])` 
 
- * Documentation: Constructs a Java object whose class is specified by a String. 
+Documentation: Constructs a Java object whose class is specified by a String. 
 
-- <a name="next-closed-set"> Function `next-closed-set` 
+#### <a name="next-closed-set"> Function `next-closed-set` 
 
- * Argument List: `([base clop A])` 
+Argument List: `([base clop A])` 
 
- * Documentation: Computes next closed set of the closure operator clop after A with
+Documentation: Computes next closed set of the closure operator clop after A with
    the Next Closure algorithm. The order of elements in base,
    interpreted as increasing, is taken to be the basic order of the
    elements. 
 
-- <a name="next-closed-set-in-family"> Function `next-closed-set-in-family` 
+#### <a name="next-closed-set-in-family"> Function `next-closed-set-in-family` 
 
- * Argument List: `([predicate base clop A])` 
+Argument List: `([predicate base clop A])` 
 
- * Documentation: Computes next closed set as with next-closed-set, which is in the
+Documentation: Computes next closed set as with next-closed-set, which is in the
    family F of all closed sets satisfing predicate. predicate has to
    satisfy the condition
    
      A in F and i in base ==> clop(A union {1, ..., i-1}) in F.
     
 
-- <a name="nominal-scale"> Function `nominal-scale` 
+#### <a name="nominal-scale"> Function `nominal-scale` 
 
- * Argument List: `([values] [values others])` 
+Argument List: `([values] [values others])` 
 
- * Documentation: Returns the nominal scale on the set base. 
+Documentation: Returns the nominal scale on the set base. 
 
-- <a name="not-yet-implemented"> Function `not-yet-implemented` 
+#### <a name="not-yet-implemented"> Function `not-yet-implemented` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Throws UnsupportedOperationException with "Not yet implemented"
+Documentation: Throws UnsupportedOperationException with "Not yet implemented"
    message. 
 
-- <a name="now"> Function `now` 
+#### <a name="now"> Function `now` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Returns the current time in a human readable format. 
+Documentation: Returns the current time in a human readable format. 
 
-- <a name="ns-doc"> Function `ns-doc` 
+#### <a name="ns-doc"> Function `ns-doc` 
 
- * Argument List: `([doc])` 
+Argument List: `([doc])` 
 
- * Documentation: Sets the documentation of the current namespace to be doc. 
+Documentation: Sets the documentation of the current namespace to be doc. 
 
-- <a name="null-context"> Function `null-context` 
+#### <a name="null-context"> Function `null-context` 
 
- * Argument List: `([base-set])` 
+Argument List: `([base-set])` 
 
- * Documentation: Returns context with no crosses. 
+Documentation: Returns context with no crosses. 
 
-- <a name="object-clarified?"> Function `object-clarified?` 
+#### <a name="object-clarified?"> Function `object-clarified?` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Tests whether given context ctx is object clarified. 
+Documentation: Tests whether given context ctx is object clarified. 
 
-- <a name="object-concept"> Function `object-concept` 
+#### <a name="object-concept"> Function `object-concept` 
 
- * Argument List: `([ctx g])` 
+Argument List: `([ctx g])` 
 
- * Documentation: Returns the object concept of the given object g in context ctx. 
+Documentation: Returns the object concept of the given object g in context ctx. 
 
-- <a name="object-derivation"> Function `object-derivation` 
+#### <a name="object-derivation"> Function `object-derivation` 
 
- * Argument List: `([ctx objects])` 
+Argument List: `([ctx objects])` 
 
- * Documentation: Computes set of attributes common to all objects in context. 
+Documentation: Computes set of attributes common to all objects in context. 
 
-- <a name="object-reduced?"> Function `object-reduced?` 
+#### <a name="object-reduced?"> Function `object-reduced?` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Tests whether given context ctx is object-reduced or not. 
+Documentation: Tests whether given context ctx is object-reduced or not. 
 
-- <a name="objects"> Function `objects` 
+#### <a name="objects"> Function `objects` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns the objects of a context. 
+Documentation: Returns the objects of a context. 
 
-- <a name="odprime"> Function `odprime` 
+#### <a name="odprime"> Function `odprime` 
 
- * Argument List: `([ctx set-of-objects])` 
+Argument List: `([ctx set-of-objects])` 
 
- * Documentation: Computes double prime in context ctx for the given set-of-objects. 
+Documentation: Computes double prime in context ctx for the given set-of-objects. 
 
-- <a name="one-context"> Function `one-context` 
+#### <a name="one-context"> Function `one-context` 
 
- * Argument List: `([base-set])` 
+Argument List: `([base-set])` 
 
- * Documentation: Returns context full of crosses. 
+Documentation: Returns context full of crosses. 
 
-- <a name="oprime"> Function `oprime` 
+#### <a name="oprime"> Function `oprime` 
 
- * Argument List: `([ctx objects])` 
+Argument List: `([ctx objects])` 
 
- * Documentation: Computes set of attributes common to all objects in context. 
+Documentation: Computes set of attributes common to all objects in context. 
 
-- <a name="order"> Function `order` 
+#### <a name="order"> Function `order` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns a function of one or two arguments representing the order
+Documentation: Returns a function of one or two arguments representing the order
    relation. If called with one argument it is assumed that this
    argument is a pair of elements. 
 
-- <a name="order-by"> Function `order-by` 
+#### <a name="order-by"> Function `order-by` 
 
- * Argument List: `([sequence])` 
+Argument List: `([sequence])` 
 
- * Documentation: Returns a function on two arguments a and b that returns true if and only if b occurs
+Documentation: Returns a function on two arguments a and b that returns true if and only if b occurs
    not after a in the given sequence (ascending order.) 
 
-- <a name="ordinal-scale"> Function `ordinal-scale` 
+#### <a name="ordinal-scale"> Function `ordinal-scale` 
 
- * Argument List: `([values] [values <=] [values others <=])` 
+Argument List: `([values] [values <=] [values others <=])` 
 
- * Documentation: Returns the ordinal scale on the set values, optionally given an
+Documentation: Returns the ordinal scale on the set values, optionally given an
    order relation <=. 
 
-- <a name="partial-max"> Function `partial-max` 
+#### <a name="partial-max"> Function `partial-max` 
 
- * Argument List: `([<= xs])` 
+Argument List: `([<= xs])` 
 
- * Documentation: For a given partial order <= and given elements returns the maximal
+Documentation: For a given partial order <= and given elements returns the maximal
    among them. 
 
-- <a name="partial-min"> Function `partial-min` 
+#### <a name="partial-min"> Function `partial-min` 
 
- * Argument List: `([<= xs])` 
+Argument List: `([<= xs])` 
 
- * Documentation: For a given partial order <= and given elements returns the minimal
+Documentation: For a given partial order <= and given elements returns the minimal
    among them. 
 
-- <a name="premise"> Function `premise` 
+#### <a name="premise"> Function `premise` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Returns premise of given object. 
+Documentation: Returns premise of given object. 
 
-- <a name="print-context"> Function `print-context` 
+#### <a name="print-context"> Function `print-context` 
 
- * Argument List: `([ctx & args])` 
+Argument List: `([ctx & args])` 
 
- * Documentation: Prints the result of applying context-to-string to the given
+Documentation: Prints the result of applying context-to-string to the given
    arguments. 
 
-- <a name="prod"> Function `prod` 
+#### <a name="prod"> Function `prod` 
 
- * Argument List: `([index start end & expr])` 
+Argument List: `([index start end & expr])` 
 
- * Documentation: Computes the product of expr for indices from start to end, named
+Documentation: Computes the product of expr for indices from start to end, named
    as index. 
 
-- <a name="project"> Function `project` 
+#### <a name="project"> Function `project` 
 
- * Argument List: `([xrel ks])` 
+Argument List: `([xrel ks])` 
 
- * Documentation: Returns a rel of the elements of xrel with only the keys in ks 
+Documentation: Returns a rel of the elements of xrel with only the keys in ks 
 
-- <a name="proper-conclusion"> Function `proper-conclusion` 
+#### <a name="proper-conclusion"> Function `proper-conclusion` 
 
- * Argument List: `([ctx A])` 
+Argument List: `([ctx A])` 
 
- * Documentation: Returns all elements which are implied in context ctx by A but are neither contained in A or
+Documentation: Returns all elements which are implied in context ctx by A but are neither contained in A or
    follow from a strict subsets of A. 
 
-- <a name="proper-premise-implications"> Function `proper-premise-implications` 
+#### <a name="proper-premise-implications"> Function `proper-premise-implications` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns all implications based on the proper premises of the
+Documentation: Returns all implications based on the proper premises of the
    context ctx. 
 
-- <a name="proper-premise?"> Function `proper-premise?` 
+#### <a name="proper-premise?"> Function `proper-premise?` 
 
- * Argument List: `([ctx A])` 
+Argument List: `([ctx A])` 
 
- * Documentation: Returns true iff set A is a subset of the attributes of context ctx
+Documentation: Returns true iff set A is a subset of the attributes of context ctx
    and is a proper premise in ctx. 
 
-- <a name="proper-premises"> Function `proper-premises` 
+#### <a name="proper-premises"> Function `proper-premises` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns the proper premises of the given context ctx as a lazy sequence. 
+Documentation: Returns the proper premises of the given context ctx as a lazy sequence. 
 
-- <a name="proper-premises-for-attribute"> Function `proper-premises-for-attribute` 
+#### <a name="proper-premises-for-attribute"> Function `proper-premises-for-attribute` 
 
- * Argument List: `([ctx m])` 
+Argument List: `([ctx m])` 
 
- * Documentation: Returns all proper premises for the attribute «m» in the formal context «ctx». 
+Documentation: Returns all proper premises for the attribute «m» in the formal context «ctx». 
 
-- <a name="pseudo-clop-by-implications"> Function `pseudo-clop-by-implications` 
+#### <a name="pseudo-clop-by-implications"> Function `pseudo-clop-by-implications` 
 
- * Argument List: `([implications])` 
+Argument List: `([implications])` 
 
- * Documentation: Returns for a given set of implications the corresponding closure
+Documentation: Returns for a given set of implications the corresponding closure
    operator whose closures are all closed and pseudo-closed sets. 
 
-- <a name="pseudo-close-under-implications"> Function `pseudo-close-under-implications` 
+#### <a name="pseudo-close-under-implications"> Function `pseudo-close-under-implications` 
 
- * Argument List: `([implications set])` 
+Argument List: `([implications set])` 
 
- * Documentation: Computes smallest superset of set being pseudo-closed under given
+Documentation: Computes smallest superset of set being pseudo-closed under given
    implications. 
 
-- <a name="pseudo-intents"> Function `pseudo-intents` 
+#### <a name="pseudo-intents"> Function `pseudo-intents` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns the pseudo intents of the given context ctx. 
+Documentation: Returns the pseudo intents of the given context ctx. 
 
-- <a name="quit"> Function `quit` 
+#### <a name="quit"> Function `quit` 
 
- * Argument List: `([])` 
+Argument List: `([])` 
 
- * Documentation: Quits conexp-clj. 
+Documentation: Quits conexp-clj. 
 
-- <a name="rand-context"> Function `rand-context` 
+#### <a name="rand-context"> Function `rand-context` 
 
- * Argument List: `([base-set fill-rate] [objects attributes fill-rate])` 
+Argument List: `([base-set fill-rate] [objects attributes fill-rate])` 
 
- * Documentation: Randomly fills context on base-set (or on objects and attributes)
+Documentation: Randomly fills context on base-set (or on objects and attributes)
    with crosses and propability fill-rate. If given numbers instead of
    collections uses (range base-set) (and likewise for objects and
    attributes) instead. 
 
-- <a name="random-context"> Function `random-context` 
+#### <a name="random-context"> Function `random-context` 
 
- * Argument List: `([base-set fill-rate] [objects attributes fill-rate])` 
+Argument List: `([base-set fill-rate] [objects attributes fill-rate])` 
 
- * Documentation: Randomly fills context on base-set (or on objects and attributes)
+Documentation: Randomly fills context on base-set (or on objects and attributes)
    with crosses and propability fill-rate. If given numbers instead of
    collections uses (range base-set) (and likewise for objects and
    attributes) instead. 
 
-- <a name="random-contexts"> Function `random-contexts` 
+#### <a name="random-contexts"> Function `random-contexts` 
 
- * Argument List: `([number upper-limit])` 
+Argument List: `([number upper-limit])` 
 
- * Documentation: Returns a sequence of number contexts, with random fill rate and random
+Documentation: Returns a sequence of number contexts, with random fill rate and random
    size between 0 and upper-limit. 
 
-- <a name="read-context"> Function `read-context` 
+#### <a name="read-context"> Function `read-context` 
 
- * Argument List: `([file] [file explicit-format])` 
+Argument List: `([file] [file explicit-format])` 
 
- * Documentation: Reads context from file, automatically determining the format used. 
+Documentation: Reads context from file, automatically determining the format used. 
 
-- <a name="read-lattice"> Function `read-lattice` 
+#### <a name="read-lattice"> Function `read-lattice` 
 
- * Argument List: `([file] [file explicit-format])` 
+Argument List: `([file] [file explicit-format])` 
 
- * Documentation: Reads lattice from file, automatically determining the format used. 
+Documentation: Reads lattice from file, automatically determining the format used. 
 
-- <a name="read-layout"> Function `read-layout` 
+#### <a name="read-layout"> Function `read-layout` 
 
- * Argument List: `([file] [file explicit-format])` 
+Argument List: `([file] [file explicit-format])` 
 
- * Documentation: Reads layout from file, automatically determining the format used. 
+Documentation: Reads layout from file, automatically determining the format used. 
 
-- <a name="read-mv-context"> Function `read-mv-context` 
+#### <a name="read-mv-context"> Function `read-mv-context` 
 
- * Argument List: `([file] [file explicit-format])` 
+Argument List: `([file] [file explicit-format])` 
 
- * Documentation: Reads mv-context from file, automatically determining the format used. 
+Documentation: Reads mv-context from file, automatically determining the format used. 
 
-- <a name="reduce!"> Function `reduce!` 
+#### <a name="reduce!"> Function `reduce!` 
 
- * Argument List: `([fn initial-value coll])` 
+Argument List: `([fn initial-value coll])` 
 
- * Documentation: Does the same as reduce, but calls transient on the initial value
+Documentation: Does the same as reduce, but calls transient on the initial value
    and persistent! on the result. 
 
-- <a name="reduce-attributes"> Function `reduce-attributes` 
+#### <a name="reduce-attributes"> Function `reduce-attributes` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Attribute reduction for ctx. 
+Documentation: Attribute reduction for ctx. 
 
-- <a name="reduce-context"> Function `reduce-context` 
+#### <a name="reduce-context"> Function `reduce-context` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Reduces context ctx. 
+Documentation: Reduces context ctx. 
 
-- <a name="reduce-objects"> Function `reduce-objects` 
+#### <a name="reduce-objects"> Function `reduce-objects` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Object reduction for ctx. 
+Documentation: Object reduction for ctx. 
 
-- <a name="reflexive-transitive-closure"> Function `reflexive-transitive-closure` 
+#### <a name="reflexive-transitive-closure"> Function `reflexive-transitive-closure` 
 
- * Argument List: `([base-set pairs])` 
+Argument List: `([base-set pairs])` 
 
- * Documentation: Computes the reflexive, transitive closure of a given set of pairs
+Documentation: Computes the reflexive, transitive closure of a given set of pairs
    on base-set. 
 
-- <a name="rename"> Function `rename` 
+#### <a name="rename"> Function `rename` 
 
- * Argument List: `([xrel kmap])` 
+Argument List: `([xrel kmap])` 
 
- * Documentation: Returns a rel of the maps in xrel with the keys in kmap renamed to the vals in kmap 
+Documentation: Returns a rel of the maps in xrel with the keys in kmap renamed to the vals in kmap 
 
-- <a name="rename-attributes"> Function `rename-attributes` 
+#### <a name="rename-attributes"> Function `rename-attributes` 
 
- * Argument List: `([ctx old-to-new])` 
+Argument List: `([ctx old-to-new])` 
 
- * Documentation: Rename attributes in ctx by given function old-to-new. 
+Documentation: Rename attributes in ctx by given function old-to-new. 
 
-- <a name="rename-keys"> Function `rename-keys` 
+#### <a name="rename-keys"> Function `rename-keys` 
 
- * Argument List: `([map kmap])` 
+Argument List: `([map kmap])` 
 
- * Documentation: Returns the map with the keys in kmap renamed to the vals in kmap 
+Documentation: Returns the map with the keys in kmap renamed to the vals in kmap 
 
-- <a name="rename-objects"> Function `rename-objects` 
+#### <a name="rename-objects"> Function `rename-objects` 
 
- * Argument List: `([ctx old-to-new])` 
+Argument List: `([ctx old-to-new])` 
 
- * Documentation: Rename objects in ctx by given function old-to-new. 
+Documentation: Rename objects in ctx by given function old-to-new. 
 
-- <a name="respects?"> Function `respects?` 
+#### <a name="respects?"> Function `respects?` 
 
- * Argument List: `([set impl])` 
+Argument List: `([set impl])` 
 
- * Documentation: Returns true iff set respects given implication impl. 
+Documentation: Returns true iff set respects given implication impl. 
 
-- <a name="restrict-concept"> Function `restrict-concept` 
+#### <a name="restrict-concept"> Function `restrict-concept` 
 
- * Argument List: `([concept subcontext])` 
+Argument List: `([concept subcontext])` 
 
- * Documentation: Restricts the given concept to the given subcontext. 
+Documentation: Restricts the given concept to the given subcontext. 
 
-- <a name="round"> Function `round` 
+#### <a name="round"> Function `round` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: (round n) rounds to the nearest integer.
+Documentation: (round n) rounds to the nearest integer.
    round always returns an integer.  Rounds up for values exactly in between two integers. 
 
-- <a name="ryssel-base"> Function `ryssel-base` 
+#### <a name="ryssel-base"> Function `ryssel-base` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns the implications computed by Ryssels Algorithm, as a lazy sequence. 
+Documentation: Returns the implications computed by Ryssels Algorithm, as a lazy sequence. 
 
-- <a name="scale-mv-context"> Function `scale-mv-context` 
+#### <a name="scale-mv-context"> Function `scale-mv-context` 
 
- * Argument List: `([mv-ctx scales] [mv-ctx scales default])` 
+Argument List: `([mv-ctx scales] [mv-ctx scales default])` 
 
- * Documentation: Scales given many-valued context mv-ctx with given scales. scales must be a map from attributes m
+Documentation: Scales given many-valued context mv-ctx with given scales. scales must be a map from attributes m
    to contexts K, where all possible values of m in mv-ctx are among the objects in K. If a scale for
    an attribute is given, the default scale is used, where default should be a function returning a
    scale for the supplied attribute. If no default scale is given, an error is thrown if an attribute
    is missing. 
 
-- <a name="scale-mv-context-with"> Function `scale-mv-context-with` 
+#### <a name="scale-mv-context-with"> Function `scale-mv-context-with` 
 
- * Argument List: `([ctx & scales])` 
+Argument List: `([ctx & scales])` 
 
- * Documentation: Scales the given many-valued context ctx with the given scales. These are of the form
+Documentation: Scales the given many-valued context ctx with the given scales. These are of the form
    
      [att_1 att_2 ...] scale,
    
@@ -2057,47 +2057,47 @@
    where the last entry (without any associated attribute) is the default scale.  Note that
    attributes of ctx always have to be given in a sequence, even if there is only one. 
 
-- <a name="select"> Function `select` 
+#### <a name="select"> Function `select` 
 
- * Argument List: `([pred xset])` 
+Argument List: `([pred xset])` 
 
- * Documentation: Returns a set of the elements for which pred is true 
+Documentation: Returns a set of the elements for which pred is true 
 
-- <a name="seqable?"> Function `seqable?` 
+#### <a name="seqable?"> Function `seqable?` 
 
- * Argument List: `([x])` 
+Argument List: `([x])` 
 
- * Documentation: Returns true if (seq x) will succeed, false otherwise. 
+Documentation: Returns true if (seq x) will succeed, false otherwise. 
 
-- <a name="set-default-context-format!"> Function `set-default-context-format!` 
+#### <a name="set-default-context-format!"> Function `set-default-context-format!` 
 
- * Argument List: `([format__3637__auto__])` 
+Argument List: `([format__3637__auto__])` 
 
- * Documentation: Sets default write format for contexts to format. 
+Documentation: Sets default write format for contexts to format. 
 
-- <a name="set-default-lattice-format!"> Function `set-default-lattice-format!` 
+#### <a name="set-default-lattice-format!"> Function `set-default-lattice-format!` 
 
- * Argument List: `([format__3637__auto__])` 
+Argument List: `([format__3637__auto__])` 
 
- * Documentation: Sets default write format for lattices to format. 
+Documentation: Sets default write format for lattices to format. 
 
-- <a name="set-default-layout-format!"> Function `set-default-layout-format!` 
+#### <a name="set-default-layout-format!"> Function `set-default-layout-format!` 
 
- * Argument List: `([format__3637__auto__])` 
+Argument List: `([format__3637__auto__])` 
 
- * Documentation: Sets default write format for layouts to format. 
+Documentation: Sets default write format for layouts to format. 
 
-- <a name="set-default-mv-context-format!"> Function `set-default-mv-context-format!` 
+#### <a name="set-default-mv-context-format!"> Function `set-default-mv-context-format!` 
 
- * Argument List: `([format__3637__auto__])` 
+Argument List: `([format__3637__auto__])` 
 
- * Documentation: Sets default write format for mv-contexts to format. 
+Documentation: Sets default write format for mv-contexts to format. 
 
-- <a name="set-of"> Function `set-of` 
+#### <a name="set-of"> Function `set-of` 
 
- * Argument List: `([thing & condition])` 
+Argument List: `([thing & condition])` 
 
- * Documentation: Macro for writing sets as mathematicians do (at least similar to
+Documentation: Macro for writing sets as mathematicians do (at least similar to
    it.) The following syntax constructions are supported:
    
      (set-of x [x [1 2 3]])
@@ -2113,183 +2113,183 @@
    In general, the condition vector (or the sequence after |) must be
    suitable for doseq. 
 
-- <a name="set-of-range"> Function `set-of-range` 
+#### <a name="set-of-range"> Function `set-of-range` 
 
- * Argument List: `([end] [start end] [start end step])` 
+Argument List: `([end] [start end] [start end step])` 
 
- * Documentation: Returns a set of all numbers from start upto (but not including) end,
+Documentation: Returns a set of all numbers from start upto (but not including) end,
    by step if provided. 
 
-- <a name="singleton?"> Function `singleton?` 
+#### <a name="singleton?"> Function `singleton?` 
 
- * Argument List: `([x])` 
+Argument List: `([x])` 
 
- * Documentation: Returns true iff given thing is a singleton sequence or set. 
+Documentation: Returns true iff given thing is a singleton sequence or set. 
 
-- <a name="smallest-bond"> Function `smallest-bond` 
+#### <a name="smallest-bond"> Function `smallest-bond` 
 
- * Argument List: `([ctx-1 ctx-2 rel])` 
+Argument List: `([ctx-1 ctx-2 rel])` 
 
- * Documentation: Returns the smallest bond between ctx-1 and ctx-2 that has the
+Documentation: Returns the smallest bond between ctx-1 and ctx-2 that has the
    elements of rel as crosses. 
 
-- <a name="sort-by-first"> Function `sort-by-first` 
+#### <a name="sort-by-first"> Function `sort-by-first` 
 
- * Argument List: `([x y])` 
+Argument List: `([x y])` 
 
- * Documentation: Ensures that pairs are ordered by first entry first. 
+Documentation: Ensures that pairs are ordered by first entry first. 
 
-- <a name="sort-by-second"> Function `sort-by-second` 
+#### <a name="sort-by-second"> Function `sort-by-second` 
 
- * Argument List: `([x y])` 
+Argument List: `([x y])` 
 
- * Documentation: Ensures that pairs are ordered by second entry first. This gives
+Documentation: Ensures that pairs are ordered by second entry first. This gives
    better output for context sums, products, ... 
 
-- <a name="sound-implication-set?"> Function `sound-implication-set?` 
+#### <a name="sound-implication-set?"> Function `sound-implication-set?` 
 
- * Argument List: `([ctx impl-set])` 
+Argument List: `([ctx impl-set])` 
 
- * Documentation: Checks whether given set of implications is sound, i.e. every
+Documentation: Checks whether given set of implications is sound, i.e. every
    implication holds in the given context. 
 
-- <a name="split-at-first"> Function `split-at-first` 
+#### <a name="split-at-first"> Function `split-at-first` 
 
- * Argument List: `([predicate sequence])` 
+Argument List: `([predicate sequence])` 
 
- * Documentation: Splits given sequence at first element satisfing predicate.
+Documentation: Splits given sequence at first element satisfing predicate.
    The first element satisfing predicate will be in the second sequence. 
 
-- <a name="split-at-last"> Function `split-at-last` 
+#### <a name="split-at-last"> Function `split-at-last` 
 
- * Argument List: `([predicate sequence])` 
+Argument List: `([predicate sequence])` 
 
- * Documentation: Splits given sequence at last element satisfing predicate.
+Documentation: Splits given sequence at last element satisfing predicate.
    The last element satisfing predicate will be in the first sequence. 
 
-- <a name="sqrt"> Function `sqrt` 
+#### <a name="sqrt"> Function `sqrt` 
 
- * Argument List: `([n])` 
+Argument List: `([n])` 
 
- * Documentation: Square root, but returns exact number if possible. 
+Documentation: Square root, but returns exact number if possible. 
 
-- <a name="standard-context"> Function `standard-context` 
+#### <a name="standard-context"> Function `standard-context` 
 
- * Argument List: `([lat])` 
+Argument List: `([lat])` 
 
- * Documentation: Returns the standard context of lattice lat. 
+Documentation: Returns the standard context of lattice lat. 
 
-- <a name="standard-layout"> Function `standard-layout` 
+#### <a name="standard-layout"> Function `standard-layout` 
 
- * Argument List: `nil` 
+Argument List: `nil` 
 
- * Documentation: Standard layout function. Call on a lattice to get a layout. 
+Documentation: Standard layout function. Call on a lattice to get a layout. 
 
-- <a name="stem-base"> Function `stem-base` 
+#### <a name="stem-base"> Function `stem-base` 
 
- * Argument List: `([ctx] [ctx background-knowledge])` 
+Argument List: `([ctx] [ctx background-knowledge])` 
 
- * Documentation: Returns stem base of given context. Uses background-knowledge as
+Documentation: Returns stem base of given context. Uses background-knowledge as
    starting set of implications, which will also be subtracted from the
    final result. 
 
-- <a name="stem-base-from-base"> Function `stem-base-from-base` 
+#### <a name="stem-base-from-base"> Function `stem-base-from-base` 
 
- * Argument List: `([implications])` 
+Argument List: `([implications])` 
 
- * Documentation: For a given set of implications returns its stem-base. 
+Documentation: For a given set of implications returns its stem-base. 
 
-- <a name="subcontext?"> Function `subcontext?` 
+#### <a name="subcontext?"> Function `subcontext?` 
 
- * Argument List: `([ctx-1 ctx-2])` 
+Argument List: `([ctx-1 ctx-2])` 
 
- * Documentation: Tests whether ctx-1 is a subcontext ctx-2 or not. 
+Documentation: Tests whether ctx-1 is a subcontext ctx-2 or not. 
 
-- <a name="subset?"> Function `subset?` 
+#### <a name="subset?"> Function `subset?` 
 
- * Argument List: `([set1 set2])` 
+Argument List: `([set1 set2])` 
 
- * Documentation: Is set1 a subset of set2? 
+Documentation: Is set1 a subset of set2? 
 
-- <a name="subsets"> Function `subsets` 
+#### <a name="subsets"> Function `subsets` 
 
- * Argument List: `([set])` 
+Argument List: `([set])` 
 
- * Documentation: Returns all subsets of set. 
+Documentation: Returns all subsets of set. 
 
-- <a name="sum"> Function `sum` 
+#### <a name="sum"> Function `sum` 
 
- * Argument List: `([index start end & expr])` 
+Argument List: `([index start end & expr])` 
 
- * Documentation: Computes the sum of expr for indices from start to end, named as
+Documentation: Computes the sum of expr for indices from start to end, named as
    index. 
 
-- <a name="sup"> Function `sup` 
+#### <a name="sup"> Function `sup` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns a function computing the supremum in lattice. 
+Documentation: Returns a function computing the supremum in lattice. 
 
-- <a name="superset?"> Function `superset?` 
+#### <a name="superset?"> Function `superset?` 
 
- * Argument List: `([set1 set2])` 
+Argument List: `([set1 set2])` 
 
- * Documentation: Is set1 a superset of set2? 
+Documentation: Is set1 a superset of set2? 
 
-- <a name="support"> Function `support` 
+#### <a name="support"> Function `support` 
 
- * Argument List: `([thing ctx])` 
+Argument List: `([thing ctx])` 
 
- * Documentation: Computes the support of the set of attributes B in context ctx. If an implications is given,
+Documentation: Computes the support of the set of attributes B in context ctx. If an implications is given,
    returns the support of this implication in the given context. 
 
-- <a name="tails"> Function `tails` 
+#### <a name="tails"> Function `tails` 
 
- * Argument List: `([sqn])` 
+Argument List: `([sqn])` 
 
- * Documentation: Returns a lazy sequence of the tails of sqn. 
+Documentation: Returns a lazy sequence of the tails of sqn. 
 
-- <a name="test-conexp"> Function `test-conexp` 
+#### <a name="test-conexp"> Function `test-conexp` 
 
- * Argument List: `([] [with-contrib?])` 
+Argument List: `([] [with-contrib?])` 
 
- * Documentation: Runs tests for conexp. If with-contrib? is given and true, tests
+Documentation: Runs tests for conexp. If with-contrib? is given and true, tests
    conexp.contrib.tests too. 
 
-- <a name="tests-to-run"> Function `tests-to-run` 
+#### <a name="tests-to-run"> Function `tests-to-run` 
 
- * Argument List: `([& namespaces])` 
+Argument List: `([& namespaces])` 
 
- * Documentation: Defines tests to run when the namespace in which this macro is
+Documentation: Defines tests to run when the namespace in which this macro is
    called is tested by test-ns.  Additionally, runs all tests in the
    current namespace, before all other tests in supplied as arguments. 
 
-- <a name="to-set"> Function `to-set` 
+#### <a name="to-set"> Function `to-set` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Converts given argument «thing» to a set. If it is a number,
+Documentation: Converts given argument «thing» to a set. If it is a number,
    returns the set {0, ..., thing-1}. If it is a collection,
    returns (set thing). Otherwise raises an error. 
 
-- <a name="topological-sort"> Function `topological-sort` 
+#### <a name="topological-sort"> Function `topological-sort` 
 
- * Argument List: `([comp coll])` 
+Argument List: `([comp coll])` 
 
- * Documentation: Returns a linear extension of the given collection coll and the
+Documentation: Returns a linear extension of the given collection coll and the
    supplied comparator comp. 
 
-- <a name="transitive-closure"> Function `transitive-closure` 
+#### <a name="transitive-closure"> Function `transitive-closure` 
 
- * Argument List: `([pairs])` 
+Argument List: `([pairs])` 
 
- * Documentation: Computes transitive closure of a given set of pairs. 
+Documentation: Computes transitive closure of a given set of pairs. 
 
-- <a name="transitive-reduction"> Function `transitive-reduction` 
+#### <a name="transitive-reduction"> Function `transitive-reduction` 
 
- * Argument List: `([pairs] [base pred])` 
+Argument List: `([pairs] [base pred])` 
 
- * Documentation: Returns for a set of pairs its transitive reduction. Alternatively,
+Documentation: Returns for a set of pairs its transitive reduction. Alternatively,
    the relation can be given as a base set and a predicate p which
    returns true in (p x y) iff [x y] is in the relation in question.
    
@@ -2297,61 +2297,61 @@
    closure of the reduction may not yield the transitive closure of the
    original relation anymore, since the reduction itself can be empty. 
 
-- <a name="union"> Function `union` 
+#### <a name="union"> Function `union` 
 
- * Argument List: `([] [s1] [s1 s2] [s1 s2 & sets])` 
+Argument List: `([] [s1] [s1 s2] [s1 s2 & sets])` 
 
- * Documentation: Return a set that is the union of the input sets 
+Documentation: Return a set that is the union of the input sets 
 
-- <a name="unsupported-operation"> Function `unsupported-operation` 
+#### <a name="unsupported-operation"> Function `unsupported-operation` 
 
- * Argument List: `([& strings])` 
+Argument List: `([& strings])` 
 
- * Documentation: Throws UnsupportedOperationException with given strings as message. 
+Documentation: Throws UnsupportedOperationException with given strings as message. 
 
-- <a name="up-arrows"> Function `up-arrows` 
+#### <a name="up-arrows"> Function `up-arrows` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Computes the up arrow relation of ctx. 
+Documentation: Computes the up arrow relation of ctx. 
 
-- <a name="up-down-arrows"> Function `up-down-arrows` 
+#### <a name="up-down-arrows"> Function `up-down-arrows` 
 
- * Argument List: `([ctx])` 
+Argument List: `([ctx])` 
 
- * Documentation: Returns up-down-arrow relation of ctx. 
+Documentation: Returns up-down-arrow relation of ctx. 
 
-- <a name="update-ns-meta!"> Function `update-ns-meta!` 
+#### <a name="update-ns-meta!"> Function `update-ns-meta!` 
 
- * Argument List: `([ns & key-value-description])` 
+Argument List: `([ns & key-value-description])` 
 
- * Documentation: Updates meta hash of given namespace with given description. 
+Documentation: Updates meta hash of given namespace with given description. 
 
-- <a name="values-of-attribute"> Function `values-of-attribute` 
+#### <a name="values-of-attribute"> Function `values-of-attribute` 
 
- * Argument List: `([mv-ctx m])` 
+Argument List: `([mv-ctx m])` 
 
- * Documentation: For a given many-valued context mv-ctx and a given attribute m,
+Documentation: For a given many-valued context mv-ctx and a given attribute m,
    returns the set of all values of m in mv-ctx. 
 
-- <a name="values-of-object"> Function `values-of-object` 
+#### <a name="values-of-object"> Function `values-of-object` 
 
- * Argument List: `([mv-ctx g])` 
+Argument List: `([mv-ctx g])` 
 
- * Documentation: For a given many-valued context mv-ctx and a given object g,
+Documentation: For a given many-valued context mv-ctx and a given object g,
    returns the set of all values of g in mv-ctx. 
 
-- <a name="warn"> Function `warn` 
+#### <a name="warn"> Function `warn` 
 
- * Argument List: `([message])` 
+Argument List: `([message])` 
 
- * Documentation: Emits a warning message on *out*. 
+Documentation: Emits a warning message on *out*. 
 
-- <a name="with-altered-vars"> Function `with-altered-vars` 
+#### <a name="with-altered-vars"> Function `with-altered-vars` 
 
- * Argument List: `([bindings & body])` 
+Argument List: `([bindings & body])` 
 
- * Documentation: Executes the code given in a dynamic environment where the var
+Documentation: Executes the code given in a dynamic environment where the var
    roots of the given names are altered according to the given
    bindings. The bindings have the form [name_1 f_1 name_2 f_2 ...]
    where f_i is applied to the original value of the var associated
@@ -2359,74 +2359,74 @@
    execution of body. The old value will be restored after execution
    has been finished. 
 
-- <a name="with-memoized-fns"> Function `with-memoized-fns` 
+#### <a name="with-memoized-fns"> Function `with-memoized-fns` 
 
- * Argument List: `([functions & body])` 
+Argument List: `([functions & body])` 
 
- * Documentation: Runs code in body with all given functions memoized. 
+Documentation: Runs code in body with all given functions memoized. 
 
-- <a name="with-printed-result"> Function `with-printed-result` 
+#### <a name="with-printed-result"> Function `with-printed-result` 
 
- * Argument List: `([string & body])` 
+Argument List: `([string & body])` 
 
- * Documentation: Prints string followed by result, returning it. 
+Documentation: Prints string followed by result, returning it. 
 
-- <a name="with-str-out"> Function `with-str-out` 
+#### <a name="with-str-out"> Function `with-str-out` 
 
- * Argument List: `([& body])` 
+Argument List: `([& body])` 
 
- * Documentation: Returns string of all output being made in (flatten body). 
+Documentation: Returns string of all output being made in (flatten body). 
 
-- <a name="with-testing-data"> Function `with-testing-data` 
+#### <a name="with-testing-data"> Function `with-testing-data` 
 
- * Argument List: `([bindings & body])` 
+Argument List: `([bindings & body])` 
 
- * Documentation: Expects for all bindings the body to be evaluated to true. bindings
+Documentation: Expects for all bindings the body to be evaluated to true. bindings
    must be those of doseq. 
 
-- <a name="with-var-bindings"> Function `with-var-bindings` 
+#### <a name="with-var-bindings"> Function `with-var-bindings` 
 
- * Argument List: `([bindings & body])` 
+Argument List: `([bindings & body])` 
 
- * Documentation: Executes body with the vars in bindings set to the corresponding
+Documentation: Executes body with the vars in bindings set to the corresponding
    values. 
 
-- <a name="write-context"> Function `write-context` 
+#### <a name="write-context"> Function `write-context` 
 
- * Argument List: `([format context file] [context file])` 
+Argument List: `([format context file] [context file])` 
 
- * Documentation: Writes context to file using format. 
+Documentation: Writes context to file using format. 
 
-- <a name="write-lattice"> Function `write-lattice` 
+#### <a name="write-lattice"> Function `write-lattice` 
 
- * Argument List: `([format lattice file] [lattice file])` 
+Argument List: `([format lattice file] [lattice file])` 
 
- * Documentation: Writes lattice to file using format. 
+Documentation: Writes lattice to file using format. 
 
-- <a name="write-layout"> Function `write-layout` 
+#### <a name="write-layout"> Function `write-layout` 
 
- * Argument List: `([format layout file] [layout file])` 
+Argument List: `([format layout file] [layout file])` 
 
- * Documentation: Writes layout to file using format. 
+Documentation: Writes layout to file using format. 
 
-- <a name="write-mv-context"> Function `write-mv-context` 
+#### <a name="write-mv-context"> Function `write-mv-context` 
 
- * Argument List: `([format mv-context file] [mv-context file])` 
+Argument List: `([format mv-context file] [mv-context file])` 
 
- * Documentation: Writes mv-context to file using format. 
+Documentation: Writes mv-context to file using format. 
 
-- <a name="yes-or-no?"> Function `yes-or-no?` 
+#### <a name="yes-or-no?"> Function `yes-or-no?` 
 
- * Argument List: `([question])` 
+Argument List: `([question])` 
 
- * Documentation: Asks string, expecting 'yes' or 'no'. Returns true when answered
+Documentation: Asks string, expecting 'yes' or 'no'. Returns true when answered
    'yes' and false otherwise. 
 
-- <a name="zip"> Function `zip` 
+#### <a name="zip"> Function `zip` 
 
- * Argument List: `([seq-1 seq-2])` 
+Argument List: `([seq-1 seq-2])` 
 
- * Documentation: Returns sequence of pairs [x,y] where x runs through seq-1 and
+Documentation: Returns sequence of pairs [x,y] where x runs through seq-1 and
    y runs through seq-2 simultaneously. This is the same as
    (map #(vector %1 %2) seq-1 seq-2). 
 
@@ -2473,130 +2473,130 @@
 
 ### Function Documentation 
 
-- <a name="->Layout"> Function `->Layout` 
+#### <a name="->Layout"> Function `->Layout` 
 
- * Argument List: `([lattice positions connections upper-labels lower-labels information])` 
+Argument List: `([lattice positions connections upper-labels lower-labels information])` 
 
- * Documentation: Positional factory function for class conexp.layouts.base.Layout. 
+Documentation: Positional factory function for class conexp.layouts.base.Layout. 
 
-- <a name="annotation"> Function `annotation` 
+#### <a name="annotation"> Function `annotation` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the annotation of this layout as hash-map of nodes to
+Documentation: Returns the annotation of this layout as hash-map of nodes to
    pairs, where the first entry is the upper label and second one is
    the lower label. 
 
-- <a name="concept-lattice-annotation"> Function `concept-lattice-annotation` 
+#### <a name="concept-lattice-annotation"> Function `concept-lattice-annotation` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the shortend annotation for a concept lattice. 
+Documentation: Returns the shortend annotation for a concept lattice. 
 
-- <a name="concept-lattice-layout?"> Function `concept-lattice-layout?` 
+#### <a name="concept-lattice-layout?"> Function `concept-lattice-layout?` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Tests whether layout comes from a concept lattice.
+Documentation: Tests whether layout comes from a concept lattice.
    
    Note: This implementation is not correct, as it only tests whether
    the layout repects the subset relation in the first component and
    the superset relation in the second component of every node. 
 
-- <a name="connections"> Function `connections` 
+#### <a name="connections"> Function `connections` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns set of connections of layout. 
+Documentation: Returns set of connections of layout. 
 
-- <a name="context"> Function `context` 
+#### <a name="context"> Function `context` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns a context whose lattice is represented by this layout. 
+Documentation: Returns a context whose lattice is represented by this layout. 
 
-- <a name="def-layout-fn"> Function `def-layout-fn` 
+#### <a name="def-layout-fn"> Function `def-layout-fn` 
 
- * Argument List: `([name doc-string [layout & args] & body])` 
+Argument List: `([name doc-string [layout & args] & body])` 
 
- * Documentation: Defines a function name on layout. If this function has been called
+Documentation: Defines a function name on layout. If this function has been called
    on this layout before, returns the stored value. Otherwise computes
    a value and stores it. 
 
-- <a name="full-order-relation"> Function `full-order-relation` 
+#### <a name="full-order-relation"> Function `full-order-relation` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns underlying order relation of layout. This operation may be
+Documentation: Returns underlying order relation of layout. This operation may be
    very costly. 
 
-- <a name="inf-irreducibles"> Function `inf-irreducibles` 
+#### <a name="inf-irreducibles"> Function `inf-irreducibles` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the set of infimum irreducible elements of layout. 
+Documentation: Returns the set of infimum irreducible elements of layout. 
 
-- <a name="information"> Function `information` 
+#### <a name="information"> Function `information` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns stored additional information of layout. 
+Documentation: Returns stored additional information of layout. 
 
-- <a name="lattice"> Function `lattice` 
+#### <a name="lattice"> Function `lattice` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the lattice underlying the given layout. 
+Documentation: Returns the lattice underlying the given layout. 
 
-- <a name="lattice-from-layout-data"> Function `lattice-from-layout-data` 
+#### <a name="lattice-from-layout-data"> Function `lattice-from-layout-data` 
 
- * Argument List: `([positions connections])` 
+Argument List: `([positions connections])` 
 
- * Documentation: Returns lattice represented by layout. 
+Documentation: Returns lattice represented by layout. 
 
-- <a name="layout?"> Function `layout?` 
+#### <a name="layout?"> Function `layout?` 
 
- * Argument List: `([thing])` 
+Argument List: `([thing])` 
 
- * Documentation: Returns true iff thing is a layout. 
+Documentation: Returns true iff thing is a layout. 
 
-- <a name="lower-label"> Function `lower-label` 
+#### <a name="lower-label"> Function `lower-label` 
 
- * Argument List: `([layout x])` 
+Argument List: `([layout x])` 
 
- * Documentation: Returns the lower label of x in layout, if it exists. Otherwise returns nil. 
+Documentation: Returns the lower label of x in layout, if it exists. Otherwise returns nil. 
 
-- <a name="lower-label-position"> Function `lower-label-position` 
+#### <a name="lower-label-position"> Function `lower-label-position` 
 
- * Argument List: `([layout x])` 
+Argument List: `([layout x])` 
 
- * Documentation: Returns the position of the lower label of x in layout, if existent. Otherwise returns nil. 
+Documentation: Returns the position of the lower label of x in layout, if existent. Otherwise returns nil. 
 
-- <a name="lower-labels"> Function `lower-labels` 
+#### <a name="lower-labels"> Function `lower-labels` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the lower labels of a given layout. 
+Documentation: Returns the lower labels of a given layout. 
 
-- <a name="lower-neighbours"> Function `lower-neighbours` 
+#### <a name="lower-neighbours"> Function `lower-neighbours` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns hash-map mapping node names to sets of their upper neighbours. 
+Documentation: Returns hash-map mapping node names to sets of their upper neighbours. 
 
-- <a name="make-layout"> Function `make-layout` 
+#### <a name="make-layout"> Function `make-layout` 
 
- * Argument List: `([lattice positions connections upper-label lower-label] [positions connections upper-label lower-label] [lattice positions connections] [positions connections])` 
+Argument List: `([lattice positions connections upper-label lower-label] [positions connections upper-label lower-label] [lattice positions connections] [positions connections])` 
 
- * Documentation: Creates layout datatype from given positions hash-map, mapping node
+Documentation: Creates layout datatype from given positions hash-map, mapping node
    names to coordinate pairs, and connections, a set of pairs of node
    names denoting edges in the layout. 
 
-- <a name="make-layout-nc"> Function `make-layout-nc` 
+#### <a name="make-layout-nc"> Function `make-layout-nc` 
 
- * Argument List: `([lattice positions connections upper-labels lower-labels] [lattice positions connections] [positions connections upper-label lower-label] [positions connections])` 
+Argument List: `([lattice positions connections upper-labels lower-labels] [lattice positions connections] [positions connections upper-label lower-label] [positions connections])` 
 
- * Documentation: Creates layout datatype from given information. The arguments thereby have the following meaning:
+Documentation: Creates layout datatype from given information. The arguments thereby have the following meaning:
    
     - lattice is the underlying lattice of the to be constructed layout
     - positions is a hash-map, mapping node names to coordinate pairs,
@@ -2606,66 +2606,66 @@
    
    This functions does only a limited amount of error checking. 
 
-- <a name="nodes"> Function `nodes` 
+#### <a name="nodes"> Function `nodes` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns all nodes of a given layout. 
+Documentation: Returns all nodes of a given layout. 
 
-- <a name="positions"> Function `positions` 
+#### <a name="positions"> Function `positions` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Return positions map of layout. 
+Documentation: Return positions map of layout. 
 
-- <a name="set-to-label"> Function `set-to-label` 
+#### <a name="set-to-label"> Function `set-to-label` 
 
- * Argument List: `([set])` 
+Argument List: `([set])` 
 
- * Documentation: Converts set of elements to a label. 
+Documentation: Converts set of elements to a label. 
 
-- <a name="sup-irreducibles"> Function `sup-irreducibles` 
+#### <a name="sup-irreducibles"> Function `sup-irreducibles` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the set of supremum irreducible elements of layout. 
+Documentation: Returns the set of supremum irreducible elements of layout. 
 
-- <a name="update-positions"> Function `update-positions` 
+#### <a name="update-positions"> Function `update-positions` 
 
- * Argument List: `([layout new-positions])` 
+Argument List: `([layout new-positions])` 
 
- * Documentation: Updates position map in layout to be new-positions. Keys of both
+Documentation: Updates position map in layout to be new-positions. Keys of both
    hash-maps must be the same. 
 
-- <a name="upper-label"> Function `upper-label` 
+#### <a name="upper-label"> Function `upper-label` 
 
- * Argument List: `([layout x])` 
+Argument List: `([layout x])` 
 
- * Documentation: Returns the upper label of x in layout, if it exists. Otherwise returns nil. 
+Documentation: Returns the upper label of x in layout, if it exists. Otherwise returns nil. 
 
-- <a name="upper-label-position"> Function `upper-label-position` 
+#### <a name="upper-label-position"> Function `upper-label-position` 
 
- * Argument List: `([layout x])` 
+Argument List: `([layout x])` 
 
- * Documentation: Returns the position of the upper label of x in layout, if existent. Otherwise returns nil. 
+Documentation: Returns the position of the upper label of x in layout, if existent. Otherwise returns nil. 
 
-- <a name="upper-labels"> Function `upper-labels` 
+#### <a name="upper-labels"> Function `upper-labels` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the upper labels of a given layout. 
+Documentation: Returns the upper labels of a given layout. 
 
-- <a name="upper-neighbours"> Function `upper-neighbours` 
+#### <a name="upper-neighbours"> Function `upper-neighbours` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns hash-map mapping node names to sets of their upper neighbours. 
+Documentation: Returns hash-map mapping node names to sets of their upper neighbours. 
 
-- <a name="upper-neighbours-of-inf-irreducibles"> Function `upper-neighbours-of-inf-irreducibles` 
+#### <a name="upper-neighbours-of-inf-irreducibles"> Function `upper-neighbours-of-inf-irreducibles` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns hash-map mapping the infimum irreducible elements to their
+Documentation: Returns hash-map mapping the infimum irreducible elements to their
    upper neighbours. 
 
 
@@ -2682,26 +2682,26 @@
 
 ### Function Documentation 
 
-- <a name="layout-by-placement"> Function `layout-by-placement` 
+#### <a name="layout-by-placement"> Function `layout-by-placement` 
 
- * Argument List: `([lattice top placement])` 
+Argument List: `([lattice top placement])` 
 
- * Documentation: Computes additive layout of lattice by given positions of the keys
+Documentation: Computes additive layout of lattice by given positions of the keys
    of placement. The values of placement should be the positions of the
    corresponding keys. Top element will be at top. 
 
-- <a name="placement-by-initials"> Function `placement-by-initials` 
+#### <a name="placement-by-initials"> Function `placement-by-initials` 
 
- * Argument List: `([lattice top placement])` 
+Argument List: `([lattice top placement])` 
 
- * Documentation: Computes placement for all elements by positions of some initial
+Documentation: Computes placement for all elements by positions of some initial
    nodes. Top element will be at top. 
 
-- <a name="to-inf-additive-layout"> Function `to-inf-additive-layout` 
+#### <a name="to-inf-additive-layout"> Function `to-inf-additive-layout` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns an infimum additive layout from given layout, taking the
+Documentation: Returns an infimum additive layout from given layout, taking the
    positions of the infimum irreducible elements as initial positions for
    the resulting additive layout. 
 
@@ -2731,74 +2731,74 @@
 
 ### Function Documentation 
 
-- <a name="attractive-energy"> Function `attractive-energy` 
+#### <a name="attractive-energy"> Function `attractive-energy` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Computes the attractive energy of the given layout. 
+Documentation: Computes the attractive energy of the given layout. 
 
-- <a name="distance"> Function `distance` 
+#### <a name="distance"> Function `distance` 
 
- * Argument List: `([[x_1 y_1] [x_2 y_2]])` 
+Argument List: `([[x_1 y_1] [x_2 y_2]])` 
 
- * Documentation: Returns distance of two points. 
+Documentation: Returns distance of two points. 
 
-- <a name="energy-by-inf-irr-positions"> Function `energy-by-inf-irr-positions` 
+#### <a name="energy-by-inf-irr-positions"> Function `energy-by-inf-irr-positions` 
 
- * Argument List: `([layout seq-of-inf-irrs])` 
+Argument List: `([layout seq-of-inf-irrs])` 
 
- * Documentation: Returns pair of energy function and function returning the n-th
+Documentation: Returns pair of energy function and function returning the n-th
    partial derivative when given index n. 
 
-- <a name="force-layout"> Function `force-layout` 
+#### <a name="force-layout"> Function `force-layout` 
 
- * Argument List: `([layout] [layout iterations])` 
+Argument List: `([layout] [layout iterations])` 
 
- * Documentation: Improves given layout with force layout. 
+Documentation: Improves given layout with force layout. 
 
-- <a name="gravitative-energy"> Function `gravitative-energy` 
+#### <a name="gravitative-energy"> Function `gravitative-energy` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the gravitative energy of the given layout. 
+Documentation: Returns the gravitative energy of the given layout. 
 
-- <a name="layout-energy"> Function `layout-energy` 
+#### <a name="layout-energy"> Function `layout-energy` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the overall energy of the given layout. 
+Documentation: Returns the overall energy of the given layout. 
 
-- <a name="line-length-squared"> Function `line-length-squared` 
+#### <a name="line-length-squared"> Function `line-length-squared` 
 
- * Argument List: `([[x_1 y_1] [x_2 y_2]])` 
+Argument List: `([[x_1 y_1] [x_2 y_2]])` 
 
- * Documentation: Returns the square of the length of the line between [x_1, y_1] and [x_2, y_2]. 
+Documentation: Returns the square of the length of the line between [x_1, y_1] and [x_2, y_2]. 
 
-- <a name="node-line-distance"> Function `node-line-distance` 
+#### <a name="node-line-distance"> Function `node-line-distance` 
 
- * Argument List: `([[x y] [x_1 y_1] [x_2 y_2]])` 
+Argument List: `([[x y] [x_1 y_1] [x_2 y_2]])` 
 
- * Documentation: Returns the distance from node [x,y] to the line between [x_1, y_1]
+Documentation: Returns the distance from node [x,y] to the line between [x_1, y_1]
    and [x_2, y_2]. 
 
-- <a name="phi"> Function `phi` 
+#### <a name="phi"> Function `phi` 
 
- * Argument List: `([[x_1 y_1] [x_2 y_2]])` 
+Argument List: `([[x_1 y_1] [x_2 y_2]])` 
 
- * Documentation: Returns the angle between an inf-irreducible node [x_1,y_1]
+Documentation: Returns the angle between an inf-irreducible node [x_1,y_1]
    and its upper neighbor [x_2, y_2]. 
 
-- <a name="repulsive-energy"> Function `repulsive-energy` 
+#### <a name="repulsive-energy"> Function `repulsive-energy` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Computes the repulsive energy of the given layout. 
+Documentation: Computes the repulsive energy of the given layout. 
 
-- <a name="sum"> Function `sum` 
+#### <a name="sum"> Function `sum` 
 
- * Argument List: `([bindings expr])` 
+Argument List: `([bindings expr])` 
 
- * Documentation: Sums up all values of bindings obtained with expr. See doseq. 
+Documentation: Sums up all values of bindings obtained with expr. See doseq. 
 
 
 ## <a name="conexp.layouts.freese"> Public API of conexp.layouts.freese 
@@ -2811,17 +2811,17 @@
 
 ### Function Documentation 
 
-- <a name="freese-layout"> Function `freese-layout` 
+#### <a name="freese-layout"> Function `freese-layout` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns the Freese Layout of the given lattice. 
+Documentation: Returns the Freese Layout of the given lattice. 
 
-- <a name="interactive-freese-layout"> Function `interactive-freese-layout` 
+#### <a name="interactive-freese-layout"> Function `interactive-freese-layout` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns the interactive Freese Layout of the given lattice. This is
+Documentation: Returns the interactive Freese Layout of the given lattice. This is
    a function of one argument (the projection angle) returning the
    corresponding layout. 
 
@@ -2839,24 +2839,24 @@
 
 ### Function Documentation 
 
-- <a name="as-chain"> Function `as-chain` 
+#### <a name="as-chain"> Function `as-chain` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns the layout of lattice as a simple chain. 
+Documentation: Returns the layout of lattice as a simple chain. 
 
-- <a name="layer-coordinates"> Function `layer-coordinates` 
+#### <a name="layer-coordinates"> Function `layer-coordinates` 
 
- * Argument List: `([number layer])` 
+Argument List: `([number layer])` 
 
- * Documentation: Assigns coordinates to a given layer such that it is centerer
+Documentation: Assigns coordinates to a given layer such that it is centerer
    around 0 at height given by number. 
 
-- <a name="simple-layered-layout"> Function `simple-layered-layout` 
+#### <a name="simple-layered-layout"> Function `simple-layered-layout` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Simple layered layout for lattice visualization. 
+Documentation: Simple layered layout for lattice visualization. 
 
 
 ## <a name="conexp.layouts.util"> Public API of conexp.layouts.util 
@@ -2881,87 +2881,87 @@
 
 ### Function Documentation 
 
-- <a name="compute-below-above"> Function `compute-below-above` 
+#### <a name="compute-below-above"> Function `compute-below-above` 
 
- * Argument List: `([edges])` 
+Argument List: `([edges])` 
 
- * Documentation: Computes maps mapping endpoints of edges to all elements above and
+Documentation: Computes maps mapping endpoints of edges to all elements above and
    below it. Returns [below,above]. 
 
-- <a name="discretize-layout"> Function `discretize-layout` 
+#### <a name="discretize-layout"> Function `discretize-layout` 
 
- * Argument List: `([layout x_cells y_cells])` 
+Argument List: `([layout x_cells y_cells])` 
 
- * Documentation: Adjusts the given layout to fit on a grid of x_cells cells in the x
+Documentation: Adjusts the given layout to fit on a grid of x_cells cells in the x
    coordinate and y_cells cells in the y coordinate. 
 
-- <a name="edges"> Function `edges` 
+#### <a name="edges"> Function `edges` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns a sequence of pairs of vertices of lattice which are
+Documentation: Returns a sequence of pairs of vertices of lattice which are
    directly neighbored in lattice. 
 
-- <a name="edges-by-border"> Function `edges-by-border` 
+#### <a name="edges-by-border"> Function `edges-by-border` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Computes edges of a lattice by a border algorithm as given by José
+Documentation: Computes edges of a lattice by a border algorithm as given by José
    L. Balcázar and Cristina Tîrnǎucǎ. 
 
-- <a name="enclosing-rectangle"> Function `enclosing-rectangle` 
+#### <a name="enclosing-rectangle"> Function `enclosing-rectangle` 
 
- * Argument List: `([points])` 
+Argument List: `([points])` 
 
- * Documentation: Returns left lower and right upper edge of the minimal rectangle
+Documentation: Returns left lower and right upper edge of the minimal rectangle
    containing all points. The coordinates are given in a vector of the
    form [x_min y_min x_max y_max]. 
 
-- <a name="fit-layout-to-grid"> Function `fit-layout-to-grid` 
+#### <a name="fit-layout-to-grid"> Function `fit-layout-to-grid` 
 
- * Argument List: `([layout origin x_pad y_pad])` 
+Argument List: `([layout origin x_pad y_pad])` 
 
- * Documentation: Specifies a grid by a origin point and paddings x_pad and y_pad
+Documentation: Specifies a grid by a origin point and paddings x_pad and y_pad
    between two adjacent grid lines in x and y direction
    respectively. Returns the layout resulting from adjusting the given
    layout on this layout. 
 
-- <a name="fit-point-to-grid"> Function `fit-point-to-grid` 
+#### <a name="fit-point-to-grid"> Function `fit-point-to-grid` 
 
- * Argument List: `([[x_origin y_origin] x_pad y_pad [x y]])` 
+Argument List: `([[x_origin y_origin] x_pad y_pad [x y]])` 
 
- * Documentation: Moves given point [x y] to the next point on the grid given by the
+Documentation: Moves given point [x y] to the next point on the grid given by the
    origin [x_origin y_origin] and the paddings x_pad and y_pad. 
 
-- <a name="lattice->graph"> Function `lattice->graph` 
+#### <a name="lattice->graph"> Function `lattice->graph` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Converts given lattice to it's corresponding graph with loops
+Documentation: Converts given lattice to it's corresponding graph with loops
    removed. 
 
-- <a name="layers"> Function `layers` 
+#### <a name="layers"> Function `layers` 
 
- * Argument List: `([lattice])` 
+Argument List: `([lattice])` 
 
- * Documentation: Returns the layers of the given lattice, that is sequence of points
+Documentation: Returns the layers of the given lattice, that is sequence of points
    with equal depth, starting with the lowest layer. 
 
-- <a name="scale-layout"> Function `scale-layout` 
+#### <a name="scale-layout"> Function `scale-layout` 
 
- * Argument List: `([[x1 y1] [x2 y2] layout])` 
+Argument List: `([[x1 y1] [x2 y2] layout])` 
 
- * Documentation: Scales given layout to rectangle [x1 y1], [x2 y2]. 
+Documentation: Scales given layout to rectangle [x1 y1], [x2 y2]. 
 
-- <a name="scale-points-to-rectangle"> Function `scale-points-to-rectangle` 
+#### <a name="scale-points-to-rectangle"> Function `scale-points-to-rectangle` 
 
- * Argument List: `([[x1 y1] [x2 y2] points])` 
+Argument List: `([[x1 y1] [x2 y2] points])` 
 
- * Documentation: Scales the collection of points such that they fit in the
+Documentation: Scales the collection of points such that they fit in the
    rectangle given by [x1 y1] and [x2 y2]. 
 
-- <a name="top-down-elements-in-layout"> Function `top-down-elements-in-layout` 
+#### <a name="top-down-elements-in-layout"> Function `top-down-elements-in-layout` 
 
- * Argument List: `([layout])` 
+Argument List: `([layout])` 
 
- * Documentation: Returns the elements in layout ordered top down. 
+Documentation: Returns the elements in layout ordered top down. 
