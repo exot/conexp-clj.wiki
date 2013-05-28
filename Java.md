@@ -3,6 +3,10 @@ programs.  To allow the other direction as well, i.e. using conexp-clj functiona
 Java code, conexp-clj provides a set of static method declarations in the package
 `conexp.contrib.java.Main` which correspond to functions in conexp-clj.
 
+All functions (not macros) which are exported by `conexp.main` are available in
+`conexp.contrib.java.Main`.  See the [API documentation](API) for a complete list of all
+these functions.
+
 For example, the following java code generates a random 10⨯10 context with "cross
 probability" 0.5 and prints it in the usual ASCII art.
 
@@ -18,9 +22,11 @@ public class Test {
 }
 ```
 
-All functions (not macros) which are exported by `conexp.main` are available in
-`conexp.contrib.java.Main`.  See the [API documentation](API) for a complete list of all
-these functions.
+Note that since Clojure is (normally) not typed statically, the methods in
+`conexp.contrib.java.Main` normally operate on `Object` and return `Object`.  See the file
+`src/conexp/contrib/java/Main.java` for the exact specification of these methods.  Note
+that this file is not part of the conexp-clj source tree, as it is generated automatically
+when the code is compiled.
 
 Of course, some of the functions names exported by `conexp.main` are not legal method
 names in Java.  For this, these names are translated into valid Java names in the
