@@ -19,7 +19,7 @@ public class Test {
 ```
 
 All functions which are exported by `conexp.main` are available in
-`conexp.contrib.java.Main`.  See the [API documentation](wiki/API) for a complete list of
+`conexp.contrib.java.Main`.  See the [API documentation](API) for a complete list of
 all these functions.
 
 Of course, some of the functions names exported by `conexp.main` are not legal method
