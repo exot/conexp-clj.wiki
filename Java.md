@@ -18,9 +18,9 @@ public class Test {
 }
 ```
 
-All functions which are exported by `conexp.main` are available in
-`conexp.contrib.java.Main`.  See the [API documentation](API) for a complete list of
-all these functions.
+All functions (not macros) which are exported by `conexp.main` are available in
+`conexp.contrib.java.Main`.  See the [API documentation](API) for a complete list of all
+these functions.
 
 Of course, some of the functions names exported by `conexp.main` are not legal method
 names in Java.  For this, these names are translated into valid Java names in the
