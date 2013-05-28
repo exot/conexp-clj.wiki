@@ -21,7 +21,7 @@ both as discussion board for conexp-clj in particular, and for FCA software in g
   3. The Tamari Lattice
 6. Other Features
   1. [Using conexp-clj from sage](wiki/Sage-Interoperability)
-  2. Calling conexp-clj functions from Java
+  2. [Calling conexp-clj functions from Java](wiki/Java)
 7. [API documentation](wiki/API)
 
 ## FCA Software Interoperatbility
