@@ -2,7 +2,7 @@ There are multiple ways to work with conexp-clj, and we shall describe to most c
 
 ## Command Line Access 
 
-Probably the easiest way to get started with conexp-clj is to use its command line.  For this, get a pre-compiled version of conexp-clj from its [Download Page](https://github.com/exot/conexp-clj/downloads).  Extract the corresponding `zip` file and switch into the newly created directory.  Then run the following command in a shell (where `$` denotes the shell prompt)
+Probably the easiest way to get started with conexp-clj is to use its command line.  For this, get a pre-compiled version of conexp-clj from its [Download Page](http://www.math.tu-dresden.de/~borch/downloads/).  Extract the corresponding `zip` file and switch into the newly created directory.  Then run the following command in a shell (where `$` denotes the shell prompt)
     
     $ ./bin/conexp-clj
 
