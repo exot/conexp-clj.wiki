@@ -46,8 +46,6 @@
 ## <a name="conexp.main"> Public API of conexp.main 
 
 
-  Main namespace for conexp-clj. Immigrates all needed namespaces.
-
 ### Available Functions 
 
 - [`->Formal-Context`](#->Formal-Context)
@@ -80,6 +78,7 @@
 - [`bond?`](#bond?)
 - [`canonical-base`](#canonical-base)
 - [`canonical-base-from-base`](#canonical-base-from-base)
+- [`canonical-base-from-clop`](#canonical-base-from-clop)
 - [`ceil`](#ceil)
 - [`clarify-attributes`](#clarify-attributes)
 - [`clarify-context`](#clarify-context)
@@ -93,6 +92,7 @@
 - [`clojure-vec`](#clojure-vec)
 - [`clop-by-implications`](#clop-by-implications)
 - [`close-under-implications`](#close-under-implications)
+- [`close-under-implications-1`](#close-under-implications-1)
 - [`compatible-subcontext?`](#compatible-subcontext?)
 - [`compatible-subcontexts`](#compatible-subcontexts)
 - [`complete-implication-set?`](#complete-implication-set?)
@@ -125,7 +125,8 @@
 - [`context?`](#context?)
 - [`cross-product`](#cross-product)
 - [`defalias`](#defalias)
-- [`default-handler`](#default-handler)
+- [`default-handler-for-complete-counterexamples`](#default-handler-for-complete-counterexamples)
+- [`default-handler-for-incomplete-counterexamples`](#default-handler-for-incomplete-counterexamples)
 - [`define-context-input-format`](#define-context-input-format)
 - [`define-context-output-format`](#define-context-output-format)
 - [`define-lattice-input-format`](#define-lattice-input-format)
@@ -196,6 +197,7 @@
 - [`intents`](#intents)
 - [`internal-version-string`](#internal-version-string)
 - [`interordinal-scale`](#interordinal-scale)
+- [`intersect-implicational-theories`](#intersect-implicational-theories)
 - [`intersection`](#intersection)
 - [`interval-scale`](#interval-scale)
 - [`invert-context`](#invert-context)
@@ -254,7 +256,6 @@
 - [`nominal-scale`](#nominal-scale)
 - [`not-yet-implemented`](#not-yet-implemented)
 - [`now`](#now)
-- [`ns-doc`](#ns-doc)
 - [`null-context`](#null-context)
 - [`object-clarified?`](#object-clarified?)
 - [`object-concept`](#object-concept)
@@ -344,7 +345,6 @@
 - [`unsupported-operation`](#unsupported-operation)
 - [`up-arrows`](#up-arrows)
 - [`up-down-arrows`](#up-down-arrows)
-- [`update-ns-meta!`](#update-ns-meta!)
 - [`values-of-attribute`](#values-of-attribute)
 - [`values-of-object`](#values-of-object)
 - [`warn`](#warn)
@@ -397,7 +397,9 @@ Documentation:
 Argument List: <tt>([&zwj;x form] [&zwj;x form & forms])</tt> 
 
 Documentation: 
->   Same as clojure.core/-> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
+>   DEPRECATED: use clojure.core/some-> instead.
+>    
+>    Same as clojure.core/-> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
 >    Examples :
 >    (-?> "foo" .toUpperCase (.substring 1)) returns "OO"
 >    (-?> nil .toUpperCase (.substring 1)) returns nil
@@ -408,7 +410,9 @@ Documentation:
 Argument List: <tt>([&zwj;x form] [&zwj;x form & forms])</tt> 
 
 Documentation: 
->   Same as clojure.core/->> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
+>   DEPRECATED: use clojure.core/some->> instead.
+>   
+>    Same as clojure.core/->> but returns nil as soon as the threaded value is nil itself (thus short-circuiting any pending computation).
 >    Examples :
 >    (-?>> (range 5) (map inc)) returns (1 2 3 4 5)
 >    (-?>> [] seq (map inc)) returns nil
@@ -591,12 +595,15 @@ Documentation:
 
 #### <a name="canonical-base"> Function `canonical-base` 
 
-Argument List: <tt>([&zwj;ctx] [&zwj;ctx background-knowledge])</tt> 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx background-knowledge] [&zwj;ctx background-knowledge predicate])</tt> 
 
 Documentation: 
->   Returns stem base of given context. Uses background-knowledge as
->   starting set of implications, which will also be subtracted from the
->   final result. 
+>   Returns the canonical base of given context, as a lazy sequence.  Uses
+>   «background-knowledge» as starting set of implications, which will not appear in the
+>   result.  If «predicate» is given (a function), computes only those implications from the
+>   canonical base whose premise satisfy this predicate, i.e. «predicate» returns true on
+>   these premises.  Note that «predicate» has to satisfy the same conditions as the
+>   predicate to «next-closed-set-in-family». 
 
 #### <a name="canonical-base-from-base"> Function `canonical-base-from-base` 
 
@@ -604,6 +611,18 @@ Argument List: <tt>([&zwj;implications])</tt>
 
 Documentation: 
 >   For a given set of implications returns its stem-base. 
+
+#### <a name="canonical-base-from-clop"> Function `canonical-base-from-clop` 
+
+Argument List: <tt>([&zwj;clop base] [&zwj;clop base background-knowledge] [&zwj;clop base background-knowledge predicate])</tt> 
+
+Documentation: 
+>   Given a closure operator «clop» on the set «base», computes its canonical base,
+>    optionally using the set «background-knowledge» of implications on «base-set» as
+>    background knowledge.  The result will be a lazy sequence.  If «predicate» is given as
+>    third argument, computes only those implications whose premise satisfy this predicate.
+>    Note that «predicate» has to satisfy the same conditions as the one of
+>    «next-closed-set-in-family». 
 
 #### <a name="ceil"> Function `ceil` 
 
@@ -654,6 +673,14 @@ Argument List: <tt>([&zwj;implications set])</tt>
 
 Documentation: 
 >   Computes smallest superset of set being closed under given implications. 
+
+#### <a name="close-under-implications-1"> Function `close-under-implications-1` 
+
+Argument List: <tt>([&zwj;implications set])</tt> 
+
+Documentation: 
+>   Extends «set» by applying all implications in «implications» once, returning the
+>   resulting, extended, set 
 
 #### <a name="compatible-subcontext?"> Function `compatible-subcontext?` 
 
@@ -917,12 +944,20 @@ Documentation:
 >   any) and similar metadata. The metadata of the alias is its initial
 >   metadata (as provided by def) merged into the metadata of the original. 
 
-#### <a name="default-handler"> Function `default-handler` 
+#### <a name="default-handler-for-complete-counterexamples"> Function `default-handler-for-complete-counterexamples` 
 
 Argument List: <tt>([&zwj;ctx known impl])</tt> 
 
 Documentation: 
 >   Default handler for attribute exploration. Does it's interaction on the console. 
+
+#### <a name="default-handler-for-incomplete-counterexamples"> Function `default-handler-for-incomplete-counterexamples` 
+
+Argument List: <tt>([&zwj;possible-ctx certain-ctx known impl])</tt> 
+
+Documentation: 
+>   Default handler for attribute exploration with incomplete counterexamples. Does it's
+>     interaction on the console. 
 
 #### <a name="define-context-input-format"> Function `define-context-input-format` 
 
@@ -1175,34 +1210,87 @@ Documentation:
 
 #### <a name="explore-attributes"> Function `explore-attributes` 
 
-Argument List: <tt>([&zwj;ctx & options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;& {:keys [&zwj;possible-context certain-context context background-knowledge handler incomplete-counterexamples]}])</tt> 
 
 Documentation: 
->   Performs attribute exploration in given context. Returns a hashmap
->   of implications computed and the final context, stored with keys
->   :implications and :context, respectively.
+>   Performs attribute exploration on the given context(s).  Returns a hashmap of
+>   implications computed and the final context, stored with keys :implications
+>   and :context (in the case of complete counterexamples)
+>   or :possible-context/:certain-context (in the case of incomplete counterexamples),
+>   respectively.
 >   
->   The function takes a number of keyword arguments, which are as follows:
+>   Arguments are passed as keyword arguments like so
+>   
+>     (explore-attributes
+>       :context ctx-1
+>       :handler my-handler)
+>   
+>     (explore-attributes
+>       :incomplete-counterexamples true
+>       :possible-context ctx-1
+>       :certain-context  ctx-2
+>       :handler          my-other-handler
+>       :background-knowledge #{})
+>   
+>   Either a value for :context or values for :possible-context and :certain-context must be
+>   given, but not both.  The second option is only possible if :incomplete-counterexamples
+>   is set to «true».
+>   
+>   Optional keyword arguments are:
 >   
 >   - :handler «fn»
 >   
->     Interaction is accomplished via the given handler fn, which is
->     called with the current context, all implications known so far and
->     a new implication. The handler has to return counterexamples for
->     the new implication, if there are some. Otherwise it has to return
->     nil. Counterexamples are given as a sequence of rows, every row
->     being of the form [g ms], where «g» is a new object and «ms» is
->     the set of its attributes.
+>     Interaction is accomplished via the given handler fn.  Depending on whether incomplete
+>     counterexamples are allowed or not, this handler is called with different arguments
+>     and is supposed to return different things:
+>   
+>     - if incomplete counterexamples are not allowed, «fn» is called (in this order) with
+>       the current working context, the set of known implications and the current
+>       implication to be asked to the expert.  It is supposed to return either «nil» (in
+>       which case the implication is accepted), or a sequence of counterexamples which are
+>       supposed to be of the form
+>   
+>         [g attributes]
+>   
+>       where «g» is the name of a new object and «attributes» is the set of attributes the
+>       new object should possess.
+>   
+>     - if incomplete counterexamples are allowed, «fn» is called with the context of
+>       possible incidences, the context of certain incidence, the set of known implications
+>       and the current implication to be asked to the expert.  It is supposed to return
+>       either «nil» (in which case the implication is accepted), or a sequence of
+>       counterexamples of the form
+>   
+>         [g positive-attributes negative-attributes],
+>   
+>       where «g» is a new object, «positive-attributes» is a sequence of attributes the new
+>       object has, and «negative-attributes» is a sequence of attributes the new object
+>       does not have.  Note that «positive-attributes» and «negative-attributes» must be
+>       disjoint.
+>   
+>     Note that it is the responsibility of the handler to ensure that the counterexample is
+>     correct.  If this is not the case, the exploration algorithm will just ask the same
+>     question in the next iteration again.
+>   
+>     It is possible to abort the exploration from within a handler.  For this, the handler
+>     just has to return :abort.  In this case, the current working context as well as the
+>     currently known implications are returned as if the exploration would have been
+>     finished in that iteration.
 >   
 >   - :background-knowledge «set of implications»
 >   
->     background-knowledge denotes a set of implications used as
->     background knowledge, which will be subtracted from the computed
->     result.
+>     background-knowledge denotes a set of implications used as background knowledge, which
+>     will be subtracted from the computed result.
 >   
->   If you want to use automorphisms of the underlying context, you have
->   to construct a special handler using the «make-handler»
->   function. See its documentation. 
+>   - :incomplete-counterexamples «true or false»
+>   
+>     Specifies whether incomplete counterexamples are allowed or not.  Default is false.
+>     Mandatory to be set to true if context is given via :possible-context
+>     and :certain-context.
+>   
+>   If you want to use automorphisms of the underlying context, you have to construct a
+>   special handler using the «make-handler» function. See the corresponding documentation
+>   of «make-handler». 
 
 #### <a name="expt"> Function `expt` 
 
@@ -1214,10 +1302,13 @@ Documentation:
 
 #### <a name="extents"> Function `extents` 
 
-Argument List: <tt>([&zwj;ctx])</tt> 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx pred])</tt> 
 
 Documentation: 
->   Computes a sequence of all extents of ctx, in a lectic order. 
+>   Computes a sequence of all extents of «ctx», in a lectic order.  Optionally, one can
+>   specify a predicate function «pred» that acts as a filter on all extents of «ctx».
+>   «pred» should specify the same conditions as the predicate function to
+>   «next-closed-set-in-family». 
 
 #### <a name="first-non-nil"> Function `first-non-nil` 
 
@@ -1457,10 +1548,13 @@ Documentation:
 
 #### <a name="intents"> Function `intents` 
 
-Argument List: <tt>([&zwj;ctx])</tt> 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx pred])</tt> 
 
 Documentation: 
->   Computes a sequence of all intents of ctx, in a lectic order. 
+>   Computes a sequence of all intents of «ctx», in a lectic order.  Optionally, one can
+>   specify a predicate function «pred» that acts as a filter on all intents of «ctx».
+>   «pred» should specify the same conditions as the predicate function to
+>   «next-closed-set-in-family». 
 
 #### <a name="interordinal-scale"> Function `interordinal-scale` 
 
@@ -1469,6 +1563,14 @@ Argument List: <tt>([&zwj;values] [&zwj;values <= >=] [&zwj;values others <= >=]
 Documentation: 
 >   Returns the interordinal scale on the set base, optionally given
 >   two order relations <= and >=. 
+
+#### <a name="intersect-implicational-theories"> Function `intersect-implicational-theories` 
+
+Argument List: <tt>([&zwj;base-set & implication-sets])</tt> 
+
+Documentation: 
+>   Given a set «base-set» and collections «implication-sets» of implications, returns the
+>   canonical base of the intersection of the corresponding closure theories. 
 
 #### <a name="intersection"> Function `intersection` 
 
@@ -1691,19 +1793,27 @@ Documentation:
 
 #### <a name="luxenburger-base"> Function `luxenburger-base` 
 
-Argument List: <tt>([&zwj;context minsupp minconf])</tt> 
+Argument List: <tt>([&zwj;context minsupp-or-predicate minconf])</tt> 
 
 Documentation: 
->   Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
->   minconf. The result returned will be a lazy sequence. 
+>   Computes the luxenburger-base of a given context «context», returning the result as a
+>   lazy sequence.  Uses «minconf» as minimal confidence.  If «minsupp-or-predicate» is a
+>   number, uses that as a minimal support threshold.  In this case, «minsupp» ∈ [0,1] must
+>   hold.  If «minsupp-or-predicate» is a function, uses this as a predicate to filter all
+>   candidate itemsets.  In this case, the predicate should be valid predicate value for
+>   «intents». 
 
 #### <a name="luxenburger-basis"> Function `luxenburger-basis` 
 
-Argument List: <tt>([&zwj;context minsupp minconf])</tt> 
+Argument List: <tt>([&zwj;context minsupp-or-predicate minconf])</tt> 
 
 Documentation: 
->   Computes the luxenburger-basis for context with minimal support minsupp and minimal confidence
->   minconf. The result returned will be a lazy sequence. 
+>   Computes the luxenburger-base of a given context «context», returning the result as a
+>   lazy sequence.  Uses «minconf» as minimal confidence.  If «minsupp-or-predicate» is a
+>   number, uses that as a minimal support threshold.  In this case, «minsupp» ∈ [0,1] must
+>   hold.  If «minsupp-or-predicate» is a function, uses this as a predicate to filter all
+>   candidate itemsets.  In this case, the predicate should be valid predicate value for
+>   «intents». 
 
 #### <a name="make-context"> Function `make-context` 
 
@@ -1737,13 +1847,21 @@ Documentation:
 
 #### <a name="make-handler"> Function `make-handler` 
 
-Argument List: <tt>([&zwj;& options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
 
 Documentation: 
 >   Creates a handler for attribute exploration. Valid keys are
 >   
 >   - automorphisms: A sequence of automorphisms of the overall context,
->       used to construct more examples from a given one. 
+>     used to construct more examples from a given one.
+>   
+>     Currently, this has only an effect if the counterexamples are complete.
+>   
+>   - incomplete-counterexamples?: If true, allows for incomplete counterexamples.  In
+>     contrast to the case of complete counterexamples, the function returned takes four
+>     arguments (instead of 3), namely the context of the possible incidence, the context of
+>     the certain incidence, the known implications as well as the current implication to
+>     be asked to the expert. 
 
 #### <a name="make-implication"> Function `make-implication` 
 
@@ -1939,13 +2057,6 @@ Argument List: <tt>([&zwj;])</tt>
 Documentation: 
 >   Returns the current time in a human readable format. 
 
-#### <a name="ns-doc"> Function `ns-doc` 
-
-Argument List: <tt>([&zwj;doc])</tt> 
-
-Documentation: 
->   Sets the documentation of the current namespace to be doc. 
-
 #### <a name="null-context"> Function `null-context` 
 
 Argument List: <tt>([&zwj;base-set])</tt> 
@@ -2117,6 +2228,20 @@ Argument List: <tt>([&zwj;ctx m])</tt>
 
 Documentation: 
 >   Returns all proper premises for the attribute «m» in the formal context «ctx». 
+
+#### <a name="proper-subset?"> Function `proper-subset?` 
+
+Argument List: <tt>([&zwj;set-1 set-2])</tt> 
+
+Documentation: 
+>   Returns true iff set-1 is a proper subset of set-2. 
+
+#### <a name="proper-superset?"> Function `proper-superset?` 
+
+Argument List: <tt>([&zwj;set-1 set-2])</tt> 
+
+Documentation: 
+>   Returns true iff set-1 is a proper superset of set-2. 
 
 #### <a name="pseudo-clop-by-implications"> Function `pseudo-clop-by-implications` 
 
@@ -2346,28 +2471,28 @@ Documentation:
 
 #### <a name="set-default-context-format!"> Function `set-default-context-format!` 
 
-Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for contexts to format. 
 
 #### <a name="set-default-lattice-format!"> Function `set-default-lattice-format!` 
 
-Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for lattices to format. 
 
 #### <a name="set-default-layout-format!"> Function `set-default-layout-format!` 
 
-Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for layouts to format. 
 
 #### <a name="set-default-mv-context-format!"> Function `set-default-mv-context-format!` 
 
-Argument List: <tt>([&zwj;format__3637__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for mv-contexts to format. 
@@ -2478,12 +2603,15 @@ Documentation:
 
 #### <a name="stem-base"> Function `stem-base` 
 
-Argument List: <tt>([&zwj;ctx] [&zwj;ctx background-knowledge])</tt> 
+Argument List: <tt>([&zwj;ctx] [&zwj;ctx background-knowledge] [&zwj;ctx background-knowledge predicate])</tt> 
 
 Documentation: 
->   Returns stem base of given context. Uses background-knowledge as
->   starting set of implications, which will also be subtracted from the
->   final result. 
+>   Returns the canonical base of given context, as a lazy sequence.  Uses
+>   «background-knowledge» as starting set of implications, which will not appear in the
+>   result.  If «predicate» is given (a function), computes only those implications from the
+>   canonical base whose premise satisfy this predicate, i.e. «predicate» returns true on
+>   these premises.  Note that «predicate» has to satisfy the same conditions as the
+>   predicate to «next-closed-set-in-family». 
 
 #### <a name="stem-base-from-base"> Function `stem-base-from-base` 
 
@@ -2632,13 +2760,6 @@ Argument List: <tt>([&zwj;ctx])</tt>
 Documentation: 
 >   Returns up-down-arrow relation of ctx. 
 
-#### <a name="update-ns-meta!"> Function `update-ns-meta!` 
-
-Argument List: <tt>([&zwj;ns & key-value-description])</tt> 
-
-Documentation: 
->   Updates meta hash of given namespace with given description. 
-
 #### <a name="values-of-attribute"> Function `values-of-attribute` 
 
 Argument List: <tt>([&zwj;mv-ctx m])</tt> 
@@ -2785,8 +2906,6 @@ Documentation:
 
 ## <a name="conexp.layouts.base"> Public API of conexp.layouts.base 
 
-
-  Basic definition of layout datatype
 
 ### Available Functions 
 
@@ -3053,8 +3172,6 @@ Documentation:
 ## <a name="conexp.layouts.common"> Public API of conexp.layouts.common 
 
 
-  Implements common layout algorithm.
-
 ### Available Functions 
 
 - [`layout-by-placement`](#layout-by-placement)
@@ -3092,8 +3209,6 @@ Documentation:
 
 ## <a name="conexp.layouts.force"> Public API of conexp.layouts.force 
 
-
-  Force layout as described by C. Zschalig.
 
 ### Available Functions 
 
@@ -3226,8 +3341,6 @@ Documentation:
 ## <a name="conexp.layouts.layered"> Public API of conexp.layouts.layered 
 
 
-  Layered lattice layouts.
-
 ### Available Functions 
 
 - [`as-chain`](#as-chain)
@@ -3261,8 +3374,6 @@ Documentation:
 
 ## <a name="conexp.layouts.util"> Public API of conexp.layouts.util 
 
-
-  Utilities for computing lattice layouts.
 
 ### Available Functions 
 
@@ -3393,7 +3504,7 @@ Documentation:
 
 #### <a name="apprx-handler"> Function `apprx-handler` 
 
-Argument List: <tt>([&zwj;ctx new-impl new-objs cross-handler])</tt> 
+Argument List: <tt>([&zwj;ctx known new-impl new-objs cross-handler])</tt> 
 
 Documentation: 
 >   Special handler for concept approximation exploration. 
@@ -3403,8 +3514,7 @@ Documentation:
 Argument List: <tt>([&zwj;context])</tt> 
 
 Documentation: 
->   Performs concept approximation exploration and returns the final
->   context. 
+>   Performs concept approximation exploration and returns the final context. 
 
 
 ## <a name="conexp.contrib.doc"> Public API of conexp.contrib.doc 
@@ -3738,9 +3848,6 @@ Documentation:
 - [`all-nodes-above`](#all-nodes-above)
 - [`all-nodes-below`](#all-nodes-below)
 - [`all-sup-add-influenced-nodes`](#all-sup-add-influenced-nodes)
-- [`conexp.contrib.draw.lattices.proxy$javax.swing.JPanel$WithScene$5c3f8417`](#conexp.contrib.draw.lattices.proxy$javax.swing.JPanel$WithScene$5c3f8417)
-- [`conexp.contrib.draw.nodes_and_connections.proxy$java.lang.Object$GInteraction$d209f4e0`](#conexp.contrib.draw.nodes_and_connections.proxy$java.lang.Object$GInteraction$d209f4e0)
-- [`conexp.contrib.draw.nodes_and_connections.proxy$no.geosoft.cc.graphics.GObject$0`](#conexp.contrib.draw.nodes_and_connections.proxy$no.geosoft.cc.graphics.GObject$0)
 - [`connection?`](#connection?)
 - [`default-node-radius`](#default-node-radius)
 - [`do-lines`](#do-lines)
@@ -3864,14 +3971,14 @@ Documentation:
 
 #### <a name="draw-lattice-to-file"> Function `draw-lattice-to-file` 
 
-Argument List: <tt>([&zwj;lattice file-name & options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;lattice file-name & options__51__auto__])</tt> 
 
 Documentation: 
 >   Exports layout of given lattice to the given file. 
 
 #### <a name="draw-layout"> Function `draw-layout` 
 
-Argument List: <tt>([&zwj;layout & options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;layout & options__51__auto__])</tt> 
 
 Documentation: 
 >   Draws given layout on a canvas. Returns the frame and the scene (as
@@ -4238,8 +4345,6 @@ Documentation:
 ## <a name="conexp.contrib.gui"> Public API of conexp.contrib.gui 
 
 
-  Provides standard gui for conexp-clj.
-
 ### Available Functions 
 
 - [`gui`](#gui)
@@ -4388,8 +4493,7 @@ Documentation:
 ## <a name="conexp.contrib.profiler"> Public API of conexp.contrib.profiler 
 
 
-  Provides simple function for statistical and instrumental
- profiling.
+  Provides simple function for statistical and instrumental profiling.
 
 ### Available Functions 
 
@@ -4539,7 +4643,7 @@ Documentation:
 
 #### <a name="show-profiling"> Function `show-profiling` 
 
-Argument List: <tt>([&zwj;& options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
 
 Documentation: 
 >   Show the statistics collected so far while profiling
@@ -4561,7 +4665,7 @@ Documentation:
 
 #### <a name="start-profiling"> Function `start-profiling` 
 
-Argument List: <tt>([&zwj;& options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
 
 Documentation: 
 >   Starts profiling the given thread. Options include
@@ -4573,7 +4677,7 @@ Documentation:
 
 #### <a name="stop-profiling"> Function `stop-profiling` 
 
-Argument List: <tt>([&zwj;& options__314__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
 
 Documentation: 
 >   Stops profiling the given thread. The :thread keyword argument may
