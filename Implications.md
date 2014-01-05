@@ -1,6 +1,8 @@
 Implications are a fundamental means to express dependencies between attributes within
 formal contexts.  Because of this importance, `conexp-clj` provides a wide range of
-functionality for implications.
+functionality for implications.  This page discusses basic usage of implications, the
+computation of some common bases and association rules.  Exploration (which also utilizes
+implications) is discuss in [Exploration](wiki/Exploration).
 
 ## Basic Operations on Implications
 
