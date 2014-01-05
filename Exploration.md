@@ -14,13 +14,13 @@ To explore a context without any other features, just call
 argument
 
 ```clj
-(explore-attributes ctx)
+(explore-attributes :context ctx)
 ```
 
 Exploration now proceeds as follows:
 
 ```
-user=> (explore-attributes ctx)
+user=> (explore-attributes :context ctx)
 Does the implication (#{3} ==> #{1}) hold? no
 counterexample> object
 Please enter new object: d
@@ -45,13 +45,13 @@ The result returned by explore-attributes is a hash-map with the implications fo
 It is also possible to add background knowledge to the exploration. Just give, as second argument, a set of valid implications.
 
 ```clj
-(explore-attributes ctx :background-knowledge #{(make-implication #{3} #{1})})
+(explore-attributes :context ctx :background-knowledge #{(make-implication #{3} #{1})})
 ```
 
 This shortens the exploration "a bit":
 
 ```
-user=> (explore-attributes ctx :background-knowledge #{(make-implication #{3} #{1})})
+user=> (explore-attributes :context ctx :background-knowledge #{(make-implication #{3} #{1})})
 {:implications #{},
  :context
    |1 2 3
@@ -76,7 +76,7 @@ You can think of a handler as a function providing counterexamples to a given im
 With that, you could immitate `canonical-base` with `explore-attributes` via
 
 ```clj
-(= (:implications (explore-attributes ctx :handler (constantly nil)))
+(= (:implications (explore-attributes :context ctx :handler (constantly nil)))
    (canonical-base ctx))
 ```
 and indeed this is one of the test cases for `explore-attributes`.
