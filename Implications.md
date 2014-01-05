@@ -59,8 +59,8 @@ To test something for being an implication or not, one can make use of `implicat
 ;; false
 ```
 
-Having an implication, one can test whether a set respects this implication, and whether
-this implication holds withing a formal context.
+Having an implication, one can test whether a set *respects* this implication, and whether
+this implication *holds* withing a formal context.
 
 ```clj
 (def implication (impl 1 ==> 2))
@@ -104,9 +104,56 @@ formal context, and whether the set of implications is *complete*
 already follows from the given set of implications.  However, note that checking for
 completeness is a rather expensive operation (at least, if the implications are sound).
 
+Another interesting function is `intersect-implicational-theories`, which, given some sets
+of implications on a common base set, computes a set of implications whose induced closure
+operator corresponds to the intersection of the induced closure operators of the given
+sets of implications.
+
 ## Computing Bases
 
-TBD
+Given a formal context `ctx`, one of the most basic operations in formal concept analysis
+is to compute a *base* of `ctx`, i.e. a sound and complete set of implications of `ctx`.
+Such a base is given by all implications A ⟶ A'' for all subsets A of the attribute set of
+`ctx`.  In `conexp-clj`, this base can be computed by
+
+```clj
+(set-of (make-implication A (adprime ctx A) | A (subsets (attributes ctx))))
+```
+
+but, of course, this base is rather large (always exponential in `(count (attributes
+ctx))`).
+
+A better solution for this might (might) be the computation of the *canonical base*, a
+special base whose size is minimal among all sizes of bases of the formal context.  This
+can be done using `canonical-base` (`stem-base` for historians).
+
+```clj
+(canonical-base (diag-context 3))
+;; ((#{1 2} ⟶ #{0}) (#{0 2} ⟶ #{1}) (#{0 1} ⟶ #{2}))
+(canonical-base (adiag-context 3))
+;; ()
+```
+
+The result returned is a lazy sequence, and as such its elements are not computed if they
+are not needed.  This can be handy when computing the canonical base of rather large
+contexts, as the computation can (and mostly is) very expensive.  Indeed, even the
+canonical base can be exponential in the size of the given formal context (and thus
+exponential in the size of its attribute set).
+
+The implementation of `canonical-base` makes use of a more general algorithm, namely the
+computation of the canonical base of a given closure operator on sets.  This functionality
+is exposed by `canonical-base-from-clop`.
+
+If one has already computed a base of the formal context at hand, but instead wants to
+have the canonical base of the formal context instead, one can make use of the function
+`canonical-base-from-base` (`stem-base-from-base`) which computes this canonical base from
+the original one in time quadratic in its size.
+
+Instead of computing the canonical base, one can also make use of the base of *proper
+premises*, which may be larger than the canonical base but easier to compute.  This base
+can be computed using `proper-premise-implications`, and functions related to this are
+`proper-conclusion`, `proper-premise?`, `proper-premises-for-attributes` and
+`proper-premises`.
 
 ## Association Rules
 
