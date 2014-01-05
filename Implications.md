@@ -157,4 +157,38 @@ can be computed using `proper-premise-implications`, and functions related to th
 
 ## Association Rules
 
-TBD
+A very prominent use of implications is in the form of *association rules* as employed by
+basic data-mining techniques.  Within this scope, implications are tagged with their
+*support* and *confidence* within the given data set (here: a formal context), which are
+then used as measures of interestingness for an implication.  The support of an
+implication is just the relative amount of objects whose extent includes both the premise
+and the conclusion of the implication.  In other words, the support of an implication is
+just the amount of objects where this implication takes effect.  The confidence of an
+implication is the "relative probability" that an object that satisfies the premise also
+satisfies the conclusion.  Support and confidence can be computed by (guess what!)
+`support` and `confidence`.
+
+The task is then, given a formal context and some lower bounds for support and confidence,
+to compute a base of all implications whose support and confidence is above these bounds.
+This can be achieved by Luxenburgers base, implemented as `luxenburger-base`
+(`luxenburger-basis`).  A function related to this is `frequent-closed-itemsets`.
+
+```clj
+(def rctx (random-context 10 10 0.5))
+;; #'user/rctx
+rctx
+;;   |0 1 2 3 4 5 6 7 8 9 
+;; --+--------------------
+;; 0 |. . . x . x . . x . 
+;; 1 |x . x x x x . x x . 
+;; 2 |x x x . x x x . x . 
+;; 3 |x . . . x . x x x x 
+;; 4 |x . x . x . . . x . 
+;; 5 |x x x x . . . . . x 
+;; 6 |. . . . . . . . . . 
+;; 7 |. . . x x x x x . x 
+;; 8 |x . . x x x x . . . 
+;; 9 |x . . x . . x . . . 
+(luxenburger-base rctx 0.2 0.8)
+;; ((#{6} ⟶ #{4}) (#{5} ⟶ #{4}) (#{5} ⟶ #{3}) (#{6} ⟶ #{0}) (#{4} ⟶ #{0}) (#{8} ⟶ #{0 4}) (#{0 4} ⟶ #{8}))
+```
