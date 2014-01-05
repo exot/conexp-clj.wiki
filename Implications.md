@@ -170,7 +170,7 @@ satisfies the conclusion.  Support and confidence can be computed by (guess what
 
 The task is then, given a formal context and some lower bounds for support and confidence,
 to compute a base of all implications whose support and confidence is above these bounds.
-This can be achieved by Luxenburgers base, implemented as `luxenburger-base`
+This can be achieved by Luxenburger's base, implemented as `luxenburger-base`
 (`luxenburger-basis`).  A function related to this is `frequent-closed-itemsets`.
 
 ```clj
@@ -192,3 +192,7 @@ rctx
 (luxenburger-base rctx 0.2 0.8)
 ;; ((#{6} ⟶ #{4}) (#{5} ⟶ #{4}) (#{5} ⟶ #{3}) (#{6} ⟶ #{0}) (#{4} ⟶ #{0}) (#{8} ⟶ #{0 4}) (#{0 4} ⟶ #{8}))
 ```
+
+Note that Luxenburger's base **does not** include valid implications.  If you want to have
+these as well, you can compute additionally the canonical base, even together with a
+support threshold.  See the documentation of `canonical-base` for this.
