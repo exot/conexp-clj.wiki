@@ -9,7 +9,7 @@ both as discussion board for conexp-clj in particular, and for FCA software in g
   1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
   3. [IO](wiki/IO)
-  4. Implications
+  4. [Implications](wiki/Implications)
   5. [Exploration](wiki/Exploration)
   6. [Scaling Many-Valued Contexts](wiki/Scaling-Many-Valued-Contexts)
 4. Advanced Usage
