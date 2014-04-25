@@ -1,5 +1,5 @@
 Suppose that you have given a formal context in a file (`test.csv`, say) that is specified
-in CSV like so.
+in CSV like so:
 
 ```clj
   A,B,C,D
@@ -40,7 +40,8 @@ from `mv-ctx` to their corresponding values.  In other words,
 
 ```
 user=> (incidence mv-ctx)
-{[4 A] 1, [3 A] 1, [2 A] 1, [4 C] 0, [1 A] 1, [4 B] 0, [3 C] 1, [3 B] 0, [2 C] 1, [2 B] 0, [1 C] 0, [1 B] 0, [4 D] 0, [3 D] 1, [2 D] 1, [1 D] 1}
+{[4 A] 1, [3 A] 1, [2 A] 1, [4 C] 0, [1 A] 1, [4 B] 0, [3 C] 1, [3 B] 0,
+ [2 C] 1, [2 B] 0, [1 C] 0, [1 B] 0, [4 D] 0, [3 D] 1, [2 D] 1, [1 D] 1}
 ```
 
 Thus, to convert `mv-ctx` into a formal context we make a cross at `[g m]` (where `g` is
