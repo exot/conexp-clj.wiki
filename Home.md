@@ -6,7 +6,7 @@ both as discussion board for conexp-clj in particular, and for FCA software in g
 1. [Getting Started](wiki/Getting-Started)
 2. [Basic Notation and Syntax](wiki/Basic-Notation-and-Syntax)
 3. Tutorials
-  1. [Compute the Canonical Base from a Formal Context that is given in CSV Format](wiki/Tutorial:-How-to-compute-the-Canonical-Base-from-a-Context-given-in-CSV-format)
+  1. [Compute the Canonical Base from a Formal Context that is given in CSV Format](wiki/How-to-compute-the-Canonical-Base-from-a-Context-given-in-CSV-Format)
 4. Basic Usage
   1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
