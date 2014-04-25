@@ -5,24 +5,26 @@ both as discussion board for conexp-clj in particular, and for FCA software in g
 
 1. [Getting Started](wiki/Getting-Started)
 2. [Basic Notation and Syntax](wiki/Basic-Notation-and-Syntax)
-3. Basic Usage
+3. Tutorials
+  1. [Compute the Canonical Base from a Formal Context that is given in CSV Format](wiki/Tutorial:-How-to-compute-the-Canonical-Base-from-a-Context-given-in-CSV-format.md)
+4. Basic Usage
   1. [Creating and Working with Formal Contexts](wiki/Formal-Contexts)
   2. Concept Lattices
   3. [IO](wiki/IO)
   4. [Implications](wiki/Implications)
   5. [Exploration](wiki/Exploration)
   6. [Scaling Many-Valued Contexts](wiki/Scaling-Many-Valued-Contexts)
-4. Advanced Usage
+5. Advanced Usage
   1. Factorizing Formal Contexts
   2. Fuzzy FCA in conexp-clj
-5. Use cases of conexp-clj
+6. Use cases of conexp-clj
   1. A Formal Context of Functions
   2. Context of All Permutations on a Finite Set
   3. The Tamari Lattice
-6. Other Features
+7. Other Features
   1. [Using conexp-clj from sage](wiki/Sage-Interoperability)
   2. [Calling conexp-clj functions from Java](wiki/Java)
-7. [API documentation](wiki/API)
+8. [API documentation](wiki/API)
 
 ## FCA Software Interoperatbility
 
