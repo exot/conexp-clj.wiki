@@ -74,3 +74,22 @@ you are done.
 user=> (canonical-base ctx)
 ((#{} ⟶ #{A}) (#{A B} ⟶ #{C D}) (#{A C} ⟶ #{D}))
 ```
+
+In case you only want to compute the implications of the canonical base which have
+positive support, you can either filter out those implications which have support 0
+
+```
+user=> (filter #(pos? (support % ctx))
+              (canonical-base ctx))
+((#{} ⟶ #{A}) (#{A C} ⟶ #{D}))
+```
+
+or you can insturct `canonical-base` to not even compute implications with support 0, by
+using the optional third argument of `canonical-base`, which is a predicate on the
+premises of the implications which should be computed:
+
+```
+user=> (canonical-base ctx #{} #(pos? (support % ctx)))
+((#{} ⟶ #{A}) (#{A C} ⟶ #{D}))
+```
+
