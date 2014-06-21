@@ -46,6 +46,8 @@
 ## <a name="conexp.main"> Public API of conexp.main 
 
 
+  Main namespace for conexp-clj. Immigrates all needed namespaces.
+
 ### Available Functions 
 
 - [`->Formal-Context`](#->Formal-Context)
@@ -100,9 +102,7 @@
 - [`concept?`](#concept?)
 - [`concepts`](#concepts)
 - [`conclusion`](#conclusion)
-- [`conexp-namespaces`](#conexp-namespaces)
 - [`conexp-version`](#conexp-version)
-- [`conexp-version-map`](#conexp-version-map)
 - [`confidence`](#confidence)
 - [`context-apposition`](#context-apposition)
 - [`context-attribute-closure`](#context-attribute-closure)
@@ -124,6 +124,7 @@
 - [`context-xia-product`](#context-xia-product)
 - [`context?`](#context?)
 - [`cross-product`](#cross-product)
+- [`def-`](#def-)
 - [`defalias`](#defalias)
 - [`default-handler-for-complete-counterexamples`](#default-handler-for-complete-counterexamples)
 - [`default-handler-for-incomplete-counterexamples`](#default-handler-for-incomplete-counterexamples)
@@ -137,9 +138,6 @@
 - [`define-mv-context-output-format`](#define-mv-context-output-format)
 - [`defmacro-`](#defmacro-)
 - [`defnk`](#defnk)
-- [`defonce-`](#defonce-)
-- [`defvar`](#defvar)
-- [`defvar-`](#defvar-)
 - [`diag-context`](#diag-context)
 - [`dichotomic-scale`](#dichotomic-scale)
 - [`die-with-error`](#die-with-error)
@@ -195,7 +193,6 @@
 - [`inits`](#inits)
 - [`integer-length`](#integer-length)
 - [`intents`](#intents)
-- [`internal-version-string`](#internal-version-string)
 - [`interordinal-scale`](#interordinal-scale)
 - [`intersect-implicational-theories`](#intersect-implicational-theories)
 - [`intersection`](#intersection)
@@ -935,6 +932,13 @@ Argument List: <tt>([&zwj;& sets])</tt>
 Documentation: 
 >   Returns cross product of set-1 and set-2. 
 
+#### <a name="def-"> Function `def-` 
+
+Argument List: <tt>([&zwj;name & decls])</tt> 
+
+Documentation: 
+>   Same as def, but yields a private definition 
+
 #### <a name="defalias"> Function `defalias` 
 
 Argument List: <tt>([&zwj;name orig] [&zwj;name orig doc])</tt> 
@@ -1033,27 +1037,6 @@ Documentation:
 >   values of the keyword arguments are available in the function body by
 >   virtue of the symbol corresponding to the keyword (cf. :keys destructuring).
 >   defnk accepts an optional docstring as well as an optional metadata map. 
-
-#### <a name="defonce-"> Function `defonce-` 
-
-Argument List: <tt>([&zwj;name expr] [&zwj;name expr doc])</tt> 
-
-Documentation: 
->   Same as defonce but yields a private definition 
-
-#### <a name="defvar"> Function `defvar` 
-
-Argument List: <tt>([&zwj;name] [&zwj;name init] [&zwj;name init doc])</tt> 
-
-Documentation: 
->   Defines a var with an optional intializer and doc string 
-
-#### <a name="defvar-"> Function `defvar-` 
-
-Argument List: <tt>([&zwj;name & decls])</tt> 
-
-Documentation: 
->   Same as defvar but yields a private definition 
 
 #### <a name="diag-context"> Function `diag-context` 
 
@@ -1847,7 +1830,7 @@ Documentation:
 
 #### <a name="make-handler"> Function `make-handler` 
 
-Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__130__auto__])</tt> 
 
 Documentation: 
 >   Creates a handler for attribute exploration. Valid keys are
@@ -2471,28 +2454,28 @@ Documentation:
 
 #### <a name="set-default-context-format!"> Function `set-default-context-format!` 
 
-Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3780__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for contexts to format. 
 
 #### <a name="set-default-lattice-format!"> Function `set-default-lattice-format!` 
 
-Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3780__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for lattices to format. 
 
 #### <a name="set-default-layout-format!"> Function `set-default-layout-format!` 
 
-Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3780__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for layouts to format. 
 
 #### <a name="set-default-mv-context-format!"> Function `set-default-mv-context-format!` 
 
-Argument List: <tt>([&zwj;format__3805__auto__])</tt> 
+Argument List: <tt>([&zwj;format__3780__auto__])</tt> 
 
 Documentation: 
 >   Sets default write format for mv-contexts to format. 
@@ -3523,6 +3506,7 @@ Documentation:
 ### Available Functions 
 
 - [`conexp-fns-needing-doc`](#conexp-fns-needing-doc)
+- [`conexp-namespaces`](#conexp-namespaces)
 - [`make-conexp-standard-api-documentation`](#make-conexp-standard-api-documentation)
 - [`public-api`](#public-api)
 - [`public-api-to-file`](#public-api-to-file)
@@ -3848,6 +3832,8 @@ Documentation:
 - [`all-nodes-above`](#all-nodes-above)
 - [`all-nodes-below`](#all-nodes-below)
 - [`all-sup-add-influenced-nodes`](#all-sup-add-influenced-nodes)
+- [`conexp.contrib.draw.nodes_and_connections.proxy$java.lang.Object$GInteraction$27fdb2c5`](#conexp.contrib.draw.nodes_and_connections.proxy$java.lang.Object$GInteraction$27fdb2c5)
+- [`conexp.contrib.draw.nodes_and_connections.proxy$no.geosoft.cc.graphics.GObject$ff19274a`](#conexp.contrib.draw.nodes_and_connections.proxy$no.geosoft.cc.graphics.GObject$ff19274a)
 - [`connection?`](#connection?)
 - [`default-node-radius`](#default-node-radius)
 - [`do-lines`](#do-lines)
@@ -3971,14 +3957,14 @@ Documentation:
 
 #### <a name="draw-lattice-to-file"> Function `draw-lattice-to-file` 
 
-Argument List: <tt>([&zwj;lattice file-name & options__51__auto__])</tt> 
+Argument List: <tt>([&zwj;lattice file-name & options__311__auto__])</tt> 
 
 Documentation: 
 >   Exports layout of given lattice to the given file. 
 
 #### <a name="draw-layout"> Function `draw-layout` 
 
-Argument List: <tt>([&zwj;layout & options__51__auto__])</tt> 
+Argument List: <tt>([&zwj;layout & options__311__auto__])</tt> 
 
 Documentation: 
 >   Draws given layout on a canvas. Returns the frame and the scene (as
@@ -4643,7 +4629,7 @@ Documentation:
 
 #### <a name="show-profiling"> Function `show-profiling` 
 
-Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__2358__auto__])</tt> 
 
 Documentation: 
 >   Show the statistics collected so far while profiling
@@ -4665,7 +4651,7 @@ Documentation:
 
 #### <a name="start-profiling"> Function `start-profiling` 
 
-Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__2358__auto__])</tt> 
 
 Documentation: 
 >   Starts profiling the given thread. Options include
@@ -4677,7 +4663,7 @@ Documentation:
 
 #### <a name="stop-profiling"> Function `stop-profiling` 
 
-Argument List: <tt>([&zwj;& options__51__auto__])</tt> 
+Argument List: <tt>([&zwj;& options__2358__auto__])</tt> 
 
 Documentation: 
 >   Stops profiling the given thread. The :thread keyword argument may
