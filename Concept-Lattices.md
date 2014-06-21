@@ -87,7 +87,8 @@ The layout used by `draw-lattice` is defined in `standard-layout`.  Other layout
 provided to `draw-lattice` as an additional argument
 
 ```clj
-(draw-lattice (concept-lattice (adiag-context 2)) :layout-fn inf-additive-layout :visible false)
+(draw-lattice (concept-lattice (adiag-context 2))
+              :layout-fn inf-additive-layout)
 ```
 
 Other interesting functions are `draw-layout`, which implements the drawing of layouts,
