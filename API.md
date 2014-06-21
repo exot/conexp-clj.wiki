@@ -137,7 +137,6 @@
 - [`define-mv-context-input-format`](#define-mv-context-input-format)
 - [`define-mv-context-output-format`](#define-mv-context-output-format)
 - [`defmacro-`](#defmacro-)
-- [`defnk`](#defnk)
 - [`diag-context`](#diag-context)
 - [`dichotomic-scale`](#dichotomic-scale)
 - [`die-with-error`](#die-with-error)
@@ -246,7 +245,6 @@
 - [`minimum-set-covers`](#minimum-set-covers)
 - [`modular?`](#modular?)
 - [`mv-context-to-string`](#mv-context-to-string)
-- [`name-with-attributes`](#name-with-attributes)
 - [`new-by-name`](#new-by-name)
 - [`next-closed-set`](#next-closed-set)
 - [`next-closed-set-in-family`](#next-closed-set-in-family)
@@ -1025,18 +1023,6 @@ Argument List: <tt>([&zwj;name & decls])</tt>
 
 Documentation: 
 >   Same as defmacro but yields a private definition 
-
-#### <a name="defnk"> Function `defnk` 
-
-Argument List: <tt>([&zwj;fn-name & fn-tail])</tt> 
-
-Documentation: 
->   Define a function accepting keyword arguments. Symbols up to the first
->   keyword in the parameter list are taken as positional arguments. Then
->   an alternating sequence of keywords and defaults values is expected. The
->   values of the keyword arguments are available in the function body by
->   virtue of the symbol corresponding to the keyword (cf. :keys destructuring).
->   defnk accepts an optional docstring as well as an optional metadata map. 
 
 #### <a name="diag-context"> Function `diag-context` 
 
@@ -1830,7 +1816,7 @@ Documentation:
 
 #### <a name="make-handler"> Function `make-handler` 
 
-Argument List: <tt>([&zwj;& options__130__auto__])</tt> 
+Argument List: <tt>([&zwj;& {:keys [&zwj;automorphisms incomplete-counterexamples?], :or {automorphisms #{}, incomplete-counterexamples? false}}])</tt> 
 
 Documentation: 
 >   Creates a handler for attribute exploration. Valid keys are
@@ -1973,21 +1959,6 @@ Argument List: <tt>([&zwj;mv-ctx] [&zwj;mv-ctx order-on-objects order-on-attribu
 Documentation: 
 >   Returns a string representing the given many-valued context mv-ctx
 >   as a value-table. 
-
-#### <a name="name-with-attributes"> Function `name-with-attributes` 
-
-Argument List: <tt>([&zwj;name macro-args])</tt> 
-
-Documentation: 
->   To be used in macro definitions.
->   Handles optional docstrings and attribute maps for a name to be defined
->   in a list of macro arguments. If the first macro argument is a string,
->   it is added as a docstring to name and removed from the macro argument
->   list. If afterwards the first macro argument is a map, its entries are
->   added to the name's metadata map and the map is removed from the
->   macro argument list. The return value is a vector containing the name
->   with its extended metadata map and the list of unprocessed macro
->   arguments. 
 
 #### <a name="new-by-name"> Function `new-by-name` 
 
@@ -3832,6 +3803,7 @@ Documentation:
 - [`all-nodes-above`](#all-nodes-above)
 - [`all-nodes-below`](#all-nodes-below)
 - [`all-sup-add-influenced-nodes`](#all-sup-add-influenced-nodes)
+- [`conexp.contrib.draw.lattices.proxy$javax.swing.JPanel$WithScene$2dcb4691`](#conexp.contrib.draw.lattices.proxy$javax.swing.JPanel$WithScene$2dcb4691)
 - [`conexp.contrib.draw.nodes_and_connections.proxy$java.lang.Object$GInteraction$27fdb2c5`](#conexp.contrib.draw.nodes_and_connections.proxy$java.lang.Object$GInteraction$27fdb2c5)
 - [`conexp.contrib.draw.nodes_and_connections.proxy$no.geosoft.cc.graphics.GObject$ff19274a`](#conexp.contrib.draw.nodes_and_connections.proxy$no.geosoft.cc.graphics.GObject$ff19274a)
 - [`connection?`](#connection?)
@@ -3957,14 +3929,14 @@ Documentation:
 
 #### <a name="draw-lattice-to-file"> Function `draw-lattice-to-file` 
 
-Argument List: <tt>([&zwj;lattice file-name & options__311__auto__])</tt> 
+Argument List: <tt>([&zwj;lattice file-name & {:keys [&zwj;layout-fn dimension], :or {layout-fn standard-layout, dimension [&zwj;600 600]}}])</tt> 
 
 Documentation: 
 >   Exports layout of given lattice to the given file. 
 
 #### <a name="draw-layout"> Function `draw-layout` 
 
-Argument List: <tt>([&zwj;layout & options__311__auto__])</tt> 
+Argument List: <tt>([&zwj;layout & {:keys [&zwj;visible dimension], :or {visible true, dimension [&zwj;600 600]}}])</tt> 
 
 Documentation: 
 >   Draws given layout on a canvas. Returns the frame and the scene (as
@@ -4629,7 +4601,7 @@ Documentation:
 
 #### <a name="show-profiling"> Function `show-profiling` 
 
-Argument List: <tt>([&zwj;& options__2358__auto__])</tt> 
+Argument List: <tt>([&zwj;& {:keys [&zwj;thread pattern threshold], :or {thread (current-thread), pattern #".*", threshold -1.0}}])</tt> 
 
 Documentation: 
 >   Show the statistics collected so far while profiling
@@ -4651,7 +4623,7 @@ Documentation:
 
 #### <a name="start-profiling"> Function `start-profiling` 
 
-Argument List: <tt>([&zwj;& options__2358__auto__])</tt> 
+Argument List: <tt>([&zwj;& {:keys [&zwj;thread period], :or {thread (current-thread), period 100}}])</tt> 
 
 Documentation: 
 >   Starts profiling the given thread. Options include
@@ -4663,7 +4635,7 @@ Documentation:
 
 #### <a name="stop-profiling"> Function `stop-profiling` 
 
-Argument List: <tt>([&zwj;& options__2358__auto__])</tt> 
+Argument List: <tt>([&zwj;& {:keys [&zwj;thread], :or {thread (current-thread)}}])</tt> 
 
 Documentation: 
 >   Stops profiling the given thread. The :thread keyword argument may
