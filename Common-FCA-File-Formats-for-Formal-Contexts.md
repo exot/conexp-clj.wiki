@@ -13,6 +13,7 @@ The file format is structured as follows:
 - the first line consists of a single "B"
 - the second line contains the name of the context (note that some programs ignore this)
 - the third and fourth line consist of the object and attribute count, respectively
+- the fifth line is empty or contains a comment
 - after that, all objects and all attributes are listed, each on a separate line
 - finally, the context is given as a combination of . and X, each row on a separate line. 
 
@@ -24,6 +25,7 @@ There are no restrictions on the context.
     name
     2
     2
+
     a
     b
     1
