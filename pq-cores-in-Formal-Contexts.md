@@ -1,4 +1,4 @@
-[Knowledge Cores in Large Formal Contexts](https://arxiv.org/abs/2002.11776) provided a wide range of functionalities to analyze core structures in Formal Contexts. These methods are implemented in conexp-clj.
+[Knowledge Cores in Large Formal Contexts](https://arxiv.org/abs/2002.11776) provides a wide range of functionalities to analyze core structures in Formal Contexts. These methods are implemented in conexp-clj.
 
 # Computing Cores
 To compute pq-cores of a context `ctx` we use the `compute-core` function
