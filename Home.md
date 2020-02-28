@@ -17,7 +17,7 @@ both as discussion board for conexp-clj in particular, and for FCA software in g
 5. Advanced Usage
     1. Factorizing Formal Contexts
     2. Fuzzy FCA in conexp-clj
-    3. [pq-cores](wiki/pq-cores)
+    3. [pq-cores](wiki/pq-cores-in-Formal-Contexts)
 6. Use cases of conexp-clj
     1. A Formal Context of Functions
     2. Context of All Permutations on a Finite Set
