@@ -57,3 +57,4 @@ Predetermine the restriction value for p and q is difficult. The `large-ctx-latt
 ;;     [3 1 2] [3 2 1] [3 3 0] [3 4 0]
 ;;     [4 1 1] [4 2 0] [4 3 0] [4 4 0]]
 ```
+A python script to plot the core sizes can be found in [pqcore-heatmaps](https://github.com/hirthjo/pqcore-heatmaps).
