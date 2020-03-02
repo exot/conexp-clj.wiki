@@ -47,3 +47,13 @@ In case your context is to large for such a computation you can limit the comput
 ;;     [3 1 0] [3 2 0] [3 3 0] [3 4 0]
 ;;     [4 1 1] [4 2 0] [4 3 0] [4 4 0]]
 ```
+
+Predetermine the restriction value for p and q is difficult. The `large-ctx-lattice-sizes-partial` function uses binary search to a p,q value such that the first computed cores lattice sizes (p,1 and 1,q) have maximum value. In our exemplary analysis on larger contexts we used a value of 60 which is twice as large as what we considered readable.
+
+```clj
+(large-ctx-lattice-sizes-partial ctx 2)  ;; [p q sizes] starting with core lattice size of at most 2 for the 1,p and q,1 core. Those with lower p and q are 0 by default. the order by p,q is not guarantied!
+;; => [[1 1 0] [1 2 0] [1 3 2] [1 4 1] 
+;;     [2 1 0] [2 2 0] [2 3 1] [2 4 0] 
+;;     [3 1 2] [3 2 1] [3 3 0] [3 4 0]
+;;     [4 1 1] [4 2 0] [4 3 0] [4 4 0]]
+```
